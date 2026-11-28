@@ -1,0 +1,14 @@
+{
+  "entries": {
+    "cmd-1795881974180": {
+      "key": "cmd-1795881974180",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/pdp/photoreal/img3/soil && cd ~/lawnix-store/brand/pdp/photoreal/img3/soil && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm && curl -sf -o s-a.png $U/hf_20261128_160459_f076bc3a-e98d-4067-bbdf-4abe5d52d951.png && curl -sf -o s-b.png $U/hf_20261128_160457_d467f027-1950-45ab-828c-39dac772bf00.png && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\no=Image.new('RGB',(1610,800),'white')\\nfor i,f in enumerate(['s-a.png','s-b.png']): o.paste(Image.open(f).convert('RGB').resize((800,800)),(i*810,0))\\no.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/soil.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T16:06:14.180Z",
+      "lastAccessed": "2026-11-28T16:06:14.180Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T16:06:14.180Z"
+    }
+  },
+  "version": "3.0.0"
+}
