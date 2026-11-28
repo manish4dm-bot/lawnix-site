@@ -1,0 +1,68 @@
+{
+  "entries": {
+    "cmd-1795866523101": {
+      "key": "cmd-1795866523101",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && ~/.venvs/onetake/bin/python render.py $TMPDIR/t-hero.png \\\"label=label-1-pro-split.png&view=hero&size=900\\\" 2>&1 | grep -v \\\"trust settings\\\"; cp $TMPDIR/t-hero.png /private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/t-hero.png\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:48:43.101Z",
+      "lastAccessed": "2026-11-28T11:48:43.101Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:48:43.101Z"
+    },
+    "cmd-1795866528591": {
+      "key": "cmd-1795866528591",
+      "value": "{\"command\":\"cp /var/folders/cn/mspsnxl94212kwvmmmpxhhpr0000gn/T/t-hero.png /private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/t-hero.png\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:48:48.591Z",
+      "lastAccessed": "2026-11-28T11:48:48.591Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:48:48.591Z"
+    },
+    "cmd-1795866553888": {
+      "key": "cmd-1795866553888",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && python3 - <<'EOF'\\np='scene.html'; s=open(p).read()\\ndef rep(a,b):\\n    global s\\n    assert a in s, a[:50]; s=s.replace(a,b)\\nrep('const steel = new THREE.MeshPhysicalMaterial({ color: 0xd4d7da, metalness: 1, roughness: 0.26, clearcoat: 0.2 });',\\n    'const steel = new THREE.MeshPhysicalMaterial({ color: 0xe6e8ea, metalness: 0.92, roughness: 0.3, clearcoat: 0.25, envMapIntensity: 1.6 });')\\nrep('const steelDark = new THREE.MeshPhysicalMaterial({ color: 0xa9adb1, metalness: 1, roughness: 0.38 });',\\n    'const steelDark = new THREE.MeshPhysicalMaterial({ color: 0xc2c6ca, metalness: 0.9, roughness: 0.4, envMapIntensity: 1.4 });')\\nrep(\\\"scene.add(key, new THREE.HemisphereLight(0xffffff, 0xdfe3e6, 0.5));\\\",\\n    \\\"const fill = new THREE.DirectionalLight(0xffffff, 1.1); fill.position.set(40, 60, 140);\\\\nscene.add(key, fill, new THREE.HemisphereLight(0xffffff, 0xdfe3e6, 0.9));\\\")\\nrep(\\\"hero:    { pos: [-62, 52, 150], at: [9, 33, 0] },\\\", \\\"hero:    { pos: [-70, 58, 175], at: [7, 36, 0], fov: 26 },\\\")\\nopen(p,'w').write(s)\\nEOF\\nfor sp in 0 1.571 3.1416 -1.571; do ~/.venvs/onetake/bin/python render.py $TMPDIR/sp$sp.png \\\"label=label-1-pro-split.png&view=closeup&size=500&spin=$sp\\\" 2>&1 | grep -v \\\"trust settings\\\" | grep -v rendered; done; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image; import os\\nT=os.environ['TMPDIR']\\nims=[Image.open(f'{T}/sp{s}.png') for s in ['0','1.571','3.1416','-1.571']]\\nc=Image.new('RGB',(2020,500),'white')\\nfor k,i in enumerate(ims): c.paste(i,(k*505,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/spins.png')\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:49:13.888Z",
+      "lastAccessed": "2026-11-28T11:49:13.888Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:49:13.888Z"
+    },
+    "cmd-1795866580543": {
+      "key": "cmd-1795866580543",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && python3 - <<'EOF'\\np='scene.html'; s=open(p).read()\\ndef rep(a,b):\\n    global s\\n    assert a in s, a[:50]; s=s.replace(a,b)\\nrep(\\\"const mat = new THREE.MeshPhysicalMaterial({ map: tex, roughness: 0.32, clearcoat: 0.6, clearcoatRoughness: 0.25 });\\\",\\n    \\\"const mat = new THREE.MeshPhysicalMaterial({ map: tex, roughness: 0.55, metalness: 0, clearcoat: 0.25, clearcoatRoughness: 0.4, envMapIntensity: 0.6 });\\\")\\nrep('lab.rotation.y = +(q.get(\\\"spin\\\") || 0);','lab.rotation.y = +(q.get(\\\"spin\\\") || -2.1);')\\nrep(\\\"closeup: { pos: [-6, 44, 36], at: [12.5, 34, 0], fov: 22 },\\\",\\\"closeup: { pos: [-2, 40, 30], at: [12.3, 33.5, 0], fov: 16 },\\\")\\nopen(p,'w').write(s)\\nEOF\\nmkdir -p out && for lab in 1-pro-split 4-site-grade; do for v in hero closeup; do ~/.venvs/onetake/bin/python render.py out/$lab-$v.png \\\"label=label-$lab.png&view=$v&size=2048\\\" 2>&1 | grep -v \\\"trust settings\\\"; done; done; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nfs=['out/1-pro-split-hero.png','out/1-pro-split-closeup.png','out/4-site-grade-hero.png','out/4-site-grade-closeup.png']\\nt=[Image.open(f).convert('RGB').resize((700,700)) for f in fs]\\nc=Image.new('RGB',(1410,1410),'white')\\nfor k,im in enumerate(t): c.paste(im,((k%2)*710,(k//2)*710))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/r4.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:49:40.543Z",
+      "lastAccessed": "2026-11-28T11:49:40.543Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:49:40.543Z"
+    },
+    "cmd-1795866613862": {
+      "key": "cmd-1795866613862",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && python3 - <<'EOF'\\np='scene.html'; s=open(p).read()\\ndef rep(a,b):\\n    global s\\n    assert a in s, a[:50]; s=s.replace(a,b)\\nrep(\\\"envMapIntensity: 0.6 });\\\",\\\"envMapIntensity: 0.6 });\\\\n  mat.toneMapped = false;\\\")\\nrep(\\\"hero:    { pos: [-70, 58, 175], at: [7, 36, 0], fov: 26 },\\\",\\\"hero:    { pos: [-62, 50, 140], at: [9, 35, -2], fov: 30 },\\\")\\nrep(\\\"closeup: { pos: [-2, 40, 30], at: [12.3, 33.5, 0], fov: 16 },\\\",\\\"closeup: { pos: [-8, 42, 61], at: [12.4, 33.6, -4.5], fov: 19 },\\\")\\nopen(p,'w').write(s)\\nEOF\\nfor lab in 1-pro-split 4-site-grade; do for v in hero closeup; do ~/.venvs/onetake/bin/python render.py out/$lab-$v.png \\\"label=label-$lab.png&view=$v&size=2048\\\" 2>&1 | grep -v \\\"trust settings\\\" | grep -v rendered; done; done; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nfs=['out/1-pro-split-hero.png','out/1-pro-split-closeup.png','out/4-site-grade-hero.png','out/4-site-grade-closeup.png']\\nt=[Image.open(f).convert('RGB').resize((700,700)) for f in fs]\\nc=Image.new('RGB',(1410,1410),'white')\\nfor k,im in enumerate(t): c.paste(im,((k%2)*710,(k//2)*710))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/r4.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:50:13.862Z",
+      "lastAccessed": "2026-11-28T11:50:13.862Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:50:13.862Z"
+    },
+    "cmd-1795866641700": {
+      "key": "cmd-1795866641700",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && sed -i '' 's/hero:    { pos: \\\\[-62, 50, 140\\\\], at: \\\\[9, 35, -2\\\\], fov: 30 },/hero:    { pos: [-62, 50, 140], at: [7, 35, -2], fov: 26 },/' scene.html && grep -c \\\"fov: 26\\\" scene.html && for lab in 1-pro-split 4-site-grade; do ~/.venvs/onetake/bin/python render.py out/$lab-hero.png \\\"label=label-$lab.png&view=hero&size=2048\\\" 2>&1 | grep -v \\\"trust settings\\\" | grep -v rendered; done; ~/.venvs/onetake/bin/python - <<'EOF'\\nfrom PIL import Image, ImageDraw, ImageFont\\nF='/Users/manishkumar/lawnix-store/brand/fonts/BarlowCondensed-Bold.ttf'\\nf1=ImageFont.truetype(F,56); f2=ImageFont.truetype(F,30)\\nc=Image.new('RGB',(2100,2160),'#eceee6'); d=ImageDraw.Draw(c)\\nd.text((50,30),'LAWNIX LX-30: LABEL 1 PRO SPLIT vs LABEL 4 SITE GRADE',font=f1,fill='#131312')\\nd.text((50,100),'True-scale 3D model: 30 x 10 in frame, 78 in overall, 0.9 in pole, 400 mm wrap. Exact print art on the handle.',font=f2,fill='#555')\\nfor col,(lab,name) in enumerate((('1-pro-split','1  PRO SPLIT'),('4-site-grade','4  SITE GRADE'))):\\n    x=50+col*1020\\n    d.text((x,170),name,font=f1,fill='#131312')\\n    for row,v in enumerate(('hero','closeup')):\\n        im=Image.open(f'out/{lab}-{v}.png').convert('RGB').resize((980,980))\\n        c.paste(im,(x,250+row*990))\\nc.save('out/compare-1-vs-4.jpg',quality=90)\\nc.resize((1050,1080)).save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/cmp.jpg',quality=85)\\nEOF\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:50:41.700Z",
+      "lastAccessed": "2026-11-28T11:50:41.700Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:50:41.700Z"
+    },
+    "cmd-1795866661629": {
+      "key": "cmd-1795866661629",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && sed -i '' 's/hero:    { pos: \\\\[-62, 50, 140\\\\], at: \\\\[7, 35, -2\\\\], fov: 26 },/hero:    { pos: [-62, 50, 140], at: [6, 34, -2], fov: 30 },/' scene.html && grep -c \\\"at: \\\\[6, 34\\\" scene.html && for lab in 1-pro-split 4-site-grade; do ~/.venvs/onetake/bin/python render.py out/$lab-hero.png \\\"label=label-$lab.png&view=hero&size=2048\\\" 2>&1 | grep -v \\\"trust settings\\\" | grep -v rendered; done; ~/.venvs/onetake/bin/python - <<'EOF'\\nfrom PIL import Image, ImageDraw, ImageFont\\nF='/Users/manishkumar/lawnix-store/brand/fonts/BarlowCondensed-Bold.ttf'\\nf1=ImageFont.truetype(F,56); f2=ImageFont.truetype(F,30)\\nc=Image.new('RGB',(2100,2160),'#eceee6'); d=ImageDraw.Draw(c)\\nd.text((50,30),'LAWNIX LX-30: LABEL 1 PRO SPLIT vs LABEL 4 SITE GRADE',font=f1,fill='#131312')\\nd.text((50,100),'True-scale 3D model: 30 x 10 in frame, 78 in overall, 0.9 in pole, 400 mm wrap. Exact print art on the handle.',font=f2,fill='#555')\\nfor col,(lab,name) in enumerate((('1-pro-split','1  PRO SPLIT'),('4-site-grade','4  SITE GRADE'))):\\n    x=50+col*1020\\n    d.text((x,170),name,font=f1,fill='#131312')\\n    for row,v in enumerate(('hero','closeup')):\\n        im=Image.open(f'out/{lab}-{v}.png').convert('RGB').resize((980,980))\\n        c.paste(im,(x,250+row*990))\\nc.save('out/compare-1-vs-4.jpg',quality=90)\\nc.resize((1050,1080)).save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/cmp.jpg',quality=85)\\nEOF\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:51:01.629Z",
+      "lastAccessed": "2026-11-28T11:51:01.629Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:51:01.629Z"
+    }
+  },
+  "version": "3.0.0"
+}

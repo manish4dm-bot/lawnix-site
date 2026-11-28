@@ -1,0 +1,108 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#fff}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+// Lawnix LX-30, built at true scale in inches (1 unit = 1 inch).
+// Query: ?label=label-1-pro-split.png&view=hero|closeup|front&size=2048
+import * as THREE from "three";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+
+const q = new URLSearchParams(location.search);
+const SIZE = +(q.get("size") || 2048), VIEW = q.get("view") || "hero";
+const DIM = {
+  frameL: 30, frameW: 10, barH: 1.0, barT: 0.12,     // outer flat bar
+  rodD: 0.40, rods: [-3, -1, 1, 3],                  // inner round rods (z positions)
+  cross: [-3, 3],                                    // centre cross bars (x positions)
+  poleD: 0.9, totalH: 78, gripL: 9, gripD: 1.25,     // handle
+  labelL: 400 / 25.4, labelStart: 26,                // 400 mm wrap, starts 26 in up the pole
+};
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(SIZE, SIZE);
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xffffff);
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.03).texture;
+
+const steel = new THREE.MeshPhysicalMaterial({ color: 0xe6e8ea, metalness: 0.92, roughness: 0.3, clearcoat: 0.25, envMapIntensity: 1.6 });
+const steelDark = new THREE.MeshPhysicalMaterial({ color: 0xc2c6ca, metalness: 0.9, roughness: 0.4, envMapIntensity: 1.4 });
+const foam = new THREE.MeshStandardMaterial({ color: 0x141414, roughness: 0.92 });
+const red = new THREE.MeshStandardMaterial({ color: 0xc8161d, roughness: 0.45 });
+
+const sh = m => { m.castShadow = true; m.receiveShadow = true; return m; };
+const box = (w, h, d, mat, x, y, z) => { const m = sh(new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat)); m.position.set(x, y, z); return m; };
+const cyl = (r, len, mat, seg = 64) => sh(new THREE.Mesh(new THREE.CylinderGeometry(r, r, len, seg), mat));
+
+const rake = new THREE.Group(); scene.add(rake);
+// ---- frame ----
+const { frameL: L, frameW: W, barH: BH, barT: BT } = DIM;
+rake.add(box(L, BH, BT, steel, 0, BH / 2, W / 2 - BT / 2), box(L, BH, BT, steel, 0, BH / 2, -W / 2 + BT / 2));
+rake.add(box(BT, BH, W, steel, L / 2 - BT / 2, BH / 2, 0), box(BT, BH, W, steel, -L / 2 + BT / 2, BH / 2, 0));
+for (const z of DIM.rods) { const r = cyl(DIM.rodD / 2, L - 2 * BT, steel); r.rotation.z = Math.PI / 2; r.position.set(0, BH * 0.45, z); rake.add(r); }
+for (const x of DIM.cross) rake.add(box(BT, BH, W - 2 * BT, steel, x, BH / 2, 0));
+// ---- centre mount: base plate, two cheeks, bolt ----
+rake.add(box(6.4, 0.14, 3.2, steelDark, 0, BH + 0.07, 0));
+rake.add(box(2.2, 1.8, 0.14, steel, 0, BH + 0.9, 0.85), box(2.2, 1.8, 0.14, steel, 0, BH + 0.9, -0.85));
+const bolt = cyl(0.22, 2.2, steelDark, 24); bolt.rotation.x = Math.PI / 2; bolt.position.set(0, BH + 1.25, 0); rake.add(bolt);
+
+// ---- handle: local +Y is the pole axis, pivot at the mount ----
+const handle = new THREE.Group();
+handle.position.set(0, BH + 1.25, 0);
+const tilt = VIEW === "front" ? 0 : -0.40;          // lean toward +X
+handle.rotation.z = tilt; handle.rotation.y = VIEW === "front" ? 0 : 0.0;
+rake.add(handle);
+const poleLen = (DIM.totalH - (BH + 1.25)) - 0;      // standing height 78 in when vertical
+const pr = DIM.poleD / 2;
+const socket = cyl(pr + 0.12, 3.2, steelDark); socket.position.y = 1.4; handle.add(socket);
+const pole = cyl(pr, poleLen - DIM.gripL, steel, 96); pole.position.y = (poleLen - DIM.gripL) / 2; handle.add(pole);
+for (const f of [1 / 3, 2 / 3]) { const j = cyl(pr + 0.04, 0.7, steelDark); j.position.y = (poleLen - DIM.gripL) * f; handle.add(j); }
+const ring = cyl(pr + 0.1, 0.45, red); ring.position.y = poleLen - DIM.gripL + 0.22; handle.add(ring);
+const grip = cyl(DIM.gripD / 2, DIM.gripL - 0.6, foam); grip.position.y = poleLen - DIM.gripL / 2 + 0.15; handle.add(grip);
+const cap = cyl(DIM.gripD / 2 - 0.05, 0.4, foam); cap.position.y = poleLen + 0.1; handle.add(cap);
+
+// ---- label: canvas rotated so the art runs bottom-to-top, logo end at the bottom ----
+async function addLabel() {
+  const name = q.get("label"); if (!name) return;
+  const img = new Image(); img.src = name; await img.decode();
+  const c = document.createElement("canvas"); c.width = img.height; c.height = img.width;
+  const g = c.getContext("2d"); g.translate(0, c.height); g.rotate(-Math.PI / 2); g.drawImage(img, 0, 0);
+  const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 16;
+  const mat = new THREE.MeshPhysicalMaterial({ map: tex, roughness: 0.55, metalness: 0, clearcoat: 0.25, clearcoatRoughness: 0.4, envMapIntensity: 0.6 });
+  mat.toneMapped = false;
+  const lab = sh(new THREE.Mesh(new THREE.CylinderGeometry(pr + 0.012, pr + 0.012, DIM.labelL, 160, 1, true), mat));
+  lab.position.y = DIM.labelStart + DIM.labelL / 2;
+  lab.rotation.y = +(q.get("spin") || -2.1);
+  handle.add(lab);
+}
+
+// ---- ground and light ----
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(600, 600), new THREE.ShadowMaterial({ opacity: 0.16 }));
+ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+const key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(-40, 120, 60); key.castShadow = true;
+key.shadow.mapSize.set(4096, 4096); Object.assign(key.shadow.camera, { left: -60, right: 60, top: 90, bottom: -20, near: 1, far: 300 }); key.shadow.radius = 6;
+const fill = new THREE.DirectionalLight(0xffffff, 1.1); fill.position.set(40, 60, 140);
+scene.add(key, fill, new THREE.HemisphereLight(0xffffff, 0xdfe3e6, 0.9));
+
+// ---- cameras ----
+const cam = new THREE.PerspectiveCamera(24, 1, 1, 2000);
+const P = JSON.parse(q.get("cam") || "null");
+const presets = {
+  hero:    { pos: [-62, 50, 140], at: [6, 34, -2], fov: 30 },
+  closeup: { pos: [-8, 42, 61], at: [12.4, 33.6, -4.5], fov: 19 },
+  front:   { pos: [0, 40, 230], at: [0, 39, 0], fov: 22 },
+};
+const pr_ = P || presets[VIEW];
+cam.position.set(...pr_.pos); cam.lookAt(...pr_.at); if (pr_.fov) { cam.fov = pr_.fov; cam.updateProjectionMatrix(); }
+rake.rotation.y = +(q.get("yaw") || (VIEW === "front" ? 0 : 0.35));
+
+await addLabel();
+renderer.render(scene, cam);
+window.__done = true;
+</script></body></html>
