@@ -1,0 +1,23 @@
+{
+  "entries": {
+    "cmd-1795879171244": {
+      "key": "cmd-1795879171244",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/pdp/photoreal/cmp && cd ~/lawnix-store/brand/pdp/photoreal/cmp && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm && curl -sf -o material.png $U/hf_20261128_151828_0e9b3f69-9f19-4f1e-910e-8d3a42af3050.png && curl -sf -o rust.png $U/hf_20261128_151827_570ceaba-bd31-480a-8ff7-89598839d2e2.png && curl -sf -o pole.png $U/hf_20261128_151827_9d3b3c97-4a5d-4cf2-98d2-65170b8b8724.png && ls\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T15:19:31.244Z",
+      "lastAccessed": "2026-11-28T15:19:31.244Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T15:19:31.244Z"
+    },
+    "cmd-1795879246170": {
+      "key": "cmd-1795879246170",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/cmp && curl -sf -o ours-material.png https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm/hf_20261128_151955_d0b75e95-3ae1-455b-9aef-e3f6c0234b0c.png && ls\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T15:20:46.170Z",
+      "lastAccessed": "2026-11-28T15:20:46.170Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T15:20:46.170Z"
+    }
+  },
+  "version": "3.0.0"
+}
