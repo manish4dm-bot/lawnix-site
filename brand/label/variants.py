@@ -101,22 +101,44 @@ def v1():
     X0 = split + slant + 10.0                 # shared left edge for the big words
     ch_h = FACE * 0.34
     ch_x = L - M - ch_h * 0.62                # shared right edge for arrows
-    size = fit_text(HERO, BI, ch_x - 8 - X0, FACE * 0.84 / CAP, tracking=0.6)
+    size = fit_text(HERO, BI, ch_x - 8 - X0, FACE * 0.78 / CAP, tracking=0.6)   # 78%: stays fully visible on a round tube
     hd, hw = text_path(HERO, BI, size, X0, FACE / 2 + size * CAP / 2, tracking=0.6)
     f.append(f'<path d="{hd}" fill="{INK}"/>')
     f.append(chevrons(ch_x, (FACE - ch_h) / 2, ch_h, n=1, color=INK))
-    # back face on the same grid
+    # back face: one centre line for LX, 30", the phrase and the arrows.
+    # The visible back face is y FACE..FACE+FACE (the last 3 mm is the hidden overlap).
     bk = [f'<rect x="{-BLEED}" y="{FACE}" width="{L + 2 * BLEED}" height="{BF + BLEED}" fill="{INK}"/>']
-    mk_h = 24.0
-    mk, mw = logo("lawnix-mark-white.svg", M, FACE + (BF - mk_h) / 2, mk_h, "b1")
-    bk.append(mk)
-    ps = fit_text(PHRASE, BI, ch_x - ch_h * 0.42 - 8 - X0, BF * 0.56 / CAP)
-    pd, pw = text_path(PHRASE, BI, ps, X0, FACE + 4.5 + ps * CAP)
+    vis_mid = FACE + FACE / 2
+    gap, spec_size = 3.6, 5.2
+    spec_cap = spec_size * CAP
+    ps = fit_text(PHRASE, BI, ch_x - ch_h * 0.42 - 8 - X0, 21.5 / CAP)
+    cap = ps * CAP
+    block = cap + gap + spec_cap
+    base = vis_mid - block / 2 + cap                 # phrase baseline
+    mid = base - cap / 2                             # shared centre line
+    pd, pw = text_path(PHRASE, BI, ps, X0, base)
     bk.append(f'<path d="{pd}" fill="{LIME}"/>')
-    ss = fit_text(SPEC, BB, pw, 7.5, tracking=0.4)
-    sd, _ = text_path(SPEC, BB, ss, X0, H - 4.8, tracking=0.4)
+    spec1 = "304 STAINLESS STEEL  /  LAWNIXINDUSTRY.COM"
+    ss = min(spec_size, fit_text(spec1, BB, pw, spec_size, tracking=0.5))
+    sd, _ = text_path(spec1, BB, ss, X0, base + gap + ss * CAP, tracking=0.5)
     bk.append(f'<path d="{sd}" fill="{WHITE}"/>')
-    bk.append(chevrons(ch_x - ch_h * 0.42, FACE + (BF - ch_h) / 2, ch_h, n=2, color=LIME))
+    # LX mark centred on the line, left edge on the margin
+    mk_h = cap * 1.25
+    mk, mw = logo("lawnix-mark-white.svg", M, mid - mk_h / 2, mk_h, "b1")
+    bk.append(mk)
+    # big 30" centred in the slot between the mark and the divider, same cap height and baseline as the phrase
+    div_x = X0 - 6.0
+    num = '30"'
+    _, nw = text_path(num, BI, ps, 0, 0, tracking=0.3)
+    nx = (M + mw + div_x) / 2 - nw / 2
+    nd, _ = text_path(num, BI, ps, nx, base, tracking=0.3)
+    bk.append(f'<path d="{nd}" fill="{WHITE}"/>')
+    lbl_size = 3.4
+    ld, lw2 = text_path("FRAME", BB, lbl_size, 0, 0, tracking=0.9)
+    ld, _ = text_path("FRAME", BB, lbl_size, nx + (nw - lw2) / 2, base + gap + lbl_size * CAP, tracking=0.9)
+    bk.append(f'<path d="{ld}" fill="{LIME}"/>')
+    bk.append(f'<path d="M{div_x + slant * 0.25:.2f} {mid - cap / 2 - 1:.2f} L{div_x - slant * 0.25:.2f} {base + gap + spec_cap + 1:.2f}" stroke="{LIME}" stroke-width="0.9"/>')
+    bk.append(chevrons(ch_x - ch_h * 0.42, mid - ch_h / 2, ch_h, n=2, color=LIME))
     return wrap("".join(f), "".join(bk), "Pro Split")
 
 

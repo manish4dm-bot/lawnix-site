@@ -98,7 +98,7 @@ const presets = {
   hero:    { pos: [-62, 50, 140], at: [6, 34, -2], fov: 30 },
   closeup: { pos: [-8, 42, 61], at: [12.4, 33.6, -4.5], fov: 19 },
   front:   { pos: [0, 40, 230], at: [0, 39, 0], fov: 22 },
-  pole:    { pos: [34.2, 6.5, 44], at: [34.2, 2.25, 0], fov: 12 },
+  pole:    { pos: [34.2, 2.25, 44], at: [34.2, 2.25, 0], fov: 12 },
 };
 const pr_ = P || presets[VIEW];
 cam.position.set(...pr_.pos); cam.lookAt(...pr_.at); if (pr_.fov) { cam.fov = pr_.fov; cam.updateProjectionMatrix(); }
