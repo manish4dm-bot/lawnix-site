@@ -26,6 +26,24 @@
       "lastAccessed": "2026-11-28T13:58:31.757Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T13:58:31.757Z"
+    },
+    "cmd-1795874844365": {
+      "key": "cmd-1795874844365",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/img3 && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o man-a.png $U/hf_20261128_140605_7c9c1b8b-5c3a-41d9-a7a9-6a6f94a8f59c.png; curl -sf -o man-b.png $U/hf_20261128_140602_9e5bdd2b-e862-4b1f-92ba-df45e2c08450.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB').resize((800,800)) for f in ['man-a.png','man-b.png']]\\nc=Image.new('RGB',(1610,800),'#ccc')\\nfor k in range(2): c.paste(t[k],(k*810,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/man.jpg',quality=90)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T14:07:24.365Z",
+      "lastAccessed": "2026-11-28T14:07:24.365Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T14:07:24.365Z"
+    },
+    "cmd-1795874854237": {
+      "key": "cmd-1795874854237",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/img3 && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\na=Image.open('man-a.png').convert('RGB'); b=Image.open('man-b.png').convert('RGB'); W,H=a.size\\nza=a.crop((int(W*0.3),int(H*0.62),int(W*0.7),int(H*0.92))).resize((800,600))\\nzb=b.crop((int(W*0.35),int(H*0.68),int(W*0.75),int(H*0.98))).resize((800,600))\\nr=Image.open('../../approved/03-source.png').convert('RGB').resize((600,600))\\nc=Image.new('RGB',(2220,600),'white'); c.paste(za,(0,0)); c.paste(zb,(810,0)); c.paste(r,(1620,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/hz.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T14:07:34.237Z",
+      "lastAccessed": "2026-11-28T14:07:34.237Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T14:07:34.237Z"
     }
   },
   "version": "3.0.0"
