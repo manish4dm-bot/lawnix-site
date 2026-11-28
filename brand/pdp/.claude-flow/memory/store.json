@@ -143,6 +143,15 @@
       "lastAccessed": "2026-11-28T14:08:40.574Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T14:08:40.574Z"
+    },
+    "cmd-1795875111810": {
+      "key": "cmd-1795875111810",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp && ls ../fonts/ && cat > $TMPDIR/s3e.py <<'EOF'\\nimport sys; sys.path.insert(0,'/Users/manishkumar/lawnix-store/brand/pdp'); sys.argv=['x','draft']\\nimport build_pdp as b\\nfrom playwright.sync_api import sync_playwright\\nfrom PIL import Image\\nA=b.HERE/'approved'\\nshield='<svg width=\\\"70\\\" height=\\\"80\\\" viewBox=\\\"0 0 24 28\\\"><path d=\\\"M12 1 L22 5 V13 C22 20 17.5 24.5 12 27 C6.5 24.5 2 20 2 13 V5 Z\\\" fill=\\\"#BED62C\\\" stroke=\\\"#131312\\\" stroke-width=\\\"1.6\\\"/><path d=\\\"M7 14 L10.5 17.5 L17 10\\\" fill=\\\"none\\\" stroke=\\\"#131312\\\" stroke-width=\\\"2.4\\\" stroke-linecap=\\\"round\\\" stroke-linejoin=\\\"round\\\"/></svg>'\\ndef pill(t,s):\\n    return f'''<div style=\\\"background:rgba(19,19,18,.86);border-left:0;border:2px solid rgba(255,255,255,.18);border-radius:14px;padding:16px 22px;backdrop-filter:blur(6px)\\\">\\n<div style=\\\"display:flex;align-items:center;gap:12px\\\"><div style=\\\"width:14px;height:14px;background:#BED62C;border-radius:3px;transform:rotate(45deg)\\\"></div><div class=\\\"h\\\" style=\\\"font-size:36px;color:#fff;font-style:normal\\\">{t}</div></div>\\n<div style=\\\"font-size:22px;color:#d9dccf;margin:6px 0 0 26px\\\">{s}</div></div>'''\\ndef s3():\\n    hero=b.u(A/'03-hero-man.png')\\n    return f'''<img class=\\\"abs\\\" src=\\\"{hero}\\\" style=\\\"inset:0;width:1600px;height:1600px\\\">\\n<div class=\\\"abs\\\" style=\\\"left:0;top:0;width:1600px;height:620px;background:linear-gradient(180deg,rgba(10,12,8,.78) 0%,rgba(10,12,8,.45) 55%,rgba(10,12,8,0) 100%)\\\"></div>\\n<div class=\\\"abs\\\" style=\\\"left:70px;top:70px;width:760px\\\">\\n<div style=\\\"display:flex;align-items:center;gap:22px\\\">{shield}<div class=\\\"k lime\\\" style=\\\"font-size:30px;letter-spacing:5px\\\">Built to live outside</div></div>\\n<div class=\\\"h\\\" style=\\\"font-size:150px;color:#fff;line-height:.86;margin-top:18px\\\">Rust<br><span class=\\\"lime\\\">resistant.</span></div>\\n<div style=\\\"margin-top:28px;display:inline-block;background:#BED62C;padding:10px 22px;border-radius:8px\\\"><span class=\\\"h\\\" style=\\\"font-size:46px;font-style:normal;color:#131312\\\">304 Stainless Steel</span></div>\\n<div style=\\\"font-size: …[truncated]\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T14:11:51.810Z",
+      "lastAccessed": "2026-11-28T14:11:51.810Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T14:11:51.810Z"
     }
   },
   "version": "3.0.0"
