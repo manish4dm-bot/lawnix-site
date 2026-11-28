@@ -17,6 +17,33 @@
       "lastAccessed": "2026-11-28T11:08:29.608Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T11:08:29.608Z"
+    },
+    "cmd-1795865314541": {
+      "key": "cmd-1795865314541",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nm=Image.open('product-images/open-frame/renders/main.png').convert('RGB')\\nc=Image.new('RGB',(900,420),'white')\\nfor x,s in ((20,380),(440,200),(680,150)):\\n    c.paste(m.resize((s,s),Image.LANCZOS),(x,20))\\nc.save('label/variants/phone-tile-test.png'); c.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/tile.png')\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:28:34.541Z",
+      "lastAccessed": "2026-11-28T11:28:34.541Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:28:34.541Z"
+    },
+    "cmd-1795866449547": {
+      "key": "cmd-1795866449547",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand && mkdir -p render3d/ref && cp /private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/images/1.png render3d/ref/supplier-callouts.png && cp /private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/images/2.png render3d/ref/supplier-dimensions.png && ~/.venvs/onetake/bin/python - <<'EOF'\\nfrom PIL import Image\\nW_mm, H_mm, B = 406.0, 88.8, 3.0\\nfor n in ('1-pro-split','4-site-grade'):\\n    im = Image.open(f'label/variants/{n}.png').convert('RGB')\\n    s = im.width / W_mm\\n    # trim bleed; keep one full circumference (79.8 mm) of height\\n    crop = im.crop((round(B*s), round(B*s), round((B+400)*s), round((B+79.8)*s)))\\n    crop.save(f'render3d/label-{n}.png'); print(n, crop.size)\\nEOF\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:47:29.547Z",
+      "lastAccessed": "2026-11-28T11:47:29.547Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:47:29.547Z"
+    },
+    "cmd-1795867691907": {
+      "key": "cmd-1795867691907",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand && cat > $TMPDIR/up2.txt <<'EOF'\\nrender3d/ref/supplier-callouts.png|https://upload.higgsfield.ai/user_3Eky4zgZ8akRWFxrqGqBguKbeZm/40c72e5e-8405-4021-8a15-30c6911da000.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAYPNTVMCGQ6OGKVMA%2F20261128%2Feu-north-1%2Fs3%2Faws4_request&X-Amz-Date=20261128T120731Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=content-type%3Bhost%3Bif-none-match&X-Amz-Security-Token=[redacted]G%2FrkqyymxMrlLarjbQmCXVh0twV5GKsfrueg4x88TGK88CryIANTLOiplDfo0HYeyUcY7x7x0qT9KPWNGPSUlq0%2B%2FvWo%2Bk1DikVmAVX78lgdWmKmR1vXfDCzScVbMF5ORAz7VycoLHNR7eRY%2BBKN%2FZSpDQVWASuYlGKeqLEZggX8N0RcKiqVeGiftESRITO6LW%2FzU7bnRvxFXdCdgRzzuNCJLChltxNX5qtAMKhudxQBHGsPmuWxARkiRn956%2F6GRyUVD8%2Bsoi586IGB7IDawSHdkLw7kLsK7PplzDfKDJLXDLviWELeXOfJLK%2BFFcQd0BmuzvHIuyJfMMVGO7xP4M86wTxbrBowZtAtS7guDjL4wj7S%2Fz%2FUYgmTeYGlaZ8FNyojMTJ5%2FFaRuQm%2Bcn4Q6WKRTYsq7kmwEzocCXziKvS5zAYTCEAHx8AZ3flW4KsKzseR0rCqGXe6o1WRoy79RWtZDUzagk9m%2FuXHpv1BDr2LcDsLXp2GjerwEnk0xvRgNbMkNomvHDvANLyiJuLI5uxJkbmJkAs0e4ZiG%2B%2F837688ovhtkfe52a70GgmGu3voVyiPfwCiIH1s%2BKYoRhgMJnDqtgGOpEB6Cp1%2Bl%2FfwdcQHlZB6PzbHMJDsp4glNFe1yz9VY4nN9WRyMGAlRBVv1s3kFFXCysawuG6t4XXiXscF%2FdIN4YcIH%2BEgENKhnGNvP12MTASkYd3N1zxhvpPViEQcvB%2BEmxwmSUxDeynzlDldWm685wzoISNi9Dgc%2F7CoN7k%2Bp8TJ55x%2B3KOfqbYHA8gf2ZGd2OB5A%3D%3D&X-Amz-Signature=29b8ff94460722de6bf760e7c7da5755443a127173f8e50f7d9d914ae64d02fb\\nlabel/variants/1-pro-split.png|https://upload.higgsfield.ai/user_3Eky4zgZ8akRWFxrqGqBguKbeZm/1bfe3805-ac53-4f09-b7f6-1a2fd1607b0c.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAYPNTVMCGU72GT22D%2F20261128%2Feu-north-1%2Fs3%2Faws4_request&X-Amz-Date=20261128T120730Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=content-type%3Bhost%3Bif-none-match&X-Amz-Security-Token=[redacted]TRWkx%2FWK1b2nVacF7xSJpp8jvDH3N3Du%2By3wdu8X807EFICbXdH2NvA00jwyuxjrPAO8Vcl9pku9LZxSKKWOejDNAKevKllISic6a4kEpfvkUZFKF9rKQCODfWf1nX1ZYaHqz8cOvkwemSi%2BqStWdaZV8hj1ZFGC00C2DYc0hX7xCRVt5eXX9d8l1w4rJDMHrDmmWXQxGL5ivTEo7zVHBtbuLJmAV%2 …[truncated]\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:08:11.907Z",
+      "lastAccessed": "2026-11-28T12:08:11.907Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:08:11.907Z"
     }
   },
   "version": "3.0.0"

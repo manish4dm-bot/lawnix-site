@@ -1,0 +1,23 @@
+{
+  "entries": {
+    "cmd-1795868832453": {
+      "key": "cmd-1795868832453",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/pdp/photoreal/v3 && cd ~/lawnix-store/brand/pdp/photoreal/v3 && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o main.png $U/hf_20261128_122545_3f10819f-63be-44b2-a7bc-514d1cf8025f.png; curl -sf -o label-soil.png $U/hf_20261128_122544_ab677ab2-86a1-4eef-a3eb-de30bd50d86d.png; curl -sf -o front.png $U/hf_20261128_122545_f1fbdacd-e379-4d8a-9f43-f844b90df589.png; curl -sf -o frame-soil.png $U/hf_20261128_122544_0cfd9f6f-199c-4d5c-85a6-34d462987f25.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB').resize((700,700)) for f in ['main.png','label-soil.png','front.png','frame-soil.png']]\\nc=Image.new('RGB',(1410,1410),'#ccc')\\nfor k,im in enumerate(t): c.paste(im,((k%2)*710,(k//2)*710))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/v3a.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:27:12.453Z",
+      "lastAccessed": "2026-11-28T12:27:12.453Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:27:12.453Z"
+    },
+    "cmd-1795868888662": {
+      "key": "cmd-1795868888662",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/v3 && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o in-use.png $U/hf_20261128_122635_45de8764-4c54-4b4c-a82f-074095e40b69.png; curl -sf -o step1.png $U/hf_20261128_122701_3702e690-8a52-455b-9121-52f3e870e26e.png; curl -sf -o step3.png $U/hf_20261128_122701_a2edf51f-e5e6-462c-82c9-0bf3c38baba6.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB').resize((640,640)) for f in ['in-use.png','step1.png','step3.png']]\\nc=Image.new('RGB',(1940,640),'#ccc')\\nfor k,im in enumerate(t): c.paste(im,(k*650,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/v3b.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:28:08.662Z",
+      "lastAccessed": "2026-11-28T12:28:08.662Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:28:08.662Z"
+    }
+  },
+  "version": "3.0.0"
+}

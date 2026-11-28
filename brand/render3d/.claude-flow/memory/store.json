@@ -125,6 +125,33 @@
       "lastAccessed": "2026-11-28T12:12:26.329Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T12:12:26.329Z"
+    },
+    "cmd-1795868589233": {
+      "key": "cmd-1795868589233",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && python3 - <<'EOF'\\np='scene.html'; s=open(p).read()\\ndef rep(a,b):\\n    global s\\n    assert a in s, a[:60]; s=s.replace(a,b)\\nrep('''  frameL: 30, frameW: 10, barH: 1.0, barT: 0.12,     // outer flat bar\\n  rodD: 0.40, rods: [-3, -1, 1, 3],                  // inner round rods (z positions)\\n  cross: [-3, 3],                                    // centre cross bars (x positions)''',\\n'''  // Measured from the supplier photos (top view + close-up):\\n  frameL: 30, frameW: 10, barH: 1.0, barT: 0.08,     // outer frame: thin flat bar on edge, 1 in tall\\n  bar: 0.55, bars: [-2.5, 0, 2.5],                   // 3 inner SQUARE bars, full length, 4 equal gaps\\n  plateX: 2.7, plateH: 1.7, plateT: 0.1,             // 2 upright cross plates across the full width, 5.4 in apart\\n  pivotD: 0.8,                                       // horizontal pivot tube between the plates''')\\nrep('''for (const z of DIM.rods) { const r = cyl(DIM.rodD / 2, L - 2 * BT, steel); r.rotation.z = Math.PI / 2; r.position.set(0, BH * 0.45, z); rake.add(r); }\\nfor (const x of DIM.cross) rake.add(box(BT, BH, W - 2 * BT, steel, x, BH / 2, 0));\\n// ---- centre mount: base plate, two cheeks, bolt ----\\nrake.add(box(6.4, 0.14, 3.2, steelDark, 0, BH + 0.07, 0));\\nrake.add(box(2.2, 1.8, 0.14, steel, 0, BH + 0.9, 0.85), box(2.2, 1.8, 0.14, steel, 0, BH + 0.9, -0.85));\\nconst bolt = cyl(0.22, 2.2, steelDark, 24); bolt.rotation.x = Math.PI / 2; bolt.position.set(0, BH + 1.25, 0); rake.add(bolt);''',\\n'''// inner square bars, welded into the end bars, top flush with the frame top\\nfor (const z of DIM.bars) rake.add(box(L - 2 * BT, DIM.bar, DIM.bar, steel, 0, BH - DIM.bar / 2, z));\\n// two upright cross plates spanning the width, sitting on the bars (notched in), welded to the side bars\\nfor (const x of [-DIM.plateX, DIM.plateX]) rake.add(box(DIM.plateT, DIM.plateH, W - 2 * BT, steel, x, DIM.plateH / 2, 0));\\n// small weld beads where each plate meets each bar\\nfor (const x of [-DIM.plateX, DIM.plateX])  …[truncated]\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:23:09.233Z",
+      "lastAccessed": "2026-11-28T12:23:09.233Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:23:09.233Z"
+    },
+    "cmd-1795868620519": {
+      "key": "cmd-1795868620519",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && for sp in 0 1.5708 3.1416 -1.5708; do ~/.venvs/onetake/bin/python render.py $TMPDIR/c$sp.png \\\"label=label-1-pro-split.png&view=hero&size=450&spin=$sp&cam=%7B%22pos%22%3A%5B-12%2C18%2C40%5D%2C%22at%22%3A%5B-1.7%2C12.6%2C-4.75%5D%2C%22fov%22%3A30%7D\\\" 2>&1 | grep -iv \\\"trust settings\\\\|rendered\\\"; done; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image; import os; T=os.environ['TMPDIR']\\nt=[Image.open(f'{T}/c{n}.png').convert('RGB') for n in ['0','1.5708','3.1416','-1.5708']]\\nc=Image.new('RGB',(1830,450),'#ccc')\\nfor k,im in enumerate(t): c.paste(im,(k*460,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/spin2.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:23:40.519Z",
+      "lastAccessed": "2026-11-28T12:23:40.519Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:23:40.519Z"
+    },
+    "cmd-1795868656476": {
+      "key": "cmd-1795868656476",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && python3 - <<'EOF'\\np='scene.html'; s=open(p).read()\\ndef rep(a,b):\\n    global s\\n    assert a in s, a[:60]; s=s.replace(a,b)\\nrep('lab.rotation.y = +(q.get(\\\"spin\\\") || -2.1);','lab.rotation.y = +(q.get(\\\"spin\\\") || -1.5708);   // front face (LAWNIX + HEAVY DUTY) toward the camera')\\nimport re\\ns=re.sub(r'  hero:    \\\\{ pos: \\\\[[^\\\\]]*\\\\], at: \\\\[[^\\\\]]*\\\\], fov: \\\\d+ \\\\},','  hero:    { pos: [-55, 55, 150], at: [0, 34, -14], fov: 30 },',s)\\ns=re.sub(r'  closeup: \\\\{ pos: \\\\[[^\\\\]]*\\\\], at: \\\\[[^\\\\]]*\\\\], fov: \\\\d+ \\\\},','  closeup: { pos: [-14, 20, 46], at: [-1.7, 12.0, -4.5], fov: 30 },',s)\\nopen(p,'w').write(s)\\nEOF\\ngrep -n \\\"hero:\\\\|closeup:\\\" scene.html; R() { ~/.venvs/onetake/bin/python render.py \\\"$1\\\" \\\"$2\\\" 2>&1 | grep -iv \\\"trust settings\\\\|rendered\\\"; }; L=label=label-1-pro-split.png\\nR pdp/main.png \\\"$L&view=hero&size=2048\\\"\\nR pdp/closeup.png \\\"$L&view=closeup&size=2048\\\"\\nR pdp/front.png \\\"$L&view=front&size=2048&spin=-1.5708\\\"\\nR pdp/top.png \\\"view=front&size=1400&yaw=0&nohandle=1&up=z&cam=%7B%22pos%22%3A%5B0%2C70%2C0%5D%2C%22at%22%3A%5B0%2C0%2C0%5D%2C%22fov%22%3A28%7D\\\"\\nR pdp/frame-detail.png \\\"$L&view=hero&size=2048&cam=%7B%22pos%22%3A%5B-20%2C14%2C26%5D%2C%22at%22%3A%5B0%2C1%2C0%5D%2C%22fov%22%3A34%7D\\\"\\nR pdp/pole-front.png \\\"$L&view=pole&w=2000&h=700&spin=-1.5708\\\"; R pdp/pole-back.png \\\"$L&view=pole&w=2000&h=700&spin=1.5708\\\"\\n~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f'pdp/{n}.png').convert('RGB').resize((500,500)) for n in ['main','closeup','front','frame-detail']]\\nc=Image.new('RGB',(2030,500),'#ccc')\\nfor k,im in enumerate(t): c.paste(im,(k*510,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/bp.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:24:16.476Z",
+      "lastAccessed": "2026-11-28T12:24:16.476Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:24:16.476Z"
     }
   },
   "version": "3.0.0"

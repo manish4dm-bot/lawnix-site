@@ -15,7 +15,7 @@ from playwright.sync_api import sync_playwright
 HERE = Path(__file__).resolve().parent
 BRAND = HERE.parent
 R = BRAND / "render3d" / "pdp"
-PR = HERE / "photoreal"
+PR = HERE / "photoreal" / "v3"
 PHOTOS = HERE / "photos"
 FONTS = BRAND / "fonts"
 LABEL_FLAT = BRAND / "label" / "variants" / "1-pro-split.png"
@@ -104,7 +104,7 @@ def s1():
 
 def s2():
     return f"""
-<img class="abs" src="{u(PR / 'label-soil.png')}" style="left:0;top:0;width:1600px;height:1060px;object-fit:cover;object-position:50% 42%">
+<img class="abs" src="{u(PR / 'label-soil.png')}" style="left:0;top:0;width:1600px;height:1060px;object-fit:cover;object-position:50% 18%">
 <div class="abs bar" style="left:0;top:70px;padding:36px 70px 40px 80px;clip-path:polygon(0 0,100% 0,calc(100% - 50px) 100%,0 100%)">
   <div class="k lime" style="font-size:28px">The Lawnix handle wrap</div>
   <div class="h" style="font-size:96px;margin-top:6px">Built heavy duty.<br><span class="lime">Looks it too.</span></div></div>
@@ -147,7 +147,7 @@ def s5():
 
 
 def s6():
-    pts = [("Open frame", "Stainless bars with gaps let material fall into dips."), ("Bolted center mount", "Handle meets the frame in the middle, tracks straight."),
+    pts = [("Open frame", "Three square bars with open gaps let material fall into the dips."), ("Twin cross plates", "Two welded upright plates and a pivot tube keep the frame flat as you push and pull."),
            (SPEC["pole"], "Assemble by hand, store it short."), ("Foam grip", "Soft, non-slip hold at the top.")]
     rows = "".join(f'<div style="margin-bottom:34px"><div class="h lime" style="font-size:64px">{a}</div><div style="font-size:32px;line-height:1.3;color:#e8eadf;max-width:620px">{b}</div></div>' for a, b in pts)
     return f'''<img class="abs" src="{u(PR / 'frame-soil.png')}" style="left:-300px;top:0;width:1600px;height:1600px;object-fit:cover">

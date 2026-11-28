@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "seq": 0,
+      "length": 1,
+      "headHash": "sha256:6c081103ff2b6124add4d8c638b0bb29984a009f5c24fbcea617c3564afdf38d",
+      "prevAnchorHash": null,
+      "ts": 1795868832347,
+      "event": "append",
+      "hash": "a27d3a1a0ec03111a34efe7f19e7f3f4145504ce78ed39773ed1c2915a24f98d"
+    },
+    {
+      "seq": 1,
+      "length": 2,
+      "headHash": "sha256:5b0857635afa2a52a2813112737e584645eac2d374cb79889f45700176309cc1",
+      "prevAnchorHash": "a27d3a1a0ec03111a34efe7f19e7f3f4145504ce78ed39773ed1c2915a24f98d",
+      "ts": 1795868888586,
+      "event": "append",
+      "hash": "a7677df0249bbead94c946c9227e365a04145cab2b9219c6fe4418a5d94a65e8"
+    }
+  ]
+}
