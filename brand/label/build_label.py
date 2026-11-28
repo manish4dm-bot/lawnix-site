@@ -35,8 +35,10 @@ W_H = round(CIRC + OVERLAP, 1)   # 82.8 mm unrolled height
 FACE = CIRC / 2                  # one visible face of the tube, 39.9 mm
 BLEED = 3.0
 
-PHRASE = "LAWN LEVELING RAKE"   # top Amazon search phrase for the category
-SPEC_LINE = "30\" PLATE  /  304 STAINLESS STEEL  /  LAWNIXINDUSTRY.COM"
+HERO = "HEAVY DUTY"              # front face, as large as the tube allows (owner's choice)
+PHRASE = "LAWN LEVELING RAKE"   # back face: top Amazon search phrase for the category
+SPEC_LINE = "30\" FRAME  /  304 STAINLESS STEEL  /  LAWNIXINDUSTRY.COM"
+CAP = 0.70                       # Barlow Condensed cap height as a share of the font size
 
 
 def text_path(text: str, font_file: str, size_mm: float, x: float, y: float, tracking: float = 0.0) -> tuple[str, float]:
@@ -98,13 +100,14 @@ def handle_wrap(guides: bool) -> str:
     parts.append(logo)
     tag_d, _ = text_path("POWER  PRECISION  PERFORMANCE", "BarlowCondensed-Bold.ttf", 3.2, 13, (FACE + logo_h) / 2 + 4.2, tracking=0.55)
     parts.append(f'<path d="{tag_d}" fill="{LIME}"/>')
-    # Phrase: as large as the face allows (cap height ~ 62% of the face)
+    # HERO: as large as the face allows: caps fill ~84% of the visible face height
     avail = L - (split + slant) - 30
-    size = fit_text(PHRASE, "BarlowCondensed-BlackItalic.ttf", avail, FACE * 0.86)
-    ph_d, ph_w = text_path(PHRASE, "BarlowCondensed-BlackItalic.ttf", size, 0, 0)
+    size = fit_text(HERO, "BarlowCondensed-BlackItalic.ttf", avail, FACE * 0.84 / CAP, tracking=0.6)
+    ph_d, ph_w = text_path(HERO, "BarlowCondensed-BlackItalic.ttf", size, 0, 0, tracking=0.6)
     px = split + slant + 14 + (avail - ph_w) / 2
-    base = FACE / 2 + size * 0.35
-    ph_d, _ = text_path(PHRASE, "BarlowCondensed-BlackItalic.ttf", size, px, base)
+    base = FACE / 2 + size * CAP / 2
+    ph_d, _ = text_path(HERO, "BarlowCondensed-BlackItalic.ttf", size, px, base, tracking=0.6)
+    print(f"HERO cap height {size * CAP:.1f} mm on a {FACE:.1f} mm face")
     parts.append(f'<path d="{ph_d}" fill="{INK}"/>')
     parts.append(chevrons(L - 13, FACE * 0.3, FACE * 0.4, n=1, color=INK))
     # ---------- Face B (back, y FACE..H): black field, specs + mark ----------
@@ -112,12 +115,15 @@ def handle_wrap(guides: bool) -> str:
     parts.append(f'<rect x="{-BLEED}" y="{FACE}" width="{L + 2 * BLEED}" height="1.2" fill="{LIME}"/>')
     mark, mw = embed_logo("lawnix-mark-white.svg", 12, FACE + (H - FACE - 22) / 2, 22, "mk")
     parts.append(mark)
-    sp_size = fit_text(SPEC_LINE, "BarlowCondensed-Bold.ttf", L - mw - 70, 11, tracking=0.4)
-    sp_d, sp_w = text_path(SPEC_LINE, "BarlowCondensed-Bold.ttf", sp_size, 0, 0, tracking=0.4)
     sx = 12 + mw + 14
-    sp_d, _ = text_path(SPEC_LINE, "BarlowCondensed-Bold.ttf", sp_size, sx, FACE + (H - FACE) / 2 + sp_size * 0.36, tracking=0.4)
+    bf = H - FACE                                   # back face height
+    ph_size = fit_text(PHRASE, "BarlowCondensed-BlackItalic.ttf", L - sx - 40, bf * 0.56 / CAP)
+    ph2, ph2_w = text_path(PHRASE, "BarlowCondensed-BlackItalic.ttf", ph_size, sx, FACE + 4 + ph_size * CAP)
+    parts.append(f'<path d="{ph2}" fill="{LIME}"/>')
+    sp_size = fit_text(SPEC_LINE, "BarlowCondensed-Bold.ttf", ph2_w, 7.5, tracking=0.4)
+    sp_d, sp_w = text_path(SPEC_LINE, "BarlowCondensed-Bold.ttf", sp_size, sx, H - 4.5, tracking=0.4)
     parts.append(f'<path d="{sp_d}" fill="{WHITE}"/>')
-    parts.append(chevrons(sx + sp_w + 10, FACE + (H - FACE) / 2 - 6, 12, n=3))
+    parts.append(chevrons(sx + max(ph2_w, sp_w) + 10, FACE + bf / 2 - 7, 14, n=2))
     g = ""
     if guides:
         g = (f'<g fill="none" stroke-width="0.25">'

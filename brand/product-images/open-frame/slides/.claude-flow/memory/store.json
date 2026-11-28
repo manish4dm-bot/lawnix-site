@@ -1,0 +1,14 @@
+{
+  "entries": {
+    "cmd-1795864992400": {
+      "key": "cmd-1795864992400",
+      "value": "{\"command\":\"cd ~/lawnix-store && ~/.venvs/onetake/bin/python brand/product-images/open-frame/build_slides.py 2>&1 | grep -v \\\"trust settings\\\" && cd brand/product-images/open-frame/slides && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image; import glob\\nfs=sorted(glob.glob('*.jpg')); print(fs)\\nt=[Image.open(f).resize((600,600)) for f in fs]\\nc=Image.new('RGB',(4*610,2*610),'white')\\nfor k,im in enumerate(t): c.paste(im,((k%4)*610,(k//4)*610))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/stack.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:23:12.400Z",
+      "lastAccessed": "2026-11-28T11:23:12.400Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:23:12.400Z"
+    }
+  },
+  "version": "3.0.0"
+}

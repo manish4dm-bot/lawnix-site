@@ -36,6 +36,15 @@
       "ts": 1795864696688,
       "event": "append",
       "hash": "d6c262603d6c6548b410c965ea5ec6f76f1cf36b92676bcf5ec6bd5cc48b5b03"
+    },
+    {
+      "seq": 4,
+      "length": 5,
+      "headHash": "sha256:7d7c17e988b39a5a4c6ef2802eccba14f36e0802e10bb8f61a116ed0849ff50c",
+      "prevAnchorHash": "d6c262603d6c6548b410c965ea5ec6f76f1cf36b92676bcf5ec6bd5cc48b5b03",
+      "ts": 1795864717448,
+      "event": "append",
+      "hash": "cc6378d280a8c0e300d89851edefbce9e25426c31a5080265c6ff2ef8ab0e201"
     }
   ]
 }

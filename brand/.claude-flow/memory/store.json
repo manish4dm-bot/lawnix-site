@@ -1,0 +1,23 @@
+{
+  "entries": {
+    "cmd-1795864097864": {
+      "key": "cmd-1795864097864",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand && mkdir -p brand-registry && python3 - <<'EOF'\\nfrom PIL import Image\\nsrc='vector/logo/png/lawnix-full-black.png'\\nim=Image.open(src).convert('RGBA'); print(im.size)\\nbb=im.getbbox(); im=im.crop(bb)\\npad=int(max(im.size)*0.08)\\nW,H=im.width+2*pad, im.height+2*pad\\nfor bg,name in (((255,255,255),'lawnix-logo-brand-registry-white.png'),((19,19,18),'lawnix-logo-brand-registry-black.png')):\\n    s = src if bg[0]>100 else 'vector/logo/png/lawnix-full-white.png'\\n    l=Image.open(s).convert('RGBA'); l=l.crop(l.getbbox())\\n    c=Image.new('RGB',(l.width+2*pad,l.height+2*pad),bg); c.paste(l,(pad,pad),l)\\n    c.save('brand-registry/'+name); c.save('brand-registry/'+name.replace('.png','.jpg'),quality=95); print(name,c.size)\\nEOF\\nls brand-registry\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:08:17.864Z",
+      "lastAccessed": "2026-11-28T11:08:17.864Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:08:17.864Z"
+    },
+    "cmd-1795864109608": {
+      "key": "cmd-1795864109608",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand && ~/.venvs/onetake/bin/python - <<'EOF' 2>&1 | grep -v \\\"trust settings\\\"\\nfrom playwright.sync_api import sync_playwright\\nsvg=open('vector/labels/label-v3.svg').read()\\nwith sync_playwright() as pw:\\n    b=pw.chromium.launch(); pg=b.new_page(viewport={'width':682,'height':2048})\\n    pg.set_content('<html><body style=\\\"margin:0;background:#888\\\">'+svg+'</body></html>')\\n    pg.screenshot(path='brand-registry/label-v3-preview.png'); b.close()\\nEOF\\npython3 -c \\\"\\nfrom PIL import Image; im=Image.open('brand-registry/label-v3-preview.png'); im.rotate(90,expand=True).resize((1024,341)).save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/label.png')\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:08:29.608Z",
+      "lastAccessed": "2026-11-28T11:08:29.608Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:08:29.608Z"
+    }
+  },
+  "version": "3.0.0"
+}

@@ -1,0 +1,14 @@
+{
+  "entries": {
+    "cmd-1795864933591": {
+      "key": "cmd-1795864933591",
+      "value": "{\"command\":\"D=~/lawnix-store/brand/product-images/open-frame && mkdir -p $D/renders && cd $D/renders && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o main.png $U/hf_20261128_112106_b5e73796-d1a0-422a-921f-ad4c6d77f799.png; curl -sf -o flatlay.png $U/hf_20261128_112107_a56be4b0-c327-421f-be6e-2775d1e16e3b.png; curl -sf -o in-use.png $U/hf_20261128_112106_86bd7c29-6235-4d69-a22e-f263f324c4cc.png; curl -sf -o label-closeup.png $U/hf_20261128_112106_4600f1f2-9848-4507-b9a6-afd7c17f7d8b.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB').resize((700,700)) for f in ['main.png','flatlay.png','in-use.png','label-closeup.png']]\\nc=Image.new('RGB',(1410,1410),'white')\\nfor k,im in enumerate(t): c.paste(im,((k%2)*710,(k//2)*710))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/of.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:22:13.591Z",
+      "lastAccessed": "2026-11-28T11:22:13.591Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:22:13.591Z"
+    }
+  },
+  "version": "3.0.0"
+}

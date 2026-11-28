@@ -35,6 +35,15 @@
       "lastAccessed": "2026-11-28T11:18:16.770Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T11:18:16.770Z"
+    },
+    "cmd-1795864717514": {
+      "key": "cmd-1795864717514",
+      "value": "{\"command\":\"gh auth status 2>&1 | grep -E \\\"Logged in|Active account|account\\\" | head -6\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:18:37.514Z",
+      "lastAccessed": "2026-11-28T11:18:37.514Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:18:37.514Z"
     }
   },
   "version": "3.0.0"
