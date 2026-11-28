@@ -44,6 +44,33 @@
       "lastAccessed": "2026-11-28T14:07:34.237Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T14:07:34.237Z"
+    },
+    "cmd-1795875565058": {
+      "key": "cmd-1795875565058",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/img3 && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o fix-a.png $U/hf_20261128_141740_91c38b11-6d31-4ef6-9234-ba2fb0b1d86a.png; curl -sf -o fix-b.png $U/hf_20261128_141740_b514e1de-c304-4003-9c19-3c1978791f58.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nr=Image.open('../../approved/03-source.png').convert('RGB').resize((560,560))\\nrows=[]\\nfor f in ['fix-a.png','fix-b.png']:\\n  im=Image.open(f).convert('RGB'); W,H=im.size\\n  full=im.resize((560,560)); z=im.crop((int(W*.3),int(H*.6),int(W*.75),int(H*.92))).resize((790,560))\\n  row=Image.new('RGB',(1930,560),'white'); row.paste(full,(0,0)); row.paste(z,(570,0)); row.paste(r,(1370,0)); rows.append(row)\\nc=Image.new('RGB',(1930,1130),'#ccc'); c.paste(rows[0],(0,0)); c.paste(rows[1],(0,570))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/fixcmp.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T14:19:25.058Z",
+      "lastAccessed": "2026-11-28T14:19:25.058Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T14:19:25.058Z"
+    },
+    "cmd-1795875677940": {
+      "key": "cmd-1795875677940",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/img3 && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o q-a.png $U/hf_20261128_141941_9a17cccc-e2af-42e5-870c-3d86c7695451.png; curl -sf -o q-b.png $U/hf_20261128_141939_2015d036-502e-4a51-b0b4-de5d4e4f6209.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB').resize((800,800)) for f in ['q-a.png','q-b.png']]\\nc=Image.new('RGB',(1610,800),'#ccc')\\nfor k in range(2): c.paste(t[k],(k*810,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/q.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T14:21:17.940Z",
+      "lastAccessed": "2026-11-28T14:21:17.940Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T14:21:17.940Z"
+    },
+    "cmd-1795875685140": {
+      "key": "cmd-1795875685140",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/img3 && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nim=Image.open('q-a.png').convert('RGB'); W,H=im.size\\nz=im.crop((int(W*.22),int(H*.55),int(W*.65),int(H*.85))).resize((860,600))\\nr=Image.open('../../approved/03-source.png').convert('RGB').resize((600,600))\\nc=Image.new('RGB',(1470,600),'white'); c.paste(z,(0,0)); c.paste(r,(870,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/qz.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T14:21:25.140Z",
+      "lastAccessed": "2026-11-28T14:21:25.140Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T14:21:25.140Z"
     }
   },
   "version": "3.0.0"
