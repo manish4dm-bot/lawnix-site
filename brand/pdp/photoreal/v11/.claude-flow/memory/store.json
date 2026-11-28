@@ -1,0 +1,14 @@
+{
+  "entries": {
+    "cmd-1795872521608": {
+      "key": "cmd-1795872521608",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/pdp/photoreal/v11 && cd ~/lawnix-store/brand/pdp/photoreal/v11 && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o a.png $U/hf_20261128_132739_a120320e-a188-4a98-a0e7-bf27e39f103f.png; curl -sf -o b.png $U/hf_20261128_132740_672861e0-e7d8-43df-945f-fa4c73594564.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB') for f in ['a.png','b.png']]; W,H=t[0].size\\nfull=[i.resize((800,800)) for i in t]\\nz1=[i.crop((0,int(H*0.25),int(W*0.45),int(H*0.6))).resize((800,622)) for i in t]\\nz2=[i.crop((int(W*0.45),int(H*0.6),W,H)).resize((800,582)) for i in t]\\nc=Image.new('RGB',(1610,2024),'#ccc')\\nfor k in range(2): c.paste(full[k],(k*810,0)); c.paste(z1[k],(k*810,810)); c.paste(z2[k],(k*810,1442))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/v11.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T13:28:41.608Z",
+      "lastAccessed": "2026-11-28T13:28:41.608Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T13:28:41.608Z"
+    }
+  },
+  "version": "3.0.0"
+}

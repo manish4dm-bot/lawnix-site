@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "seq": 0,
+      "length": 1,
+      "headHash": "sha256:fcf7b84f52019822cddff414c9e4d4891265d6b250ba11bc05ea7174de91afff",
+      "prevAnchorHash": null,
+      "ts": 1795872521520,
+      "event": "append",
+      "hash": "4e3c555cabf286e043873bf3dffb478f792c566284badf7f5589d96e5fb5f25c"
+    }
+  ]
+}

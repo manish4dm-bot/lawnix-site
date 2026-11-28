@@ -305,6 +305,15 @@
       "lastAccessed": "2026-11-28T13:05:36.070Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T13:05:36.070Z"
+    },
+    "cmd-1795872430012": {
+      "key": "cmd-1795872430012",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand && python3 - <<'EOF'\\np='pdp/PRODUCT_SPEC.md'; s=open(p).read()\\ns=s.replace('| Outer frame | 30 x 10 rectangle of thin stainless flat bar (~1/16 thick) standing on edge, ~1.5 tall. Corners joined with a visible welded seam. Top edge clean and deburred, not knife-sharp |',\\n'| Outer frame | 30 x 10 rectangle made of thin stainless **L-angle**: a vertical wall ~1.5 tall plus a **flat inward ledge ~1 wide along the bottom on all four sides** (a shallow tray rim). Corners mitred and welded with a visible seam. Top edge clean and deburred, not knife-sharp |')\\ns=s.replace('| Tube ends | Welded to the end rails; small weld spots with golden/brown heat tint visible at each end |',\\n'| Tube ends | Each tube end is cut square (open end visible), **rests on the end ledge** and is welded with a short bead along the tube end; faint golden/rainbow heat tint around the bead, light, not dark |')\\ns=s.replace('5. Outer frame: thin flat bar on edge, ~1.5 tall, welded corner seams, clean top edge.',\\n'5. Outer frame: L-angle with the flat inward bottom ledge visible on the long sides and both ends; mitred welded corners; clean top edge.\\\\n5a. Tube ends: cut square, resting on the end ledge, short light weld bead with faint golden/rainbow tint (no dark stains).')\\nopen(p,'w').write(s); print(s.count('L-angle'))\\np='render3d/scene.html'; s=open(p).read()\\na='for (const x of [-L / 2 + BT, L / 2 - BT]) for (const z of [-W / 2 + BT, W / 2 - BT]) rake.add(rbox(0.12, BH * 0.96, 0.12, 0.05, weld, x, BH / 2, z));   // corner seams'\\nassert a in s\\ns=s.replace(a,a+'''\\n// inward bottom ledge (L-angle) on all four sides, ~1 in wide\\nconst LW = 1.0, LT = 0.065;\\nrake.add(rbox(L - 2 * BT, LT, LW, 0.02, steel, 0, LT / 2, W / 2 - BT - LW / 2), rbox(L - 2 * BT, LT, LW, 0.02, steel, 0, LT / 2, -W / 2 + BT + LW / 2));\\nrake.add(rbox(LW, LT, W - 2 * BT, 0.02, steel, L / 2 - BT - LW / 2, LT / 2, 0), rbox(LW, LT, W - 2 * BT, 0.02, steel, -L / 2 + BT + LW / 2, LT / 2, 0));''')\\n# tubes sit on the l …[truncated]\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T13:27:10.012Z",
+      "lastAccessed": "2026-11-28T13:27:10.012Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T13:27:10.012Z"
     }
   },
   "version": "3.0.0"

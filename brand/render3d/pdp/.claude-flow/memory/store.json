@@ -53,6 +53,15 @@
       "lastAccessed": "2026-11-28T13:06:07.802Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T13:06:07.802Z"
+    },
+    "cmd-1795872449215": {
+      "key": "cmd-1795872449215",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d/pdp && curl -s -o /dev/null -w \\\"%{http_code}\\\\n\\\" -X PUT -H \\\"Content-Type: image/png\\\" --data-binary @ledge.png 'https://upload.higgsfield.ai/user_3Eky4zgZ8akRWFxrqGqBguKbeZm/f7204f8c-f1a6-488c-a793-e34254bbc9dc.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAYPNTVMCG4DQDH6J3%2F20261128%2Feu-north-1%2Fs3%2Faws4_request&X-Amz-Date=20261128T132713Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=content-type%3Bhost%3Bif-none-match&X-Amz-Security-Token=[redacted]MtGQ3cqvVqTVIhbc%2BDPC64o3v5CmKfpeVstrwA8ip%2F%2BjJq7%2F2j4qs%2FlxC%2BzceAuTE%2FHVcHrrqFuyU1i7fHrqaXjr3PICtS%2Fa5rQ9Ie61xv8FTp%2Ba7882psaLSBEPAIj0gXQX6qSiGLSSbpnoPZC7FavcCJBSaG1dt%2F9gV%2FUm%2Fedz05GpEB9m2NsGbwU6FxWEVd3S4wWYERJVZOwMOt6ENiBh2PkDk2ZWxOk0FluxxRmZKKISlZIw7Gctz5kayjIvMX4uCX2SrwbChigRZjLKB7fyT3KJxLy5t99KyPeOiAGUAq2QX41khamipq7rgbdLJIFfaiOx4MyJVS%2Bfwx5Ti3XKWsGebvQjBg4dwUD5eHGwkedj0BP4%2BZAfPEbco651DEHQ8YyA2Cq5YAsklbyHORy8p5rumSqLS8%2BvY6yBrCaV3mzSPNiL9K94SMcmLi4qFpFMvf6vsJ88xXa%2B4YlisJXwrqNLQgCAuQ8Nc%2B0sBizKipbcyGzhJnOXhqwFvydZsGYNoKjDGkR5zgIb%2FTlmeGywR7VFmfRG6VAS4tYJP7Hjfgp0OP8HFc6bwvuV4p4c4yF2zADSMKi4qtgGOpEBLYyrjptBhoBeEbI0IFQzB%2BMTRsfUPXeY3f8vr%2BvDzjKeNvKXqoyfn6%2B7f1vNK3LV3Tf9PUfFLS0gSc7r0p4zGn06gGHxOAbM04L6%2Bw5X7j9WybXFaY8oNKwtNFACSoh5ZLnOWpqo8McxXX7Cnyb8tU2%2BgLcT5zcWb02c9%2BLdjl%2B1r8h3%2BYSq1Ux2n2BKJOKpeA%3D%3D&X-Amz-Signature=169799de514c379d33fc7568f2942476a34a4a27b9abe36bd834a53fdd4fba48'\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T13:27:29.215Z",
+      "lastAccessed": "2026-11-28T13:27:29.215Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T13:27:29.215Z"
     }
   },
   "version": "3.0.0"

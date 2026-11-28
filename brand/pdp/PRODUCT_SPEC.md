@@ -8,9 +8,9 @@ Process: build ONE image (2 variants), zoom into frame + hinge + label, tick eve
 ## Spec (dimensions in inches)
 | Part | Must look like |
 |---|---|
-| Outer frame | 30 x 10 rectangle of thin stainless flat bar (~1/16 thick) standing on edge, ~1.5 tall. Corners joined with a visible welded seam. Top edge clean and deburred, not knife-sharp |
+| Outer frame | 30 x 10 rectangle made of thin stainless **L-angle**: a vertical wall ~1.5 tall plus a **flat inward ledge ~1 wide along the bottom on all four sides** (a shallow tray rim). Corners mitred and welded with a visible seam. Top edge clean and deburred, not knife-sharp |
 | Inner bars | **Exactly 3 rectangular tubes**, ~1 wide x ~0.6 tall, flat top, slightly rounded tube edges, running the full 30. They sit at the BOTTOM of the frame (bottoms level with the frame's bottom edge), tops well below the frame top. Even spacing: 4 equal open gaps (~1.75 each). Not flat strips, not round rods, not square bars, not 4 |
-| Tube ends | Welded to the end rails; small weld spots with golden/brown heat tint visible at each end |
+| Tube ends | Each tube end is cut square (open end visible), **rests on the end ledge** and is welded with a short bead along the tube end; faint golden/rainbow heat tint around the bead, light, not dark |
 | Cross plates | **Exactly 2** flat plates across the full width, ~3.8 apart, resting on top of the tubes, ~2 tall. The top edge is bent outward into a flange (~0.6) with a soft rounded bend. Plate ends have **rounded corners** |
 | Hinge | **Inverted-U strap bracket** (bent flat bar, ~1.2 wide) sitting between the plates. The pole is welded straight onto its flat top (small weld ring, no socket tube). Its two legs hang on a **long threaded rod** that runs along the frame length through both cross plates and both legs, with a **nut + washer** on the outside of one plate and the rod end/nut on the other |
 | Handle tilt | Pivots on that rod, so the handle leans across the 10 width |
@@ -23,7 +23,8 @@ Process: build ONE image (2 variants), zoom into frame + hinge + label, tick eve
 2. Inner bars: rectangular tubes with visible ~0.6 side height, flat tops, softly rounded edges.
 3. Inner bars: sit at the bottom of the frame, tops below the frame top, evenly spaced with 4 equal gaps.
 4. Weld spots with heat tint at the tube ends and frame corners.
-5. Outer frame: thin flat bar on edge, ~1.5 tall, welded corner seams, clean top edge.
+5. Outer frame: L-angle with the flat inward bottom ledge visible on the long sides and both ends; mitred welded corners; clean top edge.
+5a. Tube ends: cut square, resting on the end ledge, short light weld bead with faint golden/rainbow tint (no dark stains).
 6. Cross plates: count = 2, resting on the tubes, outward top flange with a soft bend, rounded plate corners.
 7. Hinge: inverted-U strap, pole welded on top, threaded rod through both plates and both legs, nut + washer visible.
 8. Pole: thin stainless, 3 sections, black grip with red ring (when the top of the pole is in frame).

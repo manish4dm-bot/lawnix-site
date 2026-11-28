@@ -53,9 +53,13 @@ const tint = new THREE.MeshPhysicalMaterial({ color: 0xc9b48a, metalness: 0.8, r
 rake.add(rbox(L, BH, BT, 0.03, steel, 0, BH / 2, W / 2 - BT / 2), rbox(L, BH, BT, 0.03, steel, 0, BH / 2, -W / 2 + BT / 2));
 rake.add(rbox(BT, BH, W, 0.03, steel, L / 2 - BT / 2, BH / 2, 0), rbox(BT, BH, W, 0.03, steel, -L / 2 + BT / 2, BH / 2, 0));
 for (const x of [-L / 2 + BT, L / 2 - BT]) for (const z of [-W / 2 + BT, W / 2 - BT]) rake.add(rbox(0.12, BH * 0.96, 0.12, 0.05, weld, x, BH / 2, z));   // corner seams
+// inward bottom ledge (L-angle) on all four sides, ~1 in wide
+const LW = 1.0, LT = 0.065;
+rake.add(rbox(L - 2 * BT, LT, LW, 0.02, steel, 0, LT / 2, W / 2 - BT - LW / 2), rbox(L - 2 * BT, LT, LW, 0.02, steel, 0, LT / 2, -W / 2 + BT + LW / 2));
+rake.add(rbox(LW, LT, W - 2 * BT, 0.02, steel, L / 2 - BT - LW / 2, LT / 2, 0), rbox(LW, LT, W - 2 * BT, 0.02, steel, -L / 2 + BT + LW / 2, LT / 2, 0));
 // ---- 3 rectangular tubes sitting at the frame bottom ----
 for (const z of DIM.tubes) {
-  rake.add(rbox(L - 2 * BT, DIM.tubeH, DIM.tubeW, 0.06, steel, 0, DIM.tubeH / 2, z));
+  rake.add(rbox(L - 2 * BT, DIM.tubeH, DIM.tubeW, 0.06, steel, 0, 0.065 + DIM.tubeH / 2, z));
   for (const x of [-L / 2 + BT, L / 2 - BT]) {
     const sx = x < 0 ? 1 : -1;
     rake.add(rbox(0.14, DIM.tubeH * 0.9, DIM.tubeW * 0.9, 0.05, weld, x + sx * 0.08, DIM.tubeH / 2, z));            // end weld
