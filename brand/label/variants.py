@@ -75,17 +75,49 @@ def wrap(front: str, back_svg: str, title: str) -> str:
 
 # ---------------------------------------------------------------- 1. PRO SPLIT
 def v1():
-    split, slant = 112.0, FACE * 0.21
+    """Grid: 12 mm side margins; logo + tagline as one block; 12 mm gap to the divider;
+    HEAVY DUTY, LAWN LEVELING RAKE and the spec line share one left edge (X0);
+    front and back arrows share one right edge."""
+    M, slant = 12.0, FACE * 0.21
+    logo_h = 14.0
+    _, lw = embed_logo("lawnix-wordmark-white.svg", 0, 0, logo_h, "tmp")
+    tag = "POWER  PRECISION  PERFORMANCE"
+    # stretch the tagline to the logo's width (minus the TM mark, ~3%)
+    tag_w = lw * 0.94
+    tag_size = 3.2
+    _, raw_w = text_path(tag, BB, tag_size, 0, 0, tracking=0)
+    n_gaps = len(tag) - 1
+    track = (tag_w - raw_w) / n_gaps
+    cap_tag = tag_size * CAP
+    group_h = logo_h + 3.4 + cap_tag
+    gy = (FACE - group_h) / 2
+    split = M + lw + 12.0                     # divider bottom edge
     f = [f'<rect x="{-BLEED}" y="{-BLEED}" width="{L + 2 * BLEED}" height="{FACE + BLEED}" fill="{LIME}"/>',
          f'<path d="M{-BLEED} {-BLEED} L{split + slant} {-BLEED} L{split + slant} 0 L{split} {FACE} L{-BLEED} {FACE} Z" fill="{INK}"/>']
-    lg, lw = logo("lawnix-wordmark-white.svg", 11, FACE / 2 - 9.5, 17.5, "a1")
+    lg, _ = logo("lawnix-wordmark-white.svg", M, gy, logo_h, "a1")
     f.append(lg)
-    t, _ = text_path("POWER  PRECISION  PERFORMANCE", BB, 3.1, 12, FACE / 2 + 14, tracking=0.55)
-    f.append(f'<path d="{t}" fill="{LIME}"/>')
-    d, *_ = hero(split + slant + 8, L - 16, INK)
-    f.append(f'<path d="{d}" fill="{INK}"/>')
-    f.append(chevrons(L - 12, FACE * 0.32, FACE * 0.36, n=1, color=INK))
-    return wrap("".join(f), back(INK, LIME, WHITE, "lawnix-mark-white.svg", LIME, "b1"), "Pro Split")
+    td, _ = text_path(tag, BB, tag_size, M + lw * 0.015, gy + logo_h + 3.4 + cap_tag, tracking=track)
+    f.append(f'<path d="{td}" fill="{LIME}"/>')
+    X0 = split + slant + 10.0                 # shared left edge for the big words
+    ch_h = FACE * 0.34
+    ch_x = L - M - ch_h * 0.62                # shared right edge for arrows
+    size = fit_text(HERO, BI, ch_x - 8 - X0, FACE * 0.84 / CAP, tracking=0.6)
+    hd, hw = text_path(HERO, BI, size, X0, FACE / 2 + size * CAP / 2, tracking=0.6)
+    f.append(f'<path d="{hd}" fill="{INK}"/>')
+    f.append(chevrons(ch_x, (FACE - ch_h) / 2, ch_h, n=1, color=INK))
+    # back face on the same grid
+    bk = [f'<rect x="{-BLEED}" y="{FACE}" width="{L + 2 * BLEED}" height="{BF + BLEED}" fill="{INK}"/>']
+    mk_h = 24.0
+    mk, mw = logo("lawnix-mark-white.svg", M, FACE + (BF - mk_h) / 2, mk_h, "b1")
+    bk.append(mk)
+    ps = fit_text(PHRASE, BI, ch_x - ch_h * 0.42 - 8 - X0, BF * 0.56 / CAP)
+    pd, pw = text_path(PHRASE, BI, ps, X0, FACE + 4.5 + ps * CAP)
+    bk.append(f'<path d="{pd}" fill="{LIME}"/>')
+    ss = fit_text(SPEC, BB, pw, 7.5, tracking=0.4)
+    sd, _ = text_path(SPEC, BB, ss, X0, H - 4.8, tracking=0.4)
+    bk.append(f'<path d="{sd}" fill="{WHITE}"/>')
+    bk.append(chevrons(ch_x - ch_h * 0.42, FACE + (BF - ch_h) / 2, ch_h, n=2, color=LIME))
+    return wrap("".join(f), "".join(bk), "Pro Split")
 
 
 # ---------------------------------------------------------------- 2. FULL VOLT

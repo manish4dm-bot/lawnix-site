@@ -1,0 +1,23 @@
+{
+  "entries": {
+    "cmd-1795867115470": {
+      "key": "cmd-1795867115470",
+      "value": "{\"command\":\"cd ~/lawnix-store && ~/.venvs/onetake/bin/python brand/pdp/build_pdp.py draft 2>&1 | grep -v \\\"trust settings\\\" && cd brand/pdp/draft && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image; import glob\\nfs=sorted(glob.glob('*.jpg')); t=[Image.open(f).resize((560,560)) for f in fs]\\nc=Image.new('RGB',(4*570,2*570),'#ccc')\\nfor k,im in enumerate(t): c.paste(im,((k%4)*570,(k//4)*570))\\nc.save('../draft-sheet.jpg',quality=88); c.resize((1600,800)).save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/draft.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:58:35.470Z",
+      "lastAccessed": "2026-11-28T11:58:35.470Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:58:35.470Z"
+    },
+    "cmd-1795867236743": {
+      "key": "cmd-1795867236743",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && R() { ~/.venvs/onetake/bin/python render.py \\\"$1\\\" \\\"$2\\\" 2>&1 | grep -iv \\\"trust settings\\\\|rendered\\\"; }; L=label=label-1-pro-split.png\\nR pdp/main.png \\\"$L&view=hero&size=2048\\\"\\nR pdp/pole-front.png \\\"$L&view=pole&w=2000&h=700&spin=-1.5708\\\"\\nR pdp/pole-back.png \\\"$L&view=pole&w=2000&h=700&spin=1.5708\\\"\\nR pdp/front.png \\\"$L&view=front&size=2048&spin=-1.5708\\\"\\ncd ~/lawnix-store/brand/pdp && python3 - <<'EOF'\\np='build_pdp.py'; s=open(p).read()\\ndef rep(a,b):\\n    global s\\n    assert a in s, a[:60]; s=s.replace(a,b)\\nrep('''    canvas = Image.new(\\\"RGB\\\", (side, side), \\\"white\\\")\\n    canvas.paste(im.crop(box), (0, 0))''','''    canvas = Image.new(\\\"RGB\\\", (side, side), \\\"white\\\")\\n    # paste only the part of the render inside the box, so nothing outside turns black\\n    sx0, sy0 = max(box[0], 0), max(box[1], 0)\\n    sx1, sy1 = min(box[2], im.width), min(box[3], im.height)\\n    canvas.paste(im.crop((sx0, sy0, sx1, sy1)), (sx0 - box[0], sy0 - box[1]))''')\\nrep('''    top = Image.open(R / \\\"top.png\\\").convert(\\\"RGB\\\")''','''    for f in (\\\"pole-front\\\", \\\"pole-back\\\"):\\n        p = Image.open(R / f\\\"{f}.png\\\").convert(\\\"RGB\\\")\\n        p.crop((int(p.width * 0.15), int(p.height * 0.40), int(p.width * 0.82), int(p.height * 0.60))).save(WORK / f\\\"{f}-crop.png\\\")\\n    top = Image.open(R / \\\"top.png\\\").convert(\\\"RGB\\\")''')\\nrep('''<img class=\\\"abs\\\" src=\\\"{u(R / 'pole-front.png')}\\\" style=\\\"left:0;top:380px;width:1600px\\\">\\n<div class=\\\"abs k\\\" style=\\\"left:80px;top:860px;font-size:26px;color:#777\\\">Front</div>\\n<img class=\\\"abs\\\" src=\\\"{u(R / 'pole-back.png')}\\\" style=\\\"left:0;top:820px;width:1600px\\\">\\n<div class=\\\"abs k\\\" style=\\\"left:80px;top:1300px;font-size:26px;color:#777\\\">Back</div>''',\\n'''<div class=\\\"abs k\\\" style=\\\"left:80px;top:420px;font-size:26px;color:#777\\\">Front of the handle</div>\\n<img class=\\\"abs\\\" src=\\\"{u(WORK / 'pole-front-crop.png')}\\\" style=\\\"left:0;top:460px;width:1600px\\\">\\n<div class=\\\"abs k\\\" style=\\\"left:80px;top:800px;font-size:26px;color:#777\\\">Back of the handle</div>\\n<img class=\\\"abs\\\" src=\\\"{u(WOR …[truncated]\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:00:36.743Z",
+      "lastAccessed": "2026-11-28T12:00:36.743Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:00:36.743Z"
+    }
+  },
+  "version": "3.0.0"
+}

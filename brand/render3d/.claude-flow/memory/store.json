@@ -62,6 +62,51 @@
       "lastAccessed": "2026-11-28T11:51:01.629Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T11:51:01.629Z"
+    },
+    "cmd-1795866991473": {
+      "key": "cmd-1795866991473",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && grep -n 'WW\\\\|pole:\\\\|VIEW === \\\"pole\\\"' scene.html | head; git -C ~/lawnix-store status --short brand/render3d\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:56:31.473Z",
+      "lastAccessed": "2026-11-28T11:56:31.473Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:56:31.473Z"
+    },
+    "cmd-1795867004295": {
+      "key": "cmd-1795867004295",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && for sp in -1.5708 1.5708; do ~/.venvs/onetake/bin/python render.py $TMPDIR/pole$sp.png \\\"label=label-1-pro-split.png&view=pole&w=1200&h=400&spin=$sp\\\" 2>&1 | grep -iv \\\"trust settings\\\\|rendered\\\"; done; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image; import os; T=os.environ['TMPDIR']\\na=Image.open(f'{T}/pole-1.5708.png'); b=Image.open(f'{T}/pole1.5708.png')\\nc=Image.new('RGB',(1200,810),'white'); c.paste(a,(0,0)); c.paste(b,(0,410)); c.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/pole.png')\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:56:44.295Z",
+      "lastAccessed": "2026-11-28T11:56:44.295Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:56:44.295Z"
+    },
+    "cmd-1795867045703": {
+      "key": "cmd-1795867045703",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && mkdir -p pdp && R() { ~/.venvs/onetake/bin/python render.py \\\"$1\\\" \\\"$2\\\" 2>&1 | grep -iv \\\"trust settings\\\\|rendered\\\"; }; L=label=label-1-pro-split.png\\nR pdp/main.png \\\"$L&view=hero&size=2048\\\"\\nR pdp/pole-front.png \\\"$L&view=pole&w=2000&h=700&spin=-1.5708\\\"\\nR pdp/pole-back.png \\\"$L&view=pole&w=2000&h=700&spin=1.5708\\\"\\nR pdp/front.png \\\"$L&view=front&size=2048&spin=-1.5708\\\"\\nR pdp/top.png \\\"$L&view=front&size=1200&yaw=0&cam=%7B%22pos%22%3A%5B0.01%2C95%2C0.01%5D%2C%22at%22%3A%5B0%2C0%2C0%5D%2C%22fov%22%3A22%7D\\\"\\nR pdp/frame-detail.png \\\"$L&view=hero&size=2048&cam=%7B%22pos%22%3A%5B-22%2C16%2C34%5D%2C%22at%22%3A%5B0%2C2%2C0%5D%2C%22fov%22%3A30%7D\\\"\\nls pdp; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nfs=['main','pole-front','pole-back','front','top','frame-detail']\\nt=[Image.open(f'pdp/{f}.png').convert('RGB') for f in fs]\\nt=[i.resize((600,int(600*i.height/i.width))) for i in t]\\nc=Image.new('RGB',(1830,1300),'#ddd'); x=y=0\\npos=[(0,0),(610,0),(610,220),(1220,0),(610,440),(0,610)]\\nfor (px,py),i in zip(pos,t): c.paste(i,(px,py))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/views.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:57:25.703Z",
+      "lastAccessed": "2026-11-28T11:57:25.703Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:57:25.703Z"
+    },
+    "cmd-1795867062618": {
+      "key": "cmd-1795867062618",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && python3 - <<'EOF'\\np='scene.html'; s=open(p).read()\\na='rake.rotation.y = +(q.get(\\\"yaw\\\")'\\nassert a in s\\ns=s.replace(a,'if (q.get(\\\"nohandle\\\")) handle.visible = false;\\\\nif (q.get(\\\"up\\\") === \\\"z\\\") { cam.up.set(0, 0, -1); cam.lookAt(...pr_.at); }\\\\n'+a,1)\\nopen(p,'w').write(s)\\nEOF\\n~/.venvs/onetake/bin/python render.py pdp/top.png \\\"view=front&size=1400&yaw=0&nohandle=1&up=z&cam=%7B%22pos%22%3A%5B0%2C70%2C0%5D%2C%22at%22%3A%5B0%2C0%2C0%5D%2C%22fov%22%3A28%7D\\\" 2>&1 | grep -iv \\\"trust settings\\\\|rendered\\\"; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image; Image.open('pdp/top.png').convert('RGB').resize((500,500)).save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/top.jpg')\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:57:42.618Z",
+      "lastAccessed": "2026-11-28T11:57:42.618Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:57:42.618Z"
+    },
+    "cmd-1795867150030": {
+      "key": "cmd-1795867150030",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && python3 - <<'EOF'\\np='scene.html'; s=open(p).read()\\na='if (q.get(\\\"nohandle\\\")) handle.visible = false;'\\nassert a in s\\ns=s.replace(a, a+'\\\\nif (VIEW === \\\"pole\\\") ground.visible = false;',1)\\nopen(p,'w').write(s)\\nEOF\\nR() { ~/.venvs/onetake/bin/python render.py \\\"$1\\\" \\\"$2\\\" 2>&1 | grep -iv \\\"trust settings\\\\|rendered\\\"; }; L=label=label-1-pro-split.png\\nR pdp/pole-front.png \\\"$L&view=pole&w=2000&h=700&spin=-1.5708\\\"\\nR pdp/pole-back.png \\\"$L&view=pole&w=2000&h=700&spin=1.5708\\\"\\nfor c in \\\"%5B-34%2C30%2C78%5D|%5B10%2C30%2C-3%5D|36\\\" \\\"%5B-48%2C22%2C70%5D|%5B12%2C28%2C-3%5D|38\\\"; do IFS='|' read p a f <<<\\\"$c\\\"; R $TMPDIR/main-$f.png \\\"$L&view=hero&size=900&cam=%7B%22pos%22%3A$p%2C%22at%22%3A$a%2C%22fov%22%3A$f%7D\\\"; done\\n~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image; import os; T=os.environ['TMPDIR']\\na=Image.open(f'{T}/main-36.png'); b=Image.open(f'{T}/main-38.png')\\nc=Image.new('RGB',(1810,900),'#ccc'); c.paste(a,(0,0)); c.paste(b,(910,0)); c.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/mains.jpg')\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:59:10.030Z",
+      "lastAccessed": "2026-11-28T11:59:10.030Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:59:10.030Z"
     }
   },
   "version": "3.0.0"
