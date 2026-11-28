@@ -8,6 +8,15 @@
       "lastAccessed": "2026-11-28T12:44:51.668Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T12:44:51.668Z"
+    },
+    "cmd-1795873397889": {
+      "key": "cmd-1795873397889",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp && cp photoreal/img2/b.png approved/02-source.png && cat > $TMPDIR/s2ba.py <<'EOF'\\nimport sys; sys.argv=['x','draft']; sys.path.insert(0,'/Users/manishkumar/lawnix-store/brand/pdp')\\nimport build_pdp as b\\ndef s2ba():\\n    src=b.u(b.HERE/'approved'/'02-source.png')\\n    return f'''<img class=\\\"abs\\\" src=\\\"{src}\\\" style=\\\"inset:0;width:100%;height:100%\\\">\\n<div class=\\\"abs\\\" style=\\\"left:0;right:0;top:0;height:330px;background:linear-gradient(rgba(19,19,18,.82),rgba(19,19,18,0))\\\"></div>\\n<div class=\\\"abs h\\\" style=\\\"left:70px;top:60px;font-size:96px;color:#fff\\\">From bumpy <span class=\\\"lime\\\">to level.</span></div>\\n<div class=\\\"abs\\\" style=\\\"left:72px;top:170px;font-size:34px;color:#e8eadf;max-width:900px\\\">Fills the dips. Skims the bumps. In just a few passes.</div>\\n<div class=\\\"abs tag k\\\" style=\\\"left:70px;bottom:80px;font-size:44px;background:#131312;color:#fff\\\"><span>Before</span></div>\\n<div class=\\\"abs tag k\\\" style=\\\"right:70px;bottom:80px;font-size:44px\\\"><span>After</span></div>'''\\nb.prep() if False else None\\nb.WORK.mkdir(exist_ok=True); b.OUT.mkdir(exist_ok=True)\\nb.SLIDES=[(\\\"02-before-after\\\", s2ba)]\\n# skip prep (needs old renders); render directly\\nfrom playwright.sync_api import sync_playwright\\nfrom PIL import Image\\nwith sync_playwright() as pw:\\n    br=pw.chromium.launch(args=[\\\"--allow-file-access-from-files\\\"]); pg=br.new_page(viewport={\\\"width\\\":b.S,\\\"height\\\":b.S})\\n    html=b.WORK/'02.html'; html.write_text(f\\\"<!doctype html><html><head><meta charset='utf-8'><style>{b.CSS}</style></head><body>{s2ba()}</body></html>\\\")\\n    pg.goto(html.as_uri()); pg.wait_for_timeout(400); pg.screenshot(path=str(b.OUT/'02-before-after.png')); br.close()\\nImage.open(b.OUT/'02-before-after.png').convert('RGB').save(b.OUT/'02-before-after.jpg',quality=92)\\nprint('ok')\\nEOF\\n~/.venvs/onetake/bin/python $TMPDIR/s2ba.py 2>&1 | grep -v \\\"trust settings\\\"; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image; Image.open('draft/02-before-after.jpg').resize((800,800)).save('/private/tmp/claude-50 …[truncated]\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T13:43:17.889Z",
+      "lastAccessed": "2026-11-28T13:43:17.889Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T13:43:17.889Z"
     }
   },
   "version": "3.0.0"

@@ -103,14 +103,16 @@ def s1():
 
 
 def s2():
+    src = u(HERE / "approved" / "01-main-source.png")
     return f"""
-<img class="abs" src="{u(PR / 'label-soil.png')}" style="left:0;top:0;width:1600px;height:1060px;object-fit:cover;object-position:50% 45%">
-<div class="abs bar" style="right:0;top:70px;padding:32px 60px 36px 90px;clip-path:polygon(50px 0,100% 0,100% 100%,0 100%)">
+<div class="abs" style="left:0;top:0;width:1600px;height:1080px;overflow:hidden">
+  <img src="{src}" style="position:absolute;width:2300px;height:2300px;left:-700px;top:80px"></div>
+<div class="abs bar" style="right:0;top:640px;padding:32px 60px 36px 90px;clip-path:polygon(50px 0,100% 0,100% 100%,0 100%)">
   <div class="k lime" style="font-size:26px">The Lawnix handle wrap</div>
   <div class="h" style="font-size:82px;margin-top:6px">Built heavy duty.<br><span class="lime">Looks it too.</span></div></div>
-<div class="abs k" style="left:80px;top:1110px;font-size:26px;color:#777">Full wrap, unrolled: front and back</div>
-<img class="abs" src="{u(LABEL_FLAT)}" style="left:80px;top:1150px;width:1000px;border:1px solid #ddd">
-<div class="abs" style="left:1130px;right:60px;top:1170px;display:flex;flex-direction:column;gap:18px;align-items:flex-start">
+<div class="abs k" style="left:80px;top:1120px;font-size:26px;color:#777">Full wrap, unrolled: front and back</div>
+<img class="abs" src="{u(LABEL_FLAT)}" style="left:80px;top:1160px;width:1000px;border:1px solid #ddd">
+<div class="abs" style="left:1130px;right:60px;top:1180px;display:flex;flex-direction:column;gap:18px;align-items:flex-start">
   <div class="tag k" style="font-size:25px"><span>Printed wrap, no stickers</span></div>
   <div class="tag k" style="font-size:25px"><span>Brand you can trust</span></div></div>"""
 
@@ -164,7 +166,7 @@ def s7():
 <div class="h" style="font-size:120px;margin:8px 0 60px">Any dry<br>topdressing</div>{li}</div>'''
 
 
-SLIDES = [("01-main", s1), ("02-label", s2), ("03-dimensions", s3), ("04-in-use", s4), ("05-three-steps", s5), ("06-built-to-last", s6), ("07-works-with", s7)]
+SLIDES = [("02-label", s2), ("03-dimensions", s3), ("04-in-use", s4), ("05-three-steps", s5), ("06-built-to-last", s6), ("07-works-with", s7)]
 
 
 def main():
