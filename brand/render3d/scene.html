@@ -17,7 +17,7 @@ const DIM = {
   rodD: 0.40, rods: [-3, -1, 1, 3],                  // inner round rods (z positions)
   cross: [-3, 3],                                    // centre cross bars (x positions)
   poleD: 0.9, totalH: 78, gripL: 9, gripD: 1.25,     // handle
-  labelL: 400 / 25.4, labelStart: 26,                // 400 mm wrap, starts 26 in up the pole
+  labelL: 400 / 25.4, labelStart: 4.5,               // 400 mm wrap on the lower handle, logo end just above the bracket
 };
 
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
@@ -96,9 +96,9 @@ const cam = new THREE.PerspectiveCamera(24, WW / HH, 1, 2000);
 const P = JSON.parse(q.get("cam") || "null");
 const presets = {
   hero:    { pos: [-62, 50, 140], at: [6, 34, -2], fov: 30 },
-  closeup: { pos: [-8, 42, 61], at: [12.4, 33.6, -4.5], fov: 19 },
+  closeup: { pos: [-14, 20, 58], at: [4.5, 13.2, -1.6], fov: 22 },
   front:   { pos: [0, 40, 230], at: [0, 39, 0], fov: 22 },
-  pole:    { pos: [34.2, 2.25, 44], at: [34.2, 2.25, 0], fov: 12 },
+  pole:    { pos: [12.4, 2.25, 44], at: [12.4, 2.25, 0], fov: 12 },
 };
 const pr_ = P || presets[VIEW];
 cam.position.set(...pr_.pos); cam.lookAt(...pr_.at); if (pr_.fov) { cam.fov = pr_.fov; cam.updateProjectionMatrix(); }

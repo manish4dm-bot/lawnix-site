@@ -107,6 +107,24 @@
       "lastAccessed": "2026-11-28T11:59:10.030Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T11:59:10.030Z"
+    },
+    "cmd-1795867923129": {
+      "key": "cmd-1795867923129",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && grep -n \\\"labelStart\\\" scene.html | head -3 && sed -i '' 's/labelL: 400 \\\\/ 25.4, labelStart: 26,                \\\\/\\\\/ 400 mm wrap, starts 26 in up the pole/labelL: 400 \\\\/ 25.4, labelStart: 4.5,               \\\\/\\\\/ 400 mm wrap on the lower handle, logo end just above the bracket/' scene.html && grep -n \\\"labelStart: 4.5\\\" scene.html && sed -i '' 's/closeup: { pos: \\\\[-8, 42, 61\\\\], at: \\\\[12.4, 33.6, -4.5\\\\], fov: 19 },/closeup: { pos: [-14, 20, 58], at: [4.5, 13.2, -1.6], fov: 22 },/; s/  pole:    { pos: \\\\[34.2, 2.25, 44\\\\], at: \\\\[34.2, 2.25, 0\\\\], fov: 12 },/  pole:    { pos: [12.4, 2.25, 44], at: [12.4, 2.25, 0], fov: 12 },/' scene.html && grep -n \\\"closeup:\\\\|pole:\\\" scene.html\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:12:03.129Z",
+      "lastAccessed": "2026-11-28T12:12:03.129Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:12:03.129Z"
+    },
+    "cmd-1795867946329": {
+      "key": "cmd-1795867946329",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && R() { ~/.venvs/onetake/bin/python render.py \\\"$1\\\" \\\"$2\\\" 2>&1 | grep -iv \\\"trust settings\\\\|rendered\\\"; }; L=label=label-1-pro-split.png\\nR pdp/main.png \\\"$L&view=hero&size=2048\\\"; R pdp/closeup.png \\\"$L&view=closeup&size=2048\\\"; R pdp/front.png \\\"$L&view=front&size=2048&spin=-1.5708\\\"\\nR pdp/pole-front.png \\\"$L&view=pole&w=2000&h=700&spin=-1.5708\\\"; R pdp/pole-back.png \\\"$L&view=pole&w=2000&h=700&spin=1.5708\\\"\\n~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f'pdp/{f}.png').convert('RGB').resize((600,600)) for f in ['main','closeup','front']]\\nc=Image.new('RGB',(1820,600),'#ccc')\\nfor k,im in enumerate(t): c.paste(im,(k*610,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/low.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:12:26.329Z",
+      "lastAccessed": "2026-11-28T12:12:26.329Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:12:26.329Z"
     }
   },
   "version": "3.0.0"

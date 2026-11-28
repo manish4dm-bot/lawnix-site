@@ -1,0 +1,23 @@
+{
+  "entries": {
+    "cmd-1795868095896": {
+      "key": "cmd-1795868095896",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/pdp/photoreal && cd ~/lawnix-store/brand/pdp/photoreal && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o main.png $U/hf_20261128_121343_c06760c7-26d7-464a-bb95-1981ca365f07.png; curl -sf -o label-soil.png $U/hf_20261128_121342_c75a5408-7a75-4583-844f-71ec84d427a5.png; curl -sf -o front.png $U/hf_20261128_121345_e4c1b9c0-8e5b-4f77-9db8-66020e815410.png; curl -sf -o frame-soil.png $U/hf_20261128_121342_c5c23287-d68e-4d1d-8bda-4d28e15ac761.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB').resize((700,700)) for f in ['main.png','label-soil.png','front.png','frame-soil.png']]\\nc=Image.new('RGB',(1410,1410),'#ccc')\\nfor k,im in enumerate(t): c.paste(im,((k%2)*710,(k//2)*710))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/pr1.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:14:55.896Z",
+      "lastAccessed": "2026-11-28T12:14:55.896Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:14:55.896Z"
+    },
+    "cmd-1795868141760": {
+      "key": "cmd-1795868141760",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o in-use.png $U/hf_20261128_121437_4390207c-b9a6-4645-a6ce-5da41afde585.png; curl -sf -o step3.png $U/hf_20261128_121435_78f8f907-70bd-477e-a003-828131088b8f.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB').resize((700,700)) for f in ['in-use.png','step3.png']]\\nc=Image.new('RGB',(1410,700),'#ccc')\\nfor k,im in enumerate(t): c.paste(im,(k*710,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/pr2.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:15:41.760Z",
+      "lastAccessed": "2026-11-28T12:15:41.760Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:15:41.760Z"
+    }
+  },
+  "version": "3.0.0"
+}

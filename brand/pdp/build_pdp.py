@@ -15,6 +15,7 @@ from playwright.sync_api import sync_playwright
 HERE = Path(__file__).resolve().parent
 BRAND = HERE.parent
 R = BRAND / "render3d" / "pdp"
+PR = HERE / "photoreal"
 PHOTOS = HERE / "photos"
 FONTS = BRAND / "fonts"
 LABEL_FLAT = BRAND / "label" / "variants" / "1-pro-split.png"
@@ -31,7 +32,8 @@ SPEC = {"frame": ("30\"", "10\""), "height": "78\"", "steel": "304 stainless (co
 def prep():
     WORK.mkdir(exist_ok=True)
     # main image: crop the render to the product so it fills ~88% of a square, pure white
-    im = Image.open(R / "main.png").convert("RGB")
+    im = Image.open(PR / "main.png").convert("RGB")
+    im = im.point(lambda v: 255 if v > 244 else v)          # pure white background for Amazon
     inv = ImageOps.invert(im.convert("L")).point(lambda v: 255 if v > 18 else 0)
     x0, y0, x1, y1 = inv.getbbox()
     side = int(max(x1 - x0, y1 - y0) / 0.88)
@@ -53,6 +55,17 @@ def prep():
     s = flat.width / 406.0
     flat.crop((round(3 * s), round(3 * s), round(403 * s), round((3 + 39.9) * s))).save(WORK / "label-front.png")
     flat.crop((round(3 * s), round((3 + 39.9) * s), round(403 * s), round((3 + 79.8) * s))).save(WORK / "label-back.png")
+
+
+def front_extent():
+    """Top and bottom of the product in the photo-real front view, mapped to the 1600 px slide."""
+    im = Image.open(PR / "front.png").convert("L")
+    inv = ImageOps.invert(im).point(lambda v: 255 if v > 30 else 0)
+    _, y0, _, y1 = inv.getbbox()
+    return round(y0 / im.height * 1600), round(y1 / im.height * 1600)
+
+
+FRONT_TOP, FRONT_BOT = 0, 0
 
 
 def u(p):
@@ -91,30 +104,28 @@ def s1():
 
 def s2():
     return f"""
-<div class="abs k" style="left:80px;top:70px;font-size:30px;color:#5f7010">The Lawnix handle wrap</div>
-<div class="abs h" style="left:80px;top:110px;font-size:120px">Built heavy duty.<br>Looks it too.</div>
-<div class="abs k" style="left:80px;top:420px;font-size:26px;color:#777">Front of the handle</div>
-<img class="abs" src="{u(WORK / 'pole-front-crop.png')}" style="left:0;top:460px;width:1600px">
-<div class="abs k" style="left:80px;top:800px;font-size:26px;color:#777">Back of the handle</div>
-<img class="abs" src="{u(WORK / 'pole-back-crop.png')}" style="left:0;top:840px;width:1600px">
-<div class="abs k" style="left:80px;top:1180px;font-size:26px;color:#777">Full wrap, unrolled</div>
-<img class="abs" src="{u(LABEL_FLAT)}" style="left:80px;top:1215px;width:840px;border:1px solid #ddd">
-<div class="abs" style="left:980px;right:80px;bottom:150px;display:flex;flex-direction:column;gap:18px;align-items:flex-start">
-  <div class="tag k" style="font-size:30px"><span>Printed wrap, no stickers</span></div>
-  <div class="tag k" style="font-size:30px"><span>Brand you can trust</span></div></div>"""
+<img class="abs" src="{u(PR / 'label-soil.png')}" style="left:0;top:0;width:1600px;height:1060px;object-fit:cover;object-position:50% 42%">
+<div class="abs bar" style="left:0;top:70px;padding:36px 70px 40px 80px;clip-path:polygon(0 0,100% 0,calc(100% - 50px) 100%,0 100%)">
+  <div class="k lime" style="font-size:28px">The Lawnix handle wrap</div>
+  <div class="h" style="font-size:96px;margin-top:6px">Built heavy duty.<br><span class="lime">Looks it too.</span></div></div>
+<div class="abs k" style="left:80px;top:1110px;font-size:26px;color:#777">Full wrap, unrolled: front and back</div>
+<img class="abs" src="{u(LABEL_FLAT)}" style="left:80px;top:1150px;width:1000px;border:1px solid #ddd">
+<div class="abs" style="left:1130px;right:60px;top:1170px;display:flex;flex-direction:column;gap:18px;align-items:flex-start">
+  <div class="tag k" style="font-size:25px"><span>Printed wrap, no stickers</span></div>
+  <div class="tag k" style="font-size:25px"><span>Brand you can trust</span></div></div>"""
 
 
 def s3():
     return f"""
-<img class="abs" src="{u(R / 'front.png')}" style="left:-120px;top:0;width:1600px;height:1600px">
+<img class="abs" src="{u(PR / 'front.png')}" style="left:-300px;top:0;width:1600px;height:1600px">
 <svg class="abs" style="inset:0" width="1600" height="1600" viewBox="0 0 1600 1600"><g stroke="#131312" stroke-width="4" fill="none">
-  <path d="M1130 100 V1395 M1100 100 H1160 M1100 1395 H1160"/></g></svg>
-<div class="abs h" style="left:1180px;top:690px;font-size:120px">{SPEC['height']}<div class="k" style="font-size:28px;font-style:normal">total height</div></div>
+  <path d="M760 {FRONT_TOP} V{FRONT_BOT} M730 {FRONT_TOP} H790 M730 {FRONT_BOT} H790"/></g></svg>
+<div class="abs h" style="left:810px;top:720px;font-size:120px">{SPEC['height']}<div class="k" style="font-size:28px;font-style:normal">total height</div></div>
 <div class="abs" style="right:60px;top:60px;width:560px;border:3px solid #131312;background:#fff;padding:24px">
   <div class="k" style="font-size:26px;color:#5f7010;margin-bottom:10px">Frame, top view</div>
   <img src="{u(WORK / 'top-contrast.png')}" style="width:100%;height:300px;object-fit:cover;object-position:50% 50%">
   <div class="h" style="font-size:80px;margin-top:10px">{SPEC['frame'][0]} x {SPEC['frame'][1]}</div></div>
-<div class="abs" style="left:60px;bottom:70px;display:flex;gap:16px">
+<div class="abs" style="right:60px;bottom:90px;display:flex;flex-direction:column;gap:16px;align-items:flex-end">
   <div class="tag k" style="font-size:30px"><span>{SPEC['frame'][0]} wide frame</span></div><div class="tag k" style="font-size:30px"><span>{SPEC['pole']}</span></div></div>"""
 
 
@@ -139,7 +150,7 @@ def s6():
     pts = [("Open frame", "Stainless bars with gaps let material fall into dips."), ("Bolted center mount", "Handle meets the frame in the middle, tracks straight."),
            (SPEC["pole"], "Assemble by hand, store it short."), ("Foam grip", "Soft, non-slip hold at the top.")]
     rows = "".join(f'<div style="margin-bottom:34px"><div class="h lime" style="font-size:64px">{a}</div><div style="font-size:32px;line-height:1.3;color:#e8eadf;max-width:620px">{b}</div></div>' for a, b in pts)
-    return f'''<img class="abs" src="{u(R / 'frame-detail.png')}" style="left:-260px;top:0;width:1600px;height:1600px;object-fit:cover">
+    return f'''<img class="abs" src="{u(PR / 'frame-soil.png')}" style="left:-300px;top:0;width:1600px;height:1600px;object-fit:cover">
 <div class="abs bar" style="right:0;top:0;bottom:0;width:820px;padding:110px 70px 0 170px;clip-path:polygon(130px 0,100% 0,100% 100%,0 100%)">
   <div class="k lime" style="font-size:30px">Built to last</div><div class="h" style="font-size:110px;margin:8px 0 60px">Pro grade parts</div>{rows}
   <img src="{LOGO_W}" style="height:60px;margin-top:10px"></div>'''
@@ -147,17 +158,19 @@ def s6():
 
 def s7():
     items = ["Sand", "Topsoil", "Compost", "Sand and soil mix", "Peat moss blends"]
-    li = "".join(f'<div style="display:flex;align-items:center;gap:26px;margin-bottom:30px"><div class="tag" style="padding:2px 16px"><span class="h" style="font-size:54px">&#10003;</span></div><div class="h" style="font-size:92px">{i}</div></div>' for i in items)
-    return f'''<img class="abs" src="{u(WORK / 'pole-front-crop.png')}" style="left:0;bottom:90px;width:1600px">
+    li = "".join(f'<div style="display:flex;align-items:center;gap:26px;margin-bottom:30px"><div class="tag" style="padding:2px 16px"><span class="h" style="font-size:54px">&#10003;</span></div><div class="h" style="font-size:80px">{i}</div></div>' for i in items)
+    return f'''<img class="abs" src="{u(PR / 'label-soil.png')}" style="left:960px;top:0;width:640px;height:1600px;object-fit:cover;object-position:58% 50%">
 <div class="abs" style="left:90px;top:90px"><div class="k" style="font-size:30px;color:#5f7010">Works with</div>
-<div class="h" style="font-size:120px;margin:8px 0 50px">Any dry topdressing</div>{li}</div>'''
+<div class="h" style="font-size:120px;margin:8px 0 60px">Any dry<br>topdressing</div>{li}</div>'''
 
 
 SLIDES = [("01-main", s1), ("02-label", s2), ("03-dimensions", s3), ("04-in-use", s4), ("05-three-steps", s5), ("06-built-to-last", s6), ("07-works-with", s7)]
 
 
 def main():
+    global FRONT_TOP, FRONT_BOT
     prep()
+    FRONT_TOP, FRONT_BOT = front_extent()
     OUT.mkdir(exist_ok=True)
     with sync_playwright() as pw:
         b = pw.chromium.launch(args=["--allow-file-access-from-files"])
