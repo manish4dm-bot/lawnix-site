@@ -1,0 +1,50 @@
+{
+  "entries": {
+    "cmd-1795880124911": {
+      "key": "cmd-1795880124911",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/pdp/photoreal/img3/label && cd ~/lawnix-store/brand/pdp/photoreal/img3/label && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm && curl -sf -o lb-a.png $U/hf_20261128_153424_d33940c0-4462-402f-823b-ffb83809795a.png && curl -sf -o lb-b.png $U/hf_20261128_153424_95ce7e82-f48b-4dd5-80a8-b2af6c5404d8.png && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\no=Image.new('RGB',(1230,900),'white')\\nfor i,f in enumerate(['lb-a.png','lb-b.png']):\\n  im=Image.open(f).convert('RGB'); o.paste(im.crop((980,700,1280,1250)).resize((600,900)),(i*620,0))\\no.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/lb.jpg',quality=90)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T15:35:24.911Z",
+      "lastAccessed": "2026-11-28T15:35:24.911Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T15:35:24.911Z"
+    },
+    "cmd-1795880151848": {
+      "key": "cmd-1795880151848",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/img3/label && ~/.venvs/onetake/bin/python - <<'E'\\nimport cv2, numpy as np\\nim=cv2.imread('lb-a.png'); H,W=im.shape[:2]\\nx0,y0,x1,y1=900,650,1350,1300\\nroi=im[y0:y1,x0:x1]; hsv=cv2.cvtColor(roi,cv2.COLOR_BGR2HSV)\\nm=((hsv[...,2]<70)|((hsv[...,1]>120)&(hsv[...,0]>25)&(hsv[...,0]<45)&(hsv[...,2]>120))).astype(np.uint8)*255\\nm=cv2.morphologyEx(m,cv2.MORPH_CLOSE,np.ones((15,15),np.uint8)); m=cv2.morphologyEx(m,cv2.MORPH_OPEN,np.ones((7,7),np.uint8))\\ncs,_=cv2.findContours(m,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE); c=max(cs,key=cv2.contourArea)\\nr=cv2.minAreaRect(c); print(r)\\nbox=cv2.boxPoints(r)+[x0,y0]; print(box)\\ndbg=im.copy(); cv2.drawContours(dbg,[box.astype(int)],0,(0,0,255),2)\\ncv2.imwrite('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/box.jpg',dbg[y0:y1,x0:x1])\\nnp.save('box.npy',box)\\nE\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T15:35:51.848Z",
+      "lastAccessed": "2026-11-28T15:35:51.848Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T15:35:51.848Z"
+    },
+    "cmd-1795880165501": {
+      "key": "cmd-1795880165501",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/img3/label && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image, ImageDraw\\nim=Image.open('lb-a.png').convert('RGB').crop((1000,800,1250,1220)).resize((500,840),Image.LANCZOS); d=ImageDraw.Draw(im)\\nfor v in range(0,250,20):\\n  d.line((v*2,0,v*2,840),fill=(255,0,0)); d.text((v*2+2,2),str(1000+v),fill=(255,255,0))\\nfor v in range(0,420,20):\\n  d.line((0,v*2,500,v*2),fill=(255,0,0)); d.text((2,v*2+2),str(800+v),fill=(255,255,0))\\nim.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/g.jpg',quality=90)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T15:36:05.501Z",
+      "lastAccessed": "2026-11-28T15:36:05.501Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T15:36:05.501Z"
+    },
+    "cmd-1795880192283": {
+      "key": "cmd-1795880192283",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/img3/label && ~/.venvs/onetake/bin/python - <<'E'\\nimport cv2, numpy as np\\nim=cv2.imread('lb-a.png').astype(np.float32); H,W=im.shape[:2]\\nart=cv2.imread('/Users/manishkumar/lawnix-store/brand/pdp/.work/label-back.png').astype(np.float32); ah,aw=art.shape[:2]\\nP0=np.float32([1012,1155]); P1=np.float32([1186,831]); P2=np.float32([1230,847]); P3=np.float32([1065,1172])  # bl-ul, top-ul, top-lr, bl-lr\\ndef lerp(a,b,t): return a+(b-a)*t\\n# black base over the full band (slightly grown)\\nquad=np.array([lerp(P0,P1,-0.01),lerp(P1,P0,-0.01),lerp(P2,P3,-0.01),lerp(P3,P2,-0.01)])\\nc=quad.mean(0); quadg=(c+(quad-c)*np.float32([1.0,1.0])).astype(np.float32)\\nbase=np.zeros((H,W),np.uint8); cv2.fillConvexPoly(base,quadg.astype(np.int32),255)\\n# inset quad for the artwork: inner 74% of width, 2% margin on length\\ndef inset(a,b,c_,d,wi=0.13,li=0.02):\\n    ul0=lerp(lerp(a,d,wi),lerp(b,c_,wi),li); ul1=lerp(lerp(a,d,wi),lerp(b,c_,wi),1-li)\\n    lr1=lerp(lerp(a,d,1-wi),lerp(b,c_,1-wi),1-li); lr0=lerp(lerp(a,d,1-wi),lerp(b,c_,1-wi),li)\\n    return np.float32([ul0,ul1,lr1,lr0])\\ndst=inset(P0,P1,P2,P3)\\nsrc=np.float32([[0,0],[aw,0],[aw,ah],[0,ah]])\\nM=cv2.getPerspectiveTransform(src,dst)\\nwarp=cv2.warpPerspective(art,M,(W,H),flags=cv2.INTER_AREA)\\namask=cv2.warpPerspective(np.full((ah,aw),255,np.uint8),M,(W,H))\\n# shading across the width: t=0 at upper-left edge, 1 at lower-right edge\\nys,xs=np.mgrid[0:H,0:W].astype(np.float32)\\naxis=(P1-P0); axis/=np.linalg.norm(axis); n=np.float32([axis[1],-axis[0]])\\nif np.dot(P3-P0,n)<0: n=-n\\nwid=np.dot(P3-P0,n)\\nt=((xs-P0[0])*n[0]+(ys-P0[1])*n[1])/wid\\nf=0.70+0.42*np.exp(-((t-0.32)/0.22)**2)\\nf=np.clip(f,0.6,1.15)[...,None]\\nout=im.copy()\\nbm=(cv2.GaussianBlur(base,(5,5),0)/255.0)[...,None]\\nblack=np.full_like(im,22)*f\\nout=out*(1-bm)+black*bm\\nam=(cv2.GaussianBlur(amask,(3,3),0)/255.0)[...,None]\\nout=out*(1-am)+np.clip(warp*f,0,255)*am\\ncv2.imwrite('lb-fixed.png',np.clip(out,0,255).astype(np.uint8))\\ncv2.imwrite('/private/tmp/claude-501/-Users- …[truncated]\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T15:36:32.283Z",
+      "lastAccessed": "2026-11-28T15:36:32.283Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T15:36:32.283Z"
+    },
+    "cmd-1795880205340": {
+      "key": "cmd-1795880205340",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/img3/label && ~/.venvs/onetake/bin/python - <<'E'\\nimport cv2, numpy as np\\norig=cv2.imread('/Users/manishkumar/lawnix-store/brand/pdp/approved/03-hero-man.png').astype(np.float32)\\nfix=cv2.imread('lb-fixed.png').astype(np.float32)\\nd=np.abs(orig-fix).mean(2)\\nprint('whole',d.mean(),'pole above band',d[700:820,1180:1300].mean(),'pole below',d[1170:1300,960:1080].mean())\\nP=np.int32([[1006,1162],[1183,822],[1238,842],[1071,1180]])\\nm=np.zeros(orig.shape[:2],np.uint8); cv2.fillConvexPoly(m,P,255); m=cv2.dilate(m,np.ones((9,9),np.uint8)); m=cv2.GaussianBlur(m,(9,9),0)/255.0\\nout=orig*(1-m[...,None])+fix*m[...,None]\\ncv2.imwrite('hero-labelback.png',out.astype(np.uint8))\\ncv2.imwrite('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/hl.jpg',cv2.resize(out.astype(np.uint8)[740:1260,920:1320],(600,780)))\\nE\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T15:36:45.340Z",
+      "lastAccessed": "2026-11-28T15:36:45.340Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T15:36:45.340Z"
+    }
+  },
+  "version": "3.0.0"
+}

@@ -1,0 +1,14 @@
+{
+  "entries": {
+    "cmd-1795879117533": {
+      "key": "cmd-1795879117533",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/approved && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\no=Image.new('RGB',(1800,600),'white')\\nfor i,f in enumerate(['01-main-source.png','03-source.png','03-grip.png']):\\n  im=Image.open(f).convert('RGB'); print(f,im.size); o.paste(im.resize((595,595)),(i*602,0))\\no.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/ours.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T15:18:37.533Z",
+      "lastAccessed": "2026-11-28T15:18:37.533Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T15:18:37.533Z"
+    }
+  },
+  "version": "3.0.0"
+}
