@@ -28,6 +28,7 @@ Process: build ONE image (2 variants), zoom into frame + hinge + label, tick eve
 5c. Short ends: the flat ledge runs across the full 10 width on BOTH ends, visible between the tubes and at the corners, and the tube ends rest on top of it.
 5a. Tube ends: cut square, resting on the end ledge, short light weld bead with faint golden/rainbow tint (no dark stains).
 6. Cross plates: count = 2, plain straight top edge (no top lip), flat bottom foot lying on the tubes, rounded plate corners.
+6a. Cross plates are welded from the INSIDE: the outside face of the long frame walls is clean under the plates, no weld marks, tabs or seams (owner, 2026-11-28). Plates stay low, about 5% shorter than the first image-2 draft; never tall.
 7. Hinge: inverted-U strap, pole welded on top, threaded rod through both plates and both legs, nut + washer visible.
 7a. Hinge area must match the approved reference photo brand/pdp/approved/03-source.png: two parallel cross plates with plain tops and flat bottom feet, U bracket sitting between them, no sleeve or socket under the bracket, plates not merged or rotated. Compare side by side before sending.
 8. Pole: thin stainless, 3 sections, black grip with red ring (when the top of the pole is in frame).

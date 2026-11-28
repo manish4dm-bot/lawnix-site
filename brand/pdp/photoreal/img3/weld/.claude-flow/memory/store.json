@@ -1,0 +1,14 @@
+{
+  "entries": {
+    "cmd-1795881134801": {
+      "key": "cmd-1795881134801",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/pdp/photoreal/img3/weld && cd ~/lawnix-store/brand/pdp/photoreal/img3/weld && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm && curl -sf -o w-a.png $U/hf_20261128_155112_df0b8095-93d9-4c91-b667-968f30d00b5f.png && curl -sf -o w-b.png $U/hf_20261128_155113_5843c8e4-ecd5-4dc4-9afd-3c03f2b3e58c.png && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nS='/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/'\\nfs=['../../../approved/03-hero-man.png','w-a.png','w-b.png']\\no=Image.new('RGB',(1000,1830),'white')\\nfor i,f in enumerate(fs): o.paste(Image.open(f).convert('RGB').crop((450,1150,1450,1750)),(0,i*610))\\no.save(S+'w.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T15:52:14.801Z",
+      "lastAccessed": "2026-11-28T15:52:14.801Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T15:52:14.801Z"
+    }
+  },
+  "version": "3.0.0"
+}
