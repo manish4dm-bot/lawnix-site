@@ -27,6 +27,24 @@
       "ts": 1795873588567,
       "event": "append",
       "hash": "06ced7bfbe950ec8bfc23e215cc74a049a2453d24bf920d7332254c14bc3d377"
+    },
+    {
+      "seq": 3,
+      "length": 4,
+      "headHash": "sha256:8027d827f4865460bbf6317f381db667cf7582aea4d2c834480b83c9bdd646c9",
+      "prevAnchorHash": "06ced7bfbe950ec8bfc23e215cc74a049a2453d24bf920d7332254c14bc3d377",
+      "ts": 1795873935887,
+      "event": "append",
+      "hash": "f4e20ff0b18966c01dc3473131bf0a2696993116af9f5f0939ef392cfab4f36c"
+    },
+    {
+      "seq": 4,
+      "length": 5,
+      "headHash": "sha256:70438f0339b7f092d0e6b81f1c9b9db12b99c6a20c86c172a110dac9c0359072",
+      "prevAnchorHash": "f4e20ff0b18966c01dc3473131bf0a2696993116af9f5f0939ef392cfab4f36c",
+      "ts": 1795874010437,
+      "event": "append",
+      "hash": "c10586b3b3fb984d3ee808d3f4c8b71f6638d2b4e9035b98726d2115fc66146c"
     }
   ]
 }
