@@ -1,0 +1,41 @@
+{
+  "entries": {
+    "cmd-1795871249022": {
+      "key": "cmd-1795871249022",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/pdp/photoreal/v7-nano && cd ~/lawnix-store/brand/pdp/photoreal/v7-nano && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o nano-a.png $U/hf_20261128_130626_52294f0b-92c4-4724-bfc5-26fe5bd8124b.png; curl -sf -o nano-b.png $U/hf_20261128_130626_ffc96998-b5e8-4114-a448-e6a3d5978f74.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB') for f in ['nano-a.png','nano-b.png']]; print([i.size for i in t])\\nt=[i.resize((800,800)) for i in t]\\nc=Image.new('RGB',(1610,800),'#ccc')\\nfor k,im in enumerate(t): c.paste(im,(k*810,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/nano.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T13:07:29.022Z",
+      "lastAccessed": "2026-11-28T13:07:29.022Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T13:07:29.022Z"
+    },
+    "cmd-1795871347792": {
+      "key": "cmd-1795871347792",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/v7-nano && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o nano-c.png $U/hf_20261128_130751_6b4f6957-f634-459c-8582-a55c52ed315f.png; curl -sf -o nano-d.png $U/hf_20261128_130749_709f7e3a-2408-4393-8830-f10fdce15ecf.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB').resize((800,800)) for f in ['nano-c.png','nano-d.png']]\\nc=Image.new('RGB',(1610,800),'#ccc')\\nfor k,im in enumerate(t): c.paste(im,(k*810,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/nano2.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T13:09:07.792Z",
+      "lastAccessed": "2026-11-28T13:09:07.792Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T13:09:07.792Z"
+    },
+    "cmd-1795871362248": {
+      "key": "cmd-1795871362248",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/v7-nano && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nc=Image.open('nano-c.png').convert('RGB'); W,H=c.size\\nc.crop((int(W*0.15),int(H*0.35),int(W*0.75),int(H*0.85))).resize((1100,920)).save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/nc.jpg',quality=90)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T13:09:22.248Z",
+      "lastAccessed": "2026-11-28T13:09:22.248Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T13:09:22.248Z"
+    },
+    "cmd-1795871421783": {
+      "key": "cmd-1795871421783",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/v7-nano && curl -sf -o nano-c-fixed.png https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm/hf_20261128_130933_c1b2673c-ed4d-4398-9069-62f8ae7be0f2.png && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nc=Image.open('nano-c-fixed.png').convert('RGB'); W,H=c.size\\nfull=c.resize((900,900)); z=c.crop((int(W*0.30),int(H*0.35),int(W*0.70),int(H*0.75))).resize((800,800))\\no=Image.new('RGB',(1710,900),'white'); o.paste(full,(0,0)); o.paste(z,(910,50))\\no.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/ncf.jpg',quality=90)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T13:10:21.783Z",
+      "lastAccessed": "2026-11-28T13:10:21.783Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T13:10:21.783Z"
+    }
+  },
+  "version": "3.0.0"
+}
