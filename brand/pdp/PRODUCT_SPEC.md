@@ -29,8 +29,10 @@ Process: build ONE image (2 variants), zoom into frame + hinge + label, tick eve
 5a. Tube ends: cut square, resting on the end ledge, short light weld bead with faint golden/rainbow tint (no dark stains).
 6. Cross plates: count = 2, resting on the tubes, outward top flange with a soft bend, rounded plate corners.
 7. Hinge: inverted-U strap, pole welded on top, threaded rod through both plates and both legs, nut + washer visible.
+7a. Hinge area must match the approved reference photo brand/pdp/approved/03-source.png: two parallel flanged cross plates, U bracket sitting between them, no sleeve or socket under the bracket, plates not merged or rotated. Compare side by side before sending.
 8. Pole: thin stainless, 3 sections, black grip with red ring (when the top of the pole is in frame).
 9. Label: low on the pole, LAWNIX at the bottom, HEAVY DUTY reading upward, not mirrored, sharp.
 10. Edges and finish: no razor-sharp CG edges; satin stainless, believable reflections.
 11. Nothing extra: no additional bars, braces, wheels, logos, text or props on the product.
+13. Infographic layout: text, badges and callouts never overlap the product; product photos come from approved/checked images, not new studio renders.
 12. Scene: as specified for that image (e.g. real soil and grass for on-ground shots; pure white RGB 255 for a white-background shot).

@@ -98,6 +98,33 @@
       "lastAccessed": "2026-11-28T13:59:05.724Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T13:59:05.724Z"
+    },
+    "cmd-1795874580053": {
+      "key": "cmd-1795874580053",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp && python3 - <<'EOF'\\np='PRODUCT_SPEC.md'; s=open(p).read()\\ns=s.replace(\\\"7. Hinge: inverted-U strap, pole welded on top, threaded rod through both plates and both legs, nut + washer visible.\\\",\\n\\\"7. Hinge: inverted-U strap, pole welded on top, threaded rod through both plates and both legs, nut + washer visible.\\\\n7a. Hinge area must match the approved reference photo brand/pdp/approved/03-source.png: two parallel flanged cross plates, U bracket sitting between them, no sleeve or socket under the bracket, plates not merged or rotated. Compare side by side before sending.\\\")\\ns=s.replace(\\\"12. Scene:\\\",\\\"13. Infographic layout: text, badges and callouts never overlap the product; product photos come from approved/checked images, not new studio renders.\\\\n12. Scene:\\\")\\nopen(p,'w').write(s); print(s.count('7a.'), s.count('13.'))\\nEOF\\ncat > $TMPDIR/s3c.py <<'EOF'\\nimport sys; sys.path.insert(0,'/Users/manishkumar/lawnix-store/brand/pdp'); sys.argv=['x','draft']\\nimport build_pdp as b\\nfrom playwright.sync_api import sync_playwright\\nfrom PIL import Image\\nA=b.HERE/'approved'\\ndef card(src,pos,zoom,title,sub,badge=''):\\n    return f'''<div style=\\\"flex:1;display:flex;flex-direction:column;align-items:center;text-align:center\\\">\\n<div style=\\\"position:relative;width:250px;height:250px;border-radius:50%;border:7px solid #BED62C;background:url({src}) {pos}/{zoom} no-repeat;box-shadow:0 8px 24px rgba(0,0,0,.18)\\\">{badge}</div>\\n<div class=\\\"h\\\" style=\\\"font-size:44px;margin-top:22px\\\">{title}</div>\\n<div style=\\\"font-size:25px;color:#3f4438;line-height:1.3;margin-top:8px;max-width:330px\\\">{sub}</div></div>'''\\ndef s3():\\n    main=b.u(A/'01-main-source.png'); hinge=b.u(A/'03-source.png'); grip=b.u(A/'03-grip.png')\\n    badge='<div class=\\\"tag h\\\" style=\\\"position:absolute;right:-30px;top:-14px;font-size:44px;padding:2px 16px\\\"><span>304</span></div>'\\n    return f'''<div class=\\\"abs\\\" style=\\\"inset:0;background:#f3f4ee\\\"></div>\\n<div class=\\\"abs\\\" style=\\\"left:0;top:0;right:0;height:150px;backgr …[truncated]\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T14:03:00.053Z",
+      "lastAccessed": "2026-11-28T14:03:00.053Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T14:03:00.053Z"
+    },
+    "cmd-1795874590943": {
+      "key": "cmd-1795874590943",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp && sed -i '' 's#top:150px;width:1600px;height:780px;background:url({main}) 50% 46%/112% no-repeat#top:150px;width:1600px;height:900px;background:url({main}) 50% 30%/100% no-repeat#; s#top:985px;display:flex#top:1095px;display:flex#' $TMPDIR/s3c.py && ~/.venvs/onetake/bin/python $TMPDIR/s3c.py 2>&1 | grep -v \\\"trust settings\\\"; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image; Image.open('draft/03-features.jpg').resize((800,800)).save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/s3g.jpg')\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T14:03:10.943Z",
+      "lastAccessed": "2026-11-28T14:03:10.943Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T14:03:10.943Z"
+    },
+    "cmd-1795874607035": {
+      "key": "cmd-1795874607035",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp && python3 - <<'EOF'\\nimport os\\np=os.environ['TMPDIR']+'/s3c.py'; s=open(p).read()\\na='<div class=\\\"abs\\\" style=\\\"left:0;top:150px;width:1600px;height:900px;background:url({main}) 50% 30%/100% no-repeat\\\"></div>'\\nassert a in s\\ns=s.replace(a,'''<div class=\\\"abs\\\" style=\\\"left:0;top:150px;width:1600px;height:900px;overflow:hidden\\\"><div style=\\\"position:absolute;inset:-40px;background:url({main}) 50% 50%/cover;filter:blur(28px) brightness(.85)\\\"></div>\\n<img src=\\\"{main}\\\" style=\\\"position:absolute;left:350px;top:0;width:900px;height:900px;box-shadow:0 0 60px rgba(0,0,0,.35)\\\"></div>''')\\nopen(p,'w').write(s)\\nEOF\\n~/.venvs/onetake/bin/python $TMPDIR/s3c.py 2>&1 | grep -v \\\"trust settings\\\"; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image; Image.open('draft/03-features.jpg').resize((800,800)).save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/s3h.jpg')\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T14:03:27.035Z",
+      "lastAccessed": "2026-11-28T14:03:27.035Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T14:03:27.035Z"
     }
   },
   "version": "3.0.0"
