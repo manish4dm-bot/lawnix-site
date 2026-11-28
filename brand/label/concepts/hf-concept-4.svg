@@ -1,0 +1,37 @@
+<svg width="1344" height="576" viewBox="0 0 1344 576" xmlns="http://www.w3.org/2000/svg">
+  <title>LAWNIX lawn leveling rake label band</title>
+  <desc>Flat lime and near-black wrap label with a sharp diagonal division, italic LAWNIX branding, and large condensed product lettering.</desc>
+  <g id="label-background">
+    <rect width="1344" height="576" fill="#131312" />
+    <path d="M0 0H733L296 576H0Z" fill="#BED62C" />
+  </g>
+  <g id="brand" fill="#000000">
+    <text x="57" y="130" font-family="Arial Black, Helvetica, Arial, sans-serif" font-size="116" font-weight="900" font-style="italic" letter-spacing="-7">LAWNIX</text>
+    <path d="M55 143H550L46 177Z" />
+    <text x="45" y="212" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" letter-spacing=".3">lawnixindustry.com</text>
+  </g>
+  <g id="product-name" aria-label="LAWN LEVELING RAKE">
+    <g id="lawn" fill="#000000">
+      <path id="letter-lawn-l" d="M43 258H72L65 415H91L90 444H35Z" />
+      <path id="letter-lawn-a" fill-rule="evenodd" d="M126 258H165L177 444H148L147 407H128L123 444H96ZM133 380H146L143 297Z" />
+      <path id="letter-lawn-w" d="M184 258H212L216 382L233 258H264L270 382L285 258H313L285 444H253L244 322L226 444H194Z" />
+      <path id="letter-lawn-n" d="M321 258H352L370 369V258H397L390 444H358L341 336L339 444H312Z" />
+    </g>
+    <g id="leveling" fill="#FFFFFF">
+      <path id="letter-leveling-l1" d="M437 258H466L461 415H487L486 444H431Z" />
+      <path id="letter-leveling-e1" d="M501 258H553L552 286H529L527 330H550L549 359H526L524 415H550L549 444H494Z" />
+      <path id="letter-leveling-v" d="M560 258H589L595 390L609 258H637L609 444H575Z" />
+      <path id="letter-leveling-e2" d="M644 258H696L695 286H672L670 330H693L692 359H669L667 415H693L692 444H637Z" />
+      <path id="letter-leveling-l2" d="M708 258H737L732 415H758L757 444H702Z" />
+      <path id="letter-leveling-i" d="M771 258H800L794 444H765Z" />
+      <path id="letter-leveling-n" d="M812 258H844L861 367L862 258H888L883 444H851L834 335L833 444H807Z" />
+      <path id="letter-leveling-g" d="M936 255C959 255 970 268 969 293L968 323H940L941 292C941 285 939 283 934 283C930 283 928 286 928 293L924 409C924 415 926 418 931 418C935 418 938 415 938 409L939 370H932L933 343H968L965 444H945L943 433C937 442 930 446 920 446C902 446 894 435 895 410L898 292C899 267 911 255 936 255Z" />
+    </g>
+    <g id="rake" fill="#FFFFFF">
+      <path id="letter-rake-r" fill-rule="evenodd" d="M1012 258H1049C1072 258 1082 271 1081 295L1080 326C1080 344 1077 354 1067 361L1082 444H1052L1040 368H1037L1035 444H1007ZM1040 285L1039 341H1044C1051 341 1053 337 1053 327L1054 298C1054 289 1052 285 1046 285Z" />
+      <path id="letter-rake-a" fill-rule="evenodd" d="M1110 258H1149L1165 444H1137L1134 407H1116L1112 444H1085ZM1119 380H1133L1129 298Z" />
+      <path id="letter-rake-k" d="M1177 258H1205L1203 331L1220 258H1250L1227 342L1247 444H1217L1201 362L1200 444H1172Z" />
+      <path id="letter-rake-e" d="M1258 258H1310V286H1286L1285 330H1307V359H1284L1283 415H1309L1308 444H1253Z" />
+    </g>
+  </g>
+</svg>

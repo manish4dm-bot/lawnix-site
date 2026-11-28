@@ -1,0 +1,23 @@
+{
+  "entries": {
+    "cmd-1795864413398": {
+      "key": "cmd-1795864413398",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/label && mkdir -p concepts && i=1; for id in 20261128_111158_47e42f74-c7a8-471c-9fac-5627dd987106 20261128_111159_4bf20069-67dd-4f20-9999-6db5f40b286d 20261128_111159_6cbd4e0a-3a04-43ff-abb5-5a0d3f8c4d2d 20261128_111200_6b77526e-6dc4-441f-a1b0-624f3dec85c5; do curl -sf -o concepts/hf-concept-$i.svg \\\"https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm/hf_$id.svg\\\"; i=$((i+1)); done; ls -la concepts; ~/.venvs/onetake/bin/python - <<'EOF' 2>&1 | grep -v \\\"trust settings\\\"\\nfrom playwright.sync_api import sync_playwright\\nimport pathlib\\nd=pathlib.Path('.')\\ndef card(title, f, w=1200):\\n    svg=f.read_text()\\n    return f'<div style=\\\"margin:0 0 26px\\\"><div style=\\\"font:600 16px Arial;margin-bottom:8px\\\">{title}</div><div style=\\\"width:{w}px\\\">{svg}</div></div>'\\nhtml='<html><body style=\\\"margin:24px;background:#d9dbd2\\\"><style>svg{width:100%;height:auto;display:block}</style>'\\nfor i in range(1,5): html+=card(f'Higgsfield concept {i}', d/f'concepts/hf-concept-{i}.svg', 900)\\nhtml+=card('EXACT print file: handle wrap 400 x 82.8 mm (top half = front face, bottom = back)', d/'out/handle-wrap-lx30.svg')\\nhtml+=card('Plate laser engraving', d/'out/plate-engraving-lx30.svg', 600)\\nhtml+='</body></html>'\\nwith sync_playwright() as pw:\\n    b=pw.chromium.launch(); pg=b.new_page(viewport={'width':1260,'height':900})\\n    pg.set_content(html); pg.wait_for_timeout(500)\\n    pg.screenshot(path='label-board.png', full_page=True); b.close()\\nEOF\\npython3 -c \\\"from PIL import Image; im=Image.open('label-board.png'); print(im.size)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:13:33.398Z",
+      "lastAccessed": "2026-11-28T11:13:33.398Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:13:33.398Z"
+    },
+    "cmd-1795864428492": {
+      "key": "cmd-1795864428492",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/label && ~/.venvs/onetake/bin/python - <<'EOF' 2>&1 | grep -v \\\"trust settings\\\"\\nfrom playwright.sync_api import sync_playwright\\nsvg=open('out/handle-wrap-lx30.svg').read()\\nwith sync_playwright() as pw:\\n    b=pw.chromium.launch(); pg=b.new_page(viewport={'width':2400,'height':520})\\n    pg.set_content('<html><body style=\\\"margin:0\\\">'+svg.replace('width=\\\"406mm\\\"','width=\\\"2400\\\"').replace('height=\\\"88.8mm\\\"','height=\\\"525\\\"',1)+'</body></html>')\\n    pg.screenshot(path='out/handle-wrap-lx30.png',clip={'x':0,'y':0,'width':2400,'height':520}); b.close()\\nEOF\\npython3 -c \\\"from PIL import Image; print(Image.open('out/handle-wrap-lx30.png').size)\\\"; head -c 200 out/handle-wrap-lx30.svg\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:13:48.492Z",
+      "lastAccessed": "2026-11-28T11:13:48.492Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:13:48.492Z"
+    }
+  },
+  "version": "3.0.0"
+}

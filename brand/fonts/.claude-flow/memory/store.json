@@ -8,6 +8,15 @@
       "lastAccessed": "2026-11-09T07:05:39.062Z",
       "accessCount": 0,
       "expiresAt": "2026-12-09T07:05:39.062Z"
+    },
+    "cmd-1795864342025": {
+      "key": "cmd-1795864342025",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/fonts && cd ~/lawnix-store/brand/fonts && for f in BarlowCondensed-BlackItalic BarlowCondensed-Bold; do curl -sfL -o $f.ttf \\\"https://github.com/google/fonts/raw/main/ofl/barlowcondensed/$f.ttf\\\" && echo \\\"$f $(wc -c <$f.ttf)\\\"; done; curl -sfL -o OFL.txt https://github.com/google/fonts/raw/main/ofl/barlowcondensed/OFL.txt; ls\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:12:22.025Z",
+      "lastAccessed": "2026-11-28T11:12:22.025Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:12:22.025Z"
     }
   },
   "version": "3.0.0"

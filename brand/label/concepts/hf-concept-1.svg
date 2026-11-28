@@ -1,0 +1,25 @@
+<svg width="1344" height="576" viewBox="0 0 1344 576" xmlns="http://www.w3.org/2000/svg">
+  <title>LAWNIX lawn leveling rake handle wrap</title>
+  <desc>Flat electric lime, near-black and white athletic-style wrap label with bold italic typography and diagonal stripes.</desc>
+  <g id="label-background">
+    <rect width="1344" height="576" fill="#131312" />
+    <path d="M0 0H752L588 165H0Z" fill="#BED62C" />
+    <path d="M939 0H1057L893 165H775Z" fill="#FFFFFF" />
+    <path d="M1098 0H1215L1051 165H934Z" fill="#BED62C" />
+  </g>
+  <g id="brand" fill="#131312">
+    <text x="66" y="135" font-family="Impact, 'Arial Narrow', sans-serif" font-size="151" font-style="italic" font-weight="900" letter-spacing="-4">LAWNIX</text>
+  </g>
+  <g id="product-name" fill="#FFFFFF">
+    <text x="22" y="340" font-family="Impact, 'Arial Narrow', sans-serif" font-size="180" font-style="italic" font-weight="900" letter-spacing="-3">LAWN LEVELING RAKE</text>
+  </g>
+  <g id="lower-stripes">
+    <path d="M174 375H293L125 542H7Z" fill="#BED62C" />
+    <path d="M335 375H453L285 542H167Z" fill="#FFFFFF" />
+    <path d="M476 400H1344V506H373Z" fill="#FFFFFF" />
+    <rect y="542" width="1344" height="34" fill="#BED62C" />
+  </g>
+  <g id="specifications" fill="#131312">
+    <text x="475" y="478" font-family="Impact, 'Arial Narrow', sans-serif" font-size="67" font-style="italic" font-weight="900" letter-spacing="-1" xml:space="preserve">30 INCH  304 STAINLESS STEEL</text>
+  </g>
+</svg>

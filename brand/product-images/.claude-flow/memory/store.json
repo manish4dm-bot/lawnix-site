@@ -1,0 +1,41 @@
+{
+  "entries": {
+    "cmd-1795864572080": {
+      "key": "cmd-1795864572080",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/product-images && cd ~/lawnix-store/brand/product-images && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o 01-main-white.png $U/hf_20261128_111505_4b3bebe9-4004-400c-85aa-942a8209eff3.png; curl -sf -o 02-label-closeup.png $U/hf_20261128_111505_57b9098a-07f5-483f-828e-a637908af9df.png; curl -sf -o 05-flatlay-for-dimensions.png $U/hf_20261128_111504_b2f6062a-f8fc-4842-8842-2e2034913a75.png; curl -sf -o 07-plate-engraving.png $U/hf_20261128_111506_46d75ddd-01eb-4bbd-9864-dd08230f5eba.png; ls -la\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:16:12.080Z",
+      "lastAccessed": "2026-11-28T11:16:12.080Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:16:12.080Z"
+    },
+    "cmd-1795864578062": {
+      "key": "cmd-1795864578062",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/product-images && python3 -c \\\"\\nfrom PIL import Image\\nfs=['01-main-white.png','02-label-closeup.png','05-flatlay-for-dimensions.png','07-plate-engraving.png']\\nims=[Image.open(f).convert('RGB') for f in fs]; print([i.size for i in ims])\\nt=[i.resize((700,700)) for i in ims]\\nc=Image.new('RGB',(1410,1410),'white')\\nfor k,im in enumerate(t): c.paste(im,((k%2)*710,(k//2)*710))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/pi1.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:16:18.062Z",
+      "lastAccessed": "2026-11-28T11:16:18.062Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:16:18.062Z"
+    },
+    "cmd-1795864625642": {
+      "key": "cmd-1795864625642",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/product-images && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o 03-in-use-lawn.png $U/hf_20261128_111552_6e0d2287-9d00-4eea-88a5-361a271af25a.png; curl -sf -o 04-packaging-concept.png $U/hf_20261128_111554_732f8d94-fe1d-4936-9fa3-4e3441c25b5d.png; curl -sf -o 06-lifestyle-fence.png $U/hf_20261128_111604_745d2de5-455b-4e94-af88-27b4bd38b114.png; python3 -c \\\"\\nfrom PIL import Image\\nfs=['03-in-use-lawn.png','04-packaging-concept.png','06-lifestyle-fence.png']\\nt=[Image.open(f).convert('RGB').resize((640,640)) for f in fs]\\nc=Image.new('RGB',(1940,640),'white')\\nfor k,im in enumerate(t): c.paste(im,(k*650,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/pi2.jpg',quality=85)\\\"; ls\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:17:05.642Z",
+      "lastAccessed": "2026-11-28T11:17:05.642Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:17:05.642Z"
+    },
+    "cmd-1795864696770": {
+      "key": "cmd-1795864696770",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/product-images && mkdir -p rejected && mv 04-packaging-concept.png rejected/04-packaging-v1.png && mv 06-lifestyle-fence.png rejected/06-lifestyle-v1.png && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o 04-packaging-concept.png $U/hf_20261128_111722_26f19709-46a7-4550-b552-dd516563c590.png; curl -sf -o 06-lifestyle-fence.png $U/hf_20261128_111722_c7d2eaf3-6d47-4fe9-ad78-90d6fc47f097.png; python3 -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB').resize((700,700)) for f in ['04-packaging-concept.png','06-lifestyle-fence.png']]\\nc=Image.new('RGB',(1410,700),'white'); c.paste(t[0],(0,0)); c.paste(t[1],(710,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/pi3.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:18:16.770Z",
+      "lastAccessed": "2026-11-28T11:18:16.770Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:18:16.770Z"
+    }
+  },
+  "version": "3.0.0"
+}

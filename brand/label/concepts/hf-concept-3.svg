@@ -1,0 +1,63 @@
+<svg width="1344" height="576" viewBox="0 0 1344 576" xmlns="http://www.w3.org/2000/svg">
+  <title>LAWNIX — Level Your Lawn racing label</title>
+  <desc>Editable flat three-color garden tool label with italic lettering, forward chevrons, racing stripes and a checkered flag.</desc>
+  <defs>
+    <clipPath id="flag-clip">
+      <path d="M713 91H1344V160H681Z" />
+    </clipPath>
+  </defs>
+
+  <g id="label">
+    <rect width="1344" height="576" fill="#131312" />
+
+    <g id="upper-racing-stripes">
+      <path d="M35 230C132 188 227 177 386 177L436 132H466L399 193C229 190 132 201 35 230Z" fill="#BED62C" />
+      <path d="M325 232C458 216 527 179 617 141C650 127 671 124 699 125L683 160C590 163 534 221 325 232Z" fill="#FFFFFF" />
+      <path d="M455 229C581 211 624 180 704 174C789 169 1009 174 1209 172C1010 181 802 185 681 202C602 212 534 223 455 229Z" fill="#BED62C" />
+    </g>
+
+    <g id="brand">
+      <text x="57" y="173" font-size="93" fill="#FFFFFF">LAWNI</text>
+      <text x="410" y="173" font-size="93" fill="#BED62C">X</text>
+    </g>
+
+    <g id="checkered-flag" clip-path="url(#flag-clip)" fill="#FFFFFF">
+      <path d="M713 91H759L743 125H697Z" />
+      <path d="M804 91H850L834 125H788Z" />
+      <path d="M895 91H941L925 125H879Z" />
+      <path d="M986 91H1032L1016 125H970Z" />
+      <path d="M1077 91H1123L1107 125H1061Z" />
+      <path d="M1168 91H1214L1198 125H1152Z" />
+      <path d="M1259 91H1305L1289 125H1243Z" />
+      <path d="M743 125H788L772 160H727Z" />
+      <path d="M834 125H879L863 160H818Z" />
+      <path d="M925 125H970L954 160H909Z" />
+      <path d="M1016 125H1061L1045 160H1000Z" />
+      <path d="M1107 125H1152L1136 160H1091Z" />
+      <path d="M1198 125H1243L1227 160H1182Z" />
+      <path d="M1289 125H1334L1318 160H1273Z" />
+    </g>
+
+    <path id="headline-band" d="M0 244C362 245 752 199 1344 174V376C846 376 342 386 0 461Z" fill="#BED62C" />
+
+    <g id="forward-chevrons" fill="#FFFFFF">
+      <path d="M34 276L67 275L88 330L44 392L10 394L51 331Z" />
+      <path d="M92 273L125 272L147 328L103 390L69 391L110 330Z" />
+      <path d="M150 271L183 269L205 326L161 387L127 389L169 328Z" />
+    </g>
+
+    <g id="headline" transform="rotate(-2.5 214 385)">
+      <text x="214" y="385" fill="#131312" font-family="Arial Black, DejaVu Sans, sans-serif" font-size="153" font-weight="900" font-style="italic" letter-spacing="-6">LEVEL YOUR LAWN</text>
+    </g>
+
+    <g id="lower-racing-stripes">
+      <path d="M0 492C199 416 459 398 737 391C398 418 218 457 159 492Z" fill="#BED62C" />
+      <path d="M159 492C327 416 613 393 893 389C615 409 442 439 305 492Z" fill="#FFFFFF" />
+      <path d="M825 492C1004 464 1189 466 1344 465V492Z" fill="#BED62C" />
+    </g>
+
+    <g id="product-description" transform="rotate(-2 584 470)">
+      <text x="584" y="470" fill="#FFFFFF" font-family="Arial Black, DejaVu Sans, sans-serif" font-size="51" font-weight="900" font-style="italic" letter-spacing="-1.5">LAWN LEVELING RAKE 30 INCH</text>
+    </g>
+  </g>
+</svg>
