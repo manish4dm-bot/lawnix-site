@@ -8,6 +8,15 @@
       "lastAccessed": "2026-11-28T16:13:38.085Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T16:13:38.085Z"
+    },
+    "cmd-1795887737445": {
+      "key": "cmd-1795887737445",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/img4v/fix && curl -s -o /dev/null -w \\\"%{http_code}\\\" -X PUT -H \\\"Content-Type: image/png\\\" -H \\\"If-None-Match: *\\\" --data-binary @hero.png 'https://upload.higgsfield.ai/user_3Eky4zgZ8akRWFxrqGqBguKbeZm/7bd8af90-636a-4cb8-b32d-41a4a9fed097.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAYPNTVMCGXKONY4EI%2F20261128%2Feu-north-1%2Fs3%2Faws4_request&X-Amz-Date=20261128T174157Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=content-type%3Bhost%3Bif-none-match&X-Amz-Security-Token=[redacted]JYyHjnIGs4bDDhVrc4dUugl5xqO1aVWx0uAsorkP6yAMa3sCUN6O%2B2IfkFus0Lk3zAt92ZHN%2BLMG3jNAvl7rjKuYhpL46QIDo1FwtmlYOB7r15sYG5rwq%2BuZaWSzz69M%2FWYc5UJgH4Ce7TmtO5ukABqyDshjCOVM36LiV94gDwuQDqBjJtEBhi5URCBa%2BRkLV4X2uPiBhH7giwi%2FycOy0TRjKglBrjj8PKkqM%2BUBmK%2BgHYOli%2BFlr78OVGYQ%2BRLzjDS9lb60%2FW9%2FyGewRZMAk18t1Hha0k2FemvxM1eOJKND0%2FjEhwJ6Vlc9kmM4IqKM6a%2FQbinoMCFWtALIwJv0g9Ieg2xs7MXucrXQUvrULzb%2FWbNno0%2FpZFK7FcWyRLBNMipGD6ss39LzwCy%2FStI8boGHhmZ%2BXqNQbSk0HrUYXW9pFczeGLlVFej6%2Fd%2FF0Dl8aJGnIdwr8OmTjNAGr6Qr30yjXUusLBD4RnH3KU0uhxxleJNwyn6ISc6V%2Fl9BYoVu9mvZeNnLNLMoMcjQNxwRJLrlzQuf%2Fi9niHqgcW3JrefSH1KN4UU3%2FV5IerM%2B6S%2FYz3loAeSZj9%2F%2FfmfsMOGLrNgGOpEBAslxEEjmIe7YR8SFjHRWV6Xy7jbhdiwzkCgwWY1xZHcH2yTGL%2BuQYUcQWy1eqCgS5khJbHxuOkAqrKLa9YrBju989jmlLgx35wb2%2FzpPoD19DANtJq%2FSiDGRxhcpy8P4fAC0AXnSU0rzXTmo0MOkNRoY%2F8Qy7XK9ERUpV6JK16PzmmlmhRkRZEMCzql8WuHWvw%3D%3D&X-Amz-Signature=e8c899fd17fe21dad3edb943405ef7a36fdf8f7a8ea9acde740445fad12a6dfc'\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T17:42:17.445Z",
+      "lastAccessed": "2026-11-28T17:42:17.445Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T17:42:17.445Z"
     }
   },
   "version": "3.0.0"

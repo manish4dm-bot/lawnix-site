@@ -74,7 +74,7 @@ def uses_a():
     pos = {'compost.png': '85% 60%', 'sand3.png': '45% 70%', 'topsoil.png': '50% 80%', 'green3.png': '50% 70%'}
     tiles = ''.join(photo(U / f, i * (tw + gap), ty, tw, 1600 - ty, pos[f]) + pill(t, i * (tw + gap) + tw / 2, ty + 18, 'rgba(19,19,18,.8)', '#fff', 34, 'center', False)
                     for i, (f, t) in enumerate(USES))
-    return (f'<div class="abs" style="inset:0;background:{LIME}"></div>' + photo(U / 'hero.png', 0, 0, 1600, 1140, '0 -400px', '1600px 1600px') + fade(430)
+    return (f'<div class="abs" style="inset:0;background:{LIME}"></div>' + photo(U / 'hero-dirt.png', 0, 0, 1600, 1140, '0 -400px', '1600px 1600px') + fade(430)
             + head('Lawn &middot; Garden &middot; Green', 'One rake.', 'Every leveling job.', size=82)
             + pill('Bumpy lawns', 60, 1052) + tiles)
 
@@ -188,7 +188,7 @@ def setup_a():
         x = i * (pw + g)
         s += photo(src, x, top + g, pw, ph, pos) + stepcap(t, sub, x, top + g + ph - 150, pw) + num(i + 1, x + 18, top + g + 18)
     y = top + 2 * g + ph
-    s += photo(S / 'storage-b.png', 0, y, 1600, 1600 - y, '50% 72%') + pill('Breaks down for compact storage', 28, y + 22, size=40)
+    s += photo(S / 'storage-c.png', 0, y, 1600, 1600 - y, '50% 72%') + pill('Breaks down for compact storage', 28, y + 22, size=40)
     s += f'<div class="abs bs" style="right:30px;top:{y+30}px;background:rgba(19,19,18,.74);border-radius:11px;padding:8px 16px;font-size:26px;color:#fff">Stores flat in the garage or shed</div>'
     return s
 
@@ -218,7 +218,30 @@ def setup_c():
             + f'<div class="abs" style="left:586px;top:1424px"><div class="bx" style="font-size:44px;color:#fff;line-height:1.02;text-shadow:0 2px 10px rgba(0,0,0,.7)">Breaks down for<br><span style="color:{LIME}">compact storage</span></div></div>')
 
 
-PAGES = {'3a': uses_a, '3b': uses_b, '3c': uses_c, '5a': cmp_a, '5b': cmp_b, '5c': cmp_c, '6a': setup_a, '6b': setup_b, '6c': setup_c}
+def cmp_d():
+    """One rake dead centre, split down the pole: left half Lawnix stainless, right half painted steel."""
+    def rows(items, ours):
+        ic = tick if ours else cross; s = ''
+        for i, (t, sub) in enumerate(items):
+            y = 318 + i * 132
+            side = 'left:60px' if ours else 'right:60px'
+            flow = 'row' if ours else 'row-reverse'; al = 'left' if ours else 'right'
+            s += f'''<div class="abs" style="{side};top:{y}px;display:flex;flex-direction:{flow};align-items:center;gap:16px;background:rgba(19,19,18,.76);border:2px solid {LIME if ours else RED};border-radius:16px;padding:12px 20px">{ic.replace('width="40" height="40"','width="52" height="52"')}
+<div style="text-align:{al}"><div class="bx" style="font-size:36px;color:#fff;line-height:1.02;white-space:nowrap">{t}</div><div class="bs" style="font-size:25px;color:{LIME if ours else '#FF9B88'};margin-top:3px;white-space:nowrap">{sub}</div></div></div>'''
+        return s
+    Lr = [('304 stainless steel', 'Solid, no paint to chip'), ('Rust-resistant', 'Stays bright outside'), ('Clean welded joints', 'Nothing to flake off')]
+    Rr = [('Painted carbon steel', 'Thin coat over plain steel'), ('Paint chips and peels', 'After a season outside'), ('Rust takes over', 'Spreads from every chip')]
+    return (photo(C / 'split-front.png', 0, 0, 1600, 1600, '0 0', '1600px 1600px')
+            + f'<div class="abs" style="left:814px;top:0;width:786px;height:1600px;background:rgba(70,10,0,.16)"></div>' + fade(760, .84)
+            + f'''<div class="abs" style="left:60px;top:54px;width:700px"><div style="display:flex;align-items:center;gap:14px">{tick}<div class="k lime" style="font-size:32px;letter-spacing:6px">Lawnix</div></div>
+<div class="h lime" style="font-size:108px;margin-top:10px;line-height:.88">304<br>stainless</div></div>
+<div class="abs" style="right:60px;top:54px;width:700px;text-align:right"><div style="display:flex;align-items:center;gap:14px;justify-content:flex-end"><div class="k" style="font-size:32px;letter-spacing:6px;color:#fff">Others</div>{cross}</div>
+<div class="h" style="font-size:108px;margin-top:10px;color:#fff;line-height:.88">Painted<br>steel</div></div>'''
+            + rows(Lr, True) + rows(Rr, False)
+            + seal(60, 1436, 150) + f'<div class="abs" style="left:230px;top:1452px"><div class="bx" style="font-size:46px;color:#fff;line-height:1;text-shadow:0 2px 10px rgba(0,0,0,.8)">1-Year Lawnix<br>Warranty</div><div class="bs" style="font-size:25px;color:#fff;margin-top:6px;text-shadow:0 2px 8px rgba(0,0,0,.8)">Backed for a full year.</div></div>')
+
+
+PAGES = {'3a': uses_a, '3b': uses_b, '3c': uses_c, '5a': cmp_a, '5b': cmp_b, '5c': cmp_c, '5d': cmp_d, '6a': setup_a, '6b': setup_b, '6c': setup_c}
 todo = want or list(PAGES)
 b.WORK.mkdir(exist_ok=True)
 with sync_playwright() as pw:
