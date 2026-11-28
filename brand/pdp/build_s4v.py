@@ -2,7 +2,7 @@ import sys; sys.path.insert(0, '/Users/manishkumar/lawnix-store/brand/pdp'); sys
 import build_pdp as b
 from playwright.sync_api import sync_playwright
 from PIL import Image
-P = b.HERE / 'photoreal' / 'img4v'
+P = b.HERE / 'photoreal' / 'img4v' / 'fix'
 FF = f'''@font-face{{font-family:BX;font-weight:800;src:url('{(b.FONTS/'Barlow-ExtraBold.ttf').as_uri()}')}}'''
 LIME, INK = '#BED62C', '#131312'
 G = 10          # gap between tiles

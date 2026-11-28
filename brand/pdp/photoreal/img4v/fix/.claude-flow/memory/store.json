@@ -1,0 +1,14 @@
+{
+  "entries": {
+    "cmd-1795882418085": {
+      "key": "cmd-1795882418085",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/pdp/photoreal/img4v/fix && cd ~/lawnix-store/brand/pdp/photoreal/img4v/fix && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm && curl -sf -o hero.png $U/hf_20261128_161223_ac6cd067-a26a-46ba-9b0e-f388ac7cfdbf.png && curl -sf -o compost.png $U/hf_20261128_161222_26b7fd14-64ec-48df-94ae-b9698957997b.png && curl -sf -o sand3.png $U/hf_20261128_161226_2ba98235-484b-47d6-b4bf-0536262c3f41.png && curl -sf -o topsoil.png $U/hf_20261128_161225_d1238f06-6cc6-4793-af4b-53fe24cf8419.png && curl -sf -o green3.png $U/hf_20261128_161224_bedc9bd2-9f3a-4b41-a050-bfb0627c2b50.png && ~/.venvs/onetake/bin/python - <<'E'\\nfrom PIL import Image\\nimport numpy as np\\nc={'hero':(0,1050,1900,1800),'compost':(700,850,2048,1750),'sand3':(0,950,2048,1900),'topsoil':(0,1500,2048,2048),'green3':(0,950,2048,1900)}\\no=Image.new('RGB',(1610,5*420),'white')\\nfor i,f in enumerate(c):\\n    a=Image.open('../'+f+'.png').convert('RGB'); b=Image.open(f+'.png').convert('RGB')\\n    print(f, round(float(np.abs(np.asarray(a,float)-np.asarray(b,float)).mean()),1))\\n    o.paste(a.crop(c[f]).resize((800,410)),(0,i*420)); o.paste(b.crop(c[f]).resize((800,410)),(810,i*420))\\no.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/fx.jpg',quality=88)\\nE\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T16:13:38.085Z",
+      "lastAccessed": "2026-11-28T16:13:38.085Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T16:13:38.085Z"
+    }
+  },
+  "version": "3.0.0"
+}
