@@ -26,7 +26,7 @@ def s4():
     photo = b.u(A / '04-size-photo.png')
     d = [dim(300, 1100, 1478, 1398, '30″', lx=860, ly=1300),
          dim(262, 968, 520, 808, '10″', lx=360, ly=840),
-         dim(858, 905, 990, 385, '78″', lx=860, ly=620)]
+         dim(836, 895, 968, 378, '78″', lx=840, ly=620)]
     svg = ''.join(x[0] for x in d); pills = ''.join(x[1] for x in d)
     return f'''<img class="abs" src="{photo}" style="inset:0;width:1600px;height:1600px">
 <div class="abs" style="left:0;top:0;width:1600px;height:560px;background:linear-gradient(180deg,rgba(10,12,8,.78) 0%,rgba(10,12,8,.42) 58%,rgba(10,12,8,0) 100%)"></div>
