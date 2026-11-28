@@ -1,27 +1,33 @@
 # Lawnix LX-30: fixed product spec and image checklist
 
-Every product image (render, AI photo, slide) must pass this checklist before it is shown to the owner.
-Source of truth: the owner's photos (supplier catalogue image, top view, 2026-11-28 close-ups of the frame and hinge).
-Build one image first, check it, get owner approval, then build the rest.
+Every product image (3D blueprint, AI photo, slide) must pass the checklist below before it is shown to the owner.
+Source of truth: the owner's photos of the real product (catalogue image, top view, close-ups on the ground,
+frame standing upright, hinge close-up; collected 2026-11-28).
+Process: build ONE image (2 variants), zoom into frame + hinge + label, tick every line, get owner approval, then the next.
 
-## Spec
+## Spec (dimensions in inches)
 | Part | Must look like |
 |---|---|
-| Outer frame | 30 x 10 in rectangle of thin flat bar standing on edge (~1.3 in tall), square welded corners |
-| Inner bars | **Exactly 3 flat strips** (~1.5 in wide, thin), lying FLAT, running the full 30 in, sitting low inside the frame (top below the frame edge), each end welded to the end rail with a small tab. Not round rods, not tubes, not square bars, not 4 |
-| Cross plates | **Exactly 2** plates across the 10 in width near the centre, ~4 in apart, each a vertical plate with a rolled lip along its top edge, resting on the strips |
-| Hinge | **Inverted-U bracket** as wide as the gap between the two plates; the pole is welded straight onto its flat top (no socket tube); its two legs hang on a long through-bolt that runs along the frame length through both cross plates, bolt head on one plate, nut on the other |
-| Handle tilt | Pivots on that bolt, so the handle leans across the 10 in width |
+| Outer frame | 30 x 10 rectangle of thin stainless flat bar (~1/16 thick) standing on edge, ~1.5 tall. Corners joined with a visible welded seam. Top edge clean and deburred, not knife-sharp |
+| Inner bars | **Exactly 3 rectangular tubes**, ~1 wide x ~0.6 tall, flat top, slightly rounded tube edges, running the full 30. They sit at the BOTTOM of the frame (bottoms level with the frame's bottom edge), tops well below the frame top. Even spacing: 4 equal open gaps (~1.75 each). Not flat strips, not round rods, not square bars, not 4 |
+| Tube ends | Welded to the end rails; small weld spots with golden/brown heat tint visible at each end |
+| Cross plates | **Exactly 2** flat plates across the full width, ~3.8 apart, resting on top of the tubes, ~2 tall. The top edge is bent outward into a flange (~0.6) with a soft rounded bend. Plate ends have **rounded corners** |
+| Hinge | **Inverted-U strap bracket** (bent flat bar, ~1.2 wide) sitting between the plates. The pole is welded straight onto its flat top (small weld ring, no socket tube). Its two legs hang on a **long threaded rod** that runs along the frame length through both cross plates and both legs, with a **nut + washer** on the outside of one plate and the rod end/nut on the other |
+| Handle tilt | Pivots on that rod, so the handle leans across the 10 width |
 | Pole | Thin brushed stainless, 3 sections with small joints, black foam grip with a red ring at the top |
-| Label | Pro Split wrap on the lower pole just above the bracket. LAWNIX block at the bottom (nearest the frame), lime HEAVY DUTY above it, reading bottom to top, not mirrored |
-| Main image | Pure white background (RGB 255), whole product in frame, ~85% fill, no text or props |
+| Label | Pro Split wrap on the lower pole, starting just above the bracket. LAWNIX block at the bottom (nearest the frame), lime HEAVY DUTY above it, reading bottom to top, not mirrored, text sharp |
+| Finish | Brushed/satin stainless with soft highlights; small real-world scuffs are fine. All edges slightly softened (no CG-sharp edges) |
 
 ## Checklist (tick every line for every image)
-1. Count the inner bars: 3, flat strips, lying flat.
-2. Count the cross plates: 2, with rolled top lips.
-3. Hinge: inverted-U bracket, pole welded on top, through-bolt with head and nut visible on the plates.
-4. Outer frame: thin flat bar on edge, square corners.
-5. Pole: thin, 3 sections, black grip with red ring.
-6. Label: low on the pole, LAWNIX at the bottom, HEAVY DUTY readable and not mirrored.
-7. Nothing extra: no extra bars, braces, wheels, text, logos or props.
-8. Main image only: pure white background, whole product visible.
+1. Inner bars: count = 3.
+2. Inner bars: rectangular tubes with visible ~0.6 side height, flat tops, softly rounded edges.
+3. Inner bars: sit at the bottom of the frame, tops below the frame top, evenly spaced with 4 equal gaps.
+4. Weld spots with heat tint at the tube ends and frame corners.
+5. Outer frame: thin flat bar on edge, ~1.5 tall, welded corner seams, clean top edge.
+6. Cross plates: count = 2, resting on the tubes, outward top flange with a soft bend, rounded plate corners.
+7. Hinge: inverted-U strap, pole welded on top, threaded rod through both plates and both legs, nut + washer visible.
+8. Pole: thin stainless, 3 sections, black grip with red ring (when the top of the pole is in frame).
+9. Label: low on the pole, LAWNIX at the bottom, HEAVY DUTY reading upward, not mirrored, sharp.
+10. Edges and finish: no razor-sharp CG edges; satin stainless, believable reflections.
+11. Nothing extra: no additional bars, braces, wheels, logos, text or props on the product.
+12. Scene: as specified for that image (e.g. real soil and grass for on-ground shots; pure white RGB 255 for a white-background shot).

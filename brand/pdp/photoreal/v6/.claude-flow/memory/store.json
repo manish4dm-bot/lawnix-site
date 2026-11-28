@@ -1,0 +1,50 @@
+{
+  "entries": {
+    "cmd-1795870523267": {
+      "key": "cmd-1795870523267",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/pdp/photoreal/v6 && cd ~/lawnix-store/brand/pdp/photoreal/v6 && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o ground-a.png $U/hf_20261128_125406_92193911-8257-4fed-a80a-bac4b22c051a.png; curl -sf -o ground-b.png $U/hf_20261128_125406_0264da40-35e8-411c-8cb7-c34a5948d98d.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB').resize((800,800)) for f in ['ground-a.png','ground-b.png']]\\nc=Image.new('RGB',(1610,800),'#ccc')\\nfor k,im in enumerate(t): c.paste(im,(k*810,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/gab.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:55:23.267Z",
+      "lastAccessed": "2026-11-28T12:55:23.267Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:55:23.267Z"
+    },
+    "cmd-1795870536076": {
+      "key": "cmd-1795870536076",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/v6 && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\na=Image.open('ground-a.png').convert('RGB'); b=Image.open('ground-b.png').convert('RGB'); W,H=a.size\\nca=a.crop((int(W*0.28),int(H*0.42),int(W*0.75),int(H*0.82))).resize((960,820))\\ncb=b.crop((int(W*0.62),int(H*0.40),int(W*1.0),int(H*0.82))).resize((780,860))\\nc=Image.new('RGB',(1760,860),'white'); c.paste(ca,(0,0)); c.paste(cb,(970,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/gzoom.jpg',quality=90)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:55:36.076Z",
+      "lastAccessed": "2026-11-28T12:55:36.076Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:55:36.076Z"
+    },
+    "cmd-1795870549600": {
+      "key": "cmd-1795870549600",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/v6 && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nb=Image.open('ground-b.png').convert('RGB'); W,H=b.size\\nb.crop((int(W*0.60),int(H*0.40),int(W*0.88),int(H*0.78))).resize((900,1000)).save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/gzb.jpg',quality=90)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:55:49.600Z",
+      "lastAccessed": "2026-11-28T12:55:49.600Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:55:49.600Z"
+    },
+    "cmd-1795870558729": {
+      "key": "cmd-1795870558729",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/v6 && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nb=Image.open('ground-b.png').convert('RGB'); W,H=b.size\\nb.crop((int(W*0.40),int(H*0.40),int(W*0.70),int(H*0.78))).resize((900,1140)).save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/gzb.jpg',quality=90)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:55:58.729Z",
+      "lastAccessed": "2026-11-28T12:55:58.729Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:55:58.729Z"
+    },
+    "cmd-1795870630436": {
+      "key": "cmd-1795870630436",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/v6 && curl -sf -o ground-b-fixed.png https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm/hf_20261128_125614_b079cac0-0e03-470c-bcdc-847aee37c7f6.png && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nb=Image.open('ground-b-fixed.png').convert('RGB'); W,H=b.size\\nfull=b.resize((900,900))\\nz=b.crop((int(W*0.40),int(H*0.40),int(W*0.70),int(H*0.78))).resize((700,887))\\nc=Image.new('RGB',(1610,900),'white'); c.paste(full,(0,0)); c.paste(z,(910,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/fixed.jpg',quality=90)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:57:10.436Z",
+      "lastAccessed": "2026-11-28T12:57:10.436Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:57:10.436Z"
+    }
+  },
+  "version": "3.0.0"
+}

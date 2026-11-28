@@ -35,6 +35,15 @@
       "lastAccessed": "2026-11-28T12:42:50.449Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T12:42:50.449Z"
+    },
+    "cmd-1795870427500": {
+      "key": "cmd-1795870427500",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d/pdp && cat > $TMPDIR/up7.txt <<'EOF'\\nground-main.png|https://upload.higgsfield.ai/user_3Eky4zgZ8akRWFxrqGqBguKbeZm/c77a5c4d-bf31-454f-9434-da5a104903c9.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAYPNTVMCGZUO6QJKG%2F20261128%2Feu-north-1%2Fs3%2Faws4_request&X-Amz-Date=20261128T125319Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=content-type%3Bhost%3Bif-none-match&X-Amz-Security-Token=[redacted]HwQuAQWarBYwE71m6UziERS5tsfMfLhC7ZupgO%2F%2B5aljXaz2G1ZPXaJm8QPSuVbAnFa1XhCzkbZRbY2egvP1oNWQJ%2BqAHGcvVArsOF2zIxObyFROMz0UTXHO43wntYYCSnf%2BNwYi3Juqgi15dVGfqA0NT07BTZrU7yOgPrmlFghG3T8THyzTqBBpx0Eeq9V%2B%2FM3qYUPk%2B2EsuSQpkmmcWEfxPg0cwqzGE6egLS%2BwvHgNxTj1L4pa9bHy1PDKCmSiGy0kGKGRwIeDWT1b%2FVUFSaP6gY2Bkc83zY3tLZYBpeE8dXPuh1AhH20LqMoVavxfNQ77X4txuVQ6yo%2FBQOuOdOG1q6DRyq0rxMSFiMgTP8b51PR2vcg9uj%2F68rEADn%2Fl2%2FiLao8Xi54PvQvktT4TSyRxyIjzl8BFcmvoMFfeL8nl6EjxIyllB63sHlCRdW8J%2BLUvT5DM9wV7KbpbuRlknT2IE9YsGV6Oz8oTVNO2ey6ecZBJmwDFpH7Cd1a7eazDoEWw6%2BAoBwy9gAZxBNUjHxfalThqOIV2MvLo25xJ34znrcl10o2GXwrJf8jwZqlTpRTVmIH3yMQhYTDDoKrYBjqQAUm9PJOE0eJAVNmXASRH62QRqSohHBerzk0kVMfodfTdw2jlkGWRPRfzP0omxfDxWcs3RpK%2FXa0dSZ6FfZGzFdJAfteDXmCIAm7hLeN5gcQy7kCdgXiJzyAHz5917rAcUCgix8oL6G%2Bzvu4ieYxFmsgNqHK11SYWmy61md1pU0K6LqvAEvBVrdnLzCUr%2B4UiiQ%3D%3D&X-Amz-Signature=391aa1f16319b60219d200c22b2bc893f4727d440aa58ac85d59622127a5dfca\\nground-detail.png|https://upload.higgsfield.ai/user_3Eky4zgZ8akRWFxrqGqBguKbeZm/97577eaf-12a3-4095-8dd7-c538dc7c4284.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAYPNTVMCGW6L2LRVV%2F20261128%2Feu-north-1%2Fs3%2Faws4_request&X-Amz-Date=20261128T125319Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=content-type%3Bhost%3Bif-none-match&X-Amz-Security-Token=[redacted]iWvOraVLQOJMDEJaM6vAciHZjfuCmd%2Ft4domRoaGmsgjeln%2Bx%2Fp7C7hNQZijcnKfe%2BHPKP7Y6m0AVtpAoz6zbciQdhElE56m6Asu3Kv%2FjzMyIIRbeV9kuVlzcYEq2NkunYAsr2ggCWrFdgfYeHtSkU%2BKY9C2XiVTHnPrMQTxjqRPfsikQ3fHGfe2raLcMgYfkPFnDV3a82nXelk6v59b1EtU0UMyePFtUP0MnCQ2BYGFkcHJlr5H5qmPcdv2SuOOpRdI …[truncated]\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:53:47.500Z",
+      "lastAccessed": "2026-11-28T12:53:47.500Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:53:47.500Z"
     }
   },
   "version": "3.0.0"

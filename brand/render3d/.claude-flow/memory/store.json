@@ -233,6 +233,60 @@
       "lastAccessed": "2026-11-28T12:42:21.915Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T12:42:21.915Z"
+    },
+    "cmd-1795870299462": {
+      "key": "cmd-1795870299462",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && grep -n \\\"const rake = new THREE.Group\\\\|// ---- handle\\\\|inverted-U bracket\\\\|const fillet\\\\|const pole = cyl\\\\|import \\\\* as THREE\\\\|import { RoomEnvironment\\\\|const DIM = {\\\\|^};\\\" scene.html\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:51:39.462Z",
+      "lastAccessed": "2026-11-28T12:51:39.462Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:51:39.462Z"
+    },
+    "cmd-1795870302834": {
+      "key": "cmd-1795870302834",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && sed -n 15,25p scene.html && sed -n 77,90p scene.html\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:51:42.834Z",
+      "lastAccessed": "2026-11-28T12:51:42.834Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:51:42.834Z"
+    },
+    "cmd-1795870335838": {
+      "key": "cmd-1795870335838",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && python3 - <<'EOF'\\np='scene.html'; L=open(p).read().split('\\\\n')\\n# 1-based line numbers from the listing\\ndim_start, dim_end = 15, 25\\nhead_start = 48          # \\\"const rake = new THREE.Group(); scene.add(rake);\\\"\\nhead_end = 76            # line before \\\"// ---- handle\\\"\\nbr_start, br_end = 86, 90\\nnew_dim = '''const DIM = {\\n  // See brand/pdp/PRODUCT_SPEC.md: measured from the owner's photos of the real product.\\n  frameL: 30, frameW: 10, barH: 1.5, barT: 0.065,    // outer frame: thin flat bar on edge, welded corner seams\\n  tubeW: 1.0, tubeH: 0.6, tubes: [-2.75, 0, 2.75],   // 3 rectangular tubes at the frame bottom, 4 equal gaps\\n  plateX: 1.9, plateH: 2.0, plateT: 0.07, flange: 0.6, // 2 cross plates on the tubes, outward top flange, rounded corners\\n  rodD: 0.3,                                         // threaded rod through both plates and the bracket legs\\n  poleD: 0.9, totalH: 78, gripL: 9, gripD: 1.25,     // handle\\n  labelL: 400 / 25.4, labelStart: 4.5,               // 400 mm wrap on the lower handle, logo end just above the bracket\\n};'''.split('\\\\n')\\nnew_head = r'''const rake = new THREE.Group(); scene.add(rake);\\nconst { frameL: L, frameW: W, barH: BH, barT: BT } = DIM;\\nconst rbox = (w, h, d, r, mat, x, y, z) => { const m = sh(new THREE.Mesh(new RoundedBoxGeometry(w, h, d, 3, r), mat)); m.position.set(x, y, z); return m; };\\nconst weld = new THREE.MeshPhysicalMaterial({ color: 0xb79a6a, metalness: 0.7, roughness: 0.55 });      // heat-tinted weld\\nconst tint = new THREE.MeshPhysicalMaterial({ color: 0xc9b48a, metalness: 0.8, roughness: 0.45, transparent: true, opacity: 0.55 });\\n// ---- outer frame: thin flat bar on edge, slightly softened edges ----\\nrake.add(rbox(L, BH, BT, 0.03, steel, 0, BH / 2, W / 2 - BT / 2), rbox(L, BH, BT, 0.03, steel, 0, BH / 2, -W / 2 + BT / 2));\\nrake.add(rbox(BT, BH, W, 0.03, steel, L / 2 - BT / 2, BH / 2, 0), rbox(BT, BH, W, 0.03, steel, -L / 2 + BT / 2, BH / 2, 0));\\nfor (const x of [-L / 2 + BT, L / 2 - BT …[truncated]\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:52:15.838Z",
+      "lastAccessed": "2026-11-28T12:52:15.838Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:52:15.838Z"
+    },
+    "cmd-1795870365694": {
+      "key": "cmd-1795870365694",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && R() { ~/.venvs/onetake/bin/python render.py \\\"$1\\\" \\\"$2\\\" 2>&1 | grep -iv \\\"trust settings\\\\|rendered\\\"; }; L=label=label-1-pro-split.png; CAM=\\\"cam=%7B%22pos%22%3A%5B-16%2C36%2C30%5D%2C%22at%22%3A%5B3%2C4%2C-4%5D%2C%22fov%22%3A46%7D\\\"\\nfor sp in -1.5708 -0.6 -2.4; do R $TMPDIR/g$sp.png \\\"$L&view=hero&size=700&yaw=-0.6&spin=$sp&$CAM\\\"; done; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image; import os; T=os.environ['TMPDIR']\\nt=[Image.open(f'{T}/g{s}.png') for s in ['-1.5708','-0.6','-2.4']]\\nc=Image.new('RGB',(2120,700),'#ccc')\\nfor k,i in enumerate(t): c.paste(i,(k*710,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/ground.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:52:45.694Z",
+      "lastAccessed": "2026-11-28T12:52:45.694Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:52:45.694Z"
+    },
+    "cmd-1795870382832": {
+      "key": "cmd-1795870382832",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && R() { ~/.venvs/onetake/bin/python render.py \\\"$1\\\" \\\"$2\\\" 2>&1 | grep -iv \\\"trust settings\\\\|rendered\\\"; }; L=label=label-1-pro-split.png; CAM=\\\"cam=%7B%22pos%22%3A%5B-16%2C36%2C30%5D%2C%22at%22%3A%5B3%2C4%2C-4%5D%2C%22fov%22%3A46%7D\\\"\\nfor yw in -1.2 0.9; do R $TMPDIR/w$yw.png \\\"$L&view=hero&size=700&yaw=$yw&spin=-1.5708&$CAM\\\"; done; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image; import os; T=os.environ['TMPDIR']\\nt=[Image.open(f'{T}/w{s}.png') for s in ['-1.2','0.9']]\\nc=Image.new('RGB',(1410,700),'#ccc')\\nfor k,i in enumerate(t): c.paste(i,(k*710,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/yaw2.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:53:02.832Z",
+      "lastAccessed": "2026-11-28T12:53:02.832Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:53:02.832Z"
+    },
+    "cmd-1795870398655": {
+      "key": "cmd-1795870398655",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && R() { ~/.venvs/onetake/bin/python render.py \\\"$1\\\" \\\"$2\\\" 2>&1 | grep -iv \\\"trust settings\\\\|rendered\\\"; }; L=label=label-1-pro-split.png\\nR pdp/ground-main.png \\\"$L&view=hero&size=2048&yaw=-1.2&spin=-1.5708&cam=%7B%22pos%22%3A%5B-16%2C36%2C30%5D%2C%22at%22%3A%5B3%2C4%2C-4%5D%2C%22fov%22%3A46%7D\\\"\\nR pdp/ground-detail.png \\\"$L&view=hero&size=2048&yaw=-1.2&spin=-1.5708&cam=%7B%22pos%22%3A%5B-8%2C16%2C14%5D%2C%22at%22%3A%5B0%2C1.5%2C-1%5D%2C%22fov%22%3A44%7D\\\"; ls -la pdp/ground-*.png\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:53:18.655Z",
+      "lastAccessed": "2026-11-28T12:53:18.655Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:53:18.655Z"
     }
   },
   "version": "3.0.0"
