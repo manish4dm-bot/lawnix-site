@@ -1,0 +1,32 @@
+{
+  "entries": {
+    "cmd-1795878631616": {
+      "key": "cmd-1795878631616",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/pdp/photoreal/img4uc && cd ~/lawnix-store/brand/pdp/photoreal/img4uc && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm && curl -sf -o sand.png $U/hf_20261128_150915_bee877af-8926-436c-a17c-0686860d77d2.png && curl -sf -o topsoil.png $U/hf_20261128_150916_ef923512-9631-4b11-9ab7-d965ae416e94.png && curl -sf -o compost.png $U/hf_20261128_150915_91a226d1-722a-42b9-96f0-8f3e71d57a96.png && curl -sf -o green.png $U/hf_20261128_150916_b7446373-c8e2-49ae-9cac-f760ec8644ab.png && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\no=Image.new('RGB',(1600,1600),'white')\\nfor i,f in enumerate(['sand','topsoil','compost','green']): o.paste(Image.open(f+'.png').convert('RGB').resize((795,795)),((i%2)*805,(i//2)*805))\\no.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/uc.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T15:10:31.616Z",
+      "lastAccessed": "2026-11-28T15:10:31.616Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T15:10:31.616Z"
+    },
+    "cmd-1795878642121": {
+      "key": "cmd-1795878642121",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/img4uc && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\no=Image.new('RGB',(2000,1240),'white')\\nboxes={'sand':(0,1150,1900,2000),'topsoil':(0,1150,1900,2000),'compost':(50,1120,1800,2000),'green':(0,1150,1900,2000)}\\nfor i,f in enumerate(boxes):\\n  o.paste(Image.open(f+'.png').convert('RGB').crop(boxes[f]).resize((990,610)),((i%2)*1005,(i//2)*625))\\no.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/ucz.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T15:10:42.121Z",
+      "lastAccessed": "2026-11-28T15:10:42.121Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T15:10:42.121Z"
+    },
+    "cmd-1795878718826": {
+      "key": "cmd-1795878718826",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/img4uc && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm && curl -sf -o compost-a.png $U/hf_20261128_151055_411b7e95-046a-44c2-a5b5-cadec41b755c.png && curl -sf -o compost-b.png $U/hf_20261128_151055_880bcf0a-b22b-490e-80a5-f148bae1829c.png && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\no=Image.new('RGB',(2000,620),'white')\\nfor i,f in enumerate(['compost-a.png','compost-b.png']): o.paste(Image.open(f).convert('RGB').crop((50,1120,1800,2000)).resize((990,500)),(i*1005,0))\\no.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/cz.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T15:11:58.826Z",
+      "lastAccessed": "2026-11-28T15:11:58.826Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T15:11:58.826Z"
+    }
+  },
+  "version": "3.0.0"
+}
