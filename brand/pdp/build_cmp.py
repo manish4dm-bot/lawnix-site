@@ -20,7 +20,7 @@ cross = f'<svg width="54" height="54" viewBox="0 0 24 24"><circle cx="12" cy="12
 
 
 def cell(x, y, src, pos, zoom, cap, ours):
-    bg = LIME if ours else '#3A3B38'; fg = INK if ours else '#fff'
+    bg = LIME if ours else RED; fg = INK if ours else '#fff'
     filt = '' if ours else 'filter:saturate(.9);'
     return f'''<div class="abs" style="left:{x}px;top:{y}px;width:{CW}px;height:{RH}px;border-radius:22px;overflow:hidden;background:#ddd;box-shadow:0 6px 18px rgba(0,0,0,.18);{'' if ours else 'border:0'}">
 <div style="height:{IH}px;background:url({b.u(src)}) {pos}/{zoom} no-repeat;{filt}"></div>
@@ -33,20 +33,20 @@ def page():
         y = TOP + i * (RH + GAP)
         cells += cell(M, y, os_, op, oz, oc, True) + cell(1600 - M - CW, y, ts, tp, tz, tc, False)
     return f'''<div class="abs" style="inset:0;background:#F3F4EE"></div>
-<div class="abs" style="left:0;top:0;width:1600px;height:250px;background:{INK}"></div>
+<div class="abs" style="left:0;top:0;width:1600px;height:250px;background:{LIME}"></div>
 <div class="abs" style="left:0;top:40px;width:1600px;text-align:center">
-<div class="h" style="font-size:96px;color:#fff">Why <span class="lime">304 stainless</span></div>
-<div class="k" style="font-size:40px;color:#fff;letter-spacing:8px;margin-top:10px">makes the difference</div></div>
+<div class="h" style="font-size:96px;color:{INK}">Why 304 stainless</div>
+<div class="k" style="font-size:40px;color:{INK};letter-spacing:8px;margin-top:10px">makes the difference</div></div>
 <div class="abs" style="left:{M}px;top:266px;width:{CW}px;display:flex;align-items:center;gap:14px">{tick}<span style="font-family:BX;font-weight:800;font-size:44px;color:{INK}">LAWNIX</span></div>
 <div class="abs" style="right:{M}px;top:266px;width:{CW}px;display:flex;align-items:center;justify-content:flex-end;gap:14px"><span style="font-family:BX;font-weight:800;font-size:44px;color:#55564f">OTHERS</span>{cross}</div>
 {cells}
-<div class="abs" style="left:{M}px;top:1312px;width:{1600-2*M}px;height:248px;border-radius:24px;background:{INK};display:flex;align-items:center;gap:40px;padding:0 50px;box-sizing:border-box">
-<div style="flex:none;width:190px;height:190px;border-radius:50%;background:{LIME};border:6px solid #fff;outline:3px solid {LIME};display:flex;flex-direction:column;align-items:center;justify-content:center;color:{INK}">
+<div class="abs" style="left:{M}px;top:1312px;width:{1600-2*M}px;height:248px;border-radius:24px;background:#fff;border:4px solid {LIME};display:flex;align-items:center;gap:40px;padding:0 50px;box-sizing:border-box">
+<div style="flex:none;width:190px;height:190px;border-radius:50%;background:{LIME};border:5px solid {INK};display:flex;flex-direction:column;align-items:center;justify-content:center;color:{INK}">
 <div style="font-family:BX;font-weight:800;font-size:84px;line-height:.85">1</div>
 <div style="font-family:BX;font-weight:800;font-size:28px;letter-spacing:2px">YEAR</div>
 <div style="font-family:BS;font-weight:600;font-size:19px;letter-spacing:1px">WARRANTY</div></div>
-<div><div style="font-family:BX;font-weight:800;font-size:58px;color:#fff;text-transform:uppercase;line-height:1">1-Year Lawnix Warranty</div>
-<div style="font-family:BS;font-weight:600;font-size:30px;color:{LIME};margin-top:12px;line-height:1.3">Built from 304 stainless steel and backed<br>by Lawnix for a full year.</div></div></div>'''
+<div><div style="font-family:BX;font-weight:800;font-size:58px;color:{INK};text-transform:uppercase;line-height:1">1-Year Lawnix Warranty</div>
+<div style="font-family:BS;font-weight:600;font-size:30px;color:#55564f;margin-top:12px;line-height:1.3">Built from 304 stainless steel and backed<br>by Lawnix for a full year.</div></div></div>'''
 
 
 b.WORK.mkdir(exist_ok=True); b.OUT.mkdir(exist_ok=True)

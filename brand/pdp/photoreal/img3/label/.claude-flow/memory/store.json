@@ -44,6 +44,15 @@
       "lastAccessed": "2026-11-28T15:36:45.340Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T15:36:45.340Z"
+    },
+    "cmd-1795880763806": {
+      "key": "cmd-1795880763806",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/img3/label && ~/.venvs/onetake/bin/python - <<'E'\\nimport cv2, numpy as np\\norig=cv2.imread('/Users/manishkumar/lawnix-store/brand/pdp/approved/03-hero-man-heavyduty.png').astype(np.float32); H,W=orig.shape[:2]\\nart=cv2.imread('/Users/manishkumar/lawnix-store/brand/pdp/.work/label-back.png').astype(np.float32); ah,aw=art.shape[:2]\\nP0=np.float32([1012,1155]); P1=np.float32([1186,831]); P2=np.float32([1230,847]); P3=np.float32([1065,1172])\\nE0=P1-P0; E1=P2-P3; ln=np.linalg.norm(E0)\\ns0=-45/ln; s1=(560-45)/ln\\nL=lambda s:P0+s*E0; R=lambda s:P3+s*E1\\nband=np.float32([L(s0),L(s1),R(s1),R(s0)])\\nm=np.zeros((H,W),np.uint8); cv2.fillConvexPoly(m,band.astype(np.int32),255)\\ndef pt(s,w): return L(s)*(1-w)+R(s)*w\\nwi=0.05; a0=s0+0.03*(s1-s0); a1=s1-0.03*(s1-s0)\\ndst=np.float32([pt(a0,wi),pt(a1,wi),pt(a1,1-wi),pt(a0,1-wi)])\\nM=cv2.getPerspectiveTransform(np.float32([[0,0],[aw,0],[aw,ah],[0,ah]]),dst)\\nwarp=cv2.warpPerspective(art,M,(W,H),flags=cv2.INTER_AREA); am=cv2.warpPerspective(np.full((ah,aw),255,np.uint8),M,(W,H))\\nys,xs=np.mgrid[0:H,0:W].astype(np.float32)\\nax=E0/ln; n=np.float32([ax[1],-ax[0]]); n=n if np.dot(P3-P0,n)>0 else -n\\nt=((xs-P0[0])*n[0]+(ys-P0[1])*n[1])/np.dot(P3-P0,n)\\nf=np.clip(0.82+0.28*np.exp(-((t-0.32)/0.25)**2),0.75,1.1)[...,None]\\nbm=(cv2.GaussianBlur(m,(5,5),0)/255.0)[...,None]\\nout=orig*(1-bm)+np.full_like(orig,22)*f*bm\\namf=(cv2.GaussianBlur(am,(3,3),0)/255.0)[...,None]\\nout=out*(1-amf)+np.clip(warp*f,0,255)*amf\\nout=np.clip(out,0,255).astype(np.uint8)\\ncv2.imwrite('hero-labelback-big.png',out)\\ncv2.imwrite('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/big.jpg',cv2.resize(out[600:1260,900:1400],(500,660)))\\nE\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T15:46:03.806Z",
+      "lastAccessed": "2026-11-28T15:46:03.806Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T15:46:03.806Z"
     }
   },
   "version": "3.0.0"
