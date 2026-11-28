@@ -11,7 +11,7 @@ Process: build ONE image (2 variants), zoom into frame + hinge + label, tick eve
 | Outer frame | 30 x 10 rectangle made of thin stainless **L-angle**: a vertical wall ~1.5 tall plus a **flat inward ledge ~1 wide along the bottom on all four sides** (a shallow tray rim). Corners mitred and welded with a visible seam. Top edge clean and deburred, not knife-sharp |
 | Inner bars | **Exactly 3 rectangular tubes**, ~1 wide x ~0.6 tall, flat top, slightly rounded tube edges, running the full 30. They sit at the BOTTOM of the frame (bottoms level with the frame's bottom edge), tops well below the frame top. Even spacing inside the ledges: 4 equal open gaps (~1.25 each) of bare ground, INCLUDING the gap between each outer tube and the long-side ledge. Not flat strips, not round rods, not square bars, not 4 |
 | Tube ends | Each tube end is cut square (open end visible), **rests on the end ledge** and is welded with a short bead along the tube end; faint golden/rainbow heat tint around the bead, light, not dark |
-| Cross plates | **Exactly 2** flat plates across the full width, ~3.8 apart, resting on top of the tubes, ~2 tall. The top edge is bent outward into a flange (~0.6) with a soft rounded bend. Plate ends have **rounded corners** |
+| Cross plates | **Exactly 2** flat plates across the full width, ~3.8 apart, ~2 tall. The TOP edge is plain and straight (NO curled or bent lip on top). The BOTTOM edge bends out into a **flat foot that lies on top of the tubes**. Plate ends have **rounded corners** (owner, 2026-11-28, matches the approved main) |
 | Hinge | **Inverted-U strap bracket** (bent flat bar, ~1.2 wide) sitting between the plates. The pole is welded straight onto its flat top (small weld ring, no socket tube). Its two legs hang on a **long threaded rod** that runs along the frame length through both cross plates and both legs, with a **nut + washer** on the outside of one plate and the rod end/nut on the other |
 | Handle tilt | Pivots on that rod, so the handle leans across the 10 width |
 | Pole | Thin brushed stainless, 3 sections with small joints, black foam grip with a red ring at the top |
@@ -27,9 +27,9 @@ Process: build ONE image (2 variants), zoom into frame + hinge + label, tick eve
 5b. Long sides: the ledge is a separate flat strip with a clear ~1.25 gap of open ground between it and the outer tube; the outer tube never touches or merges with the ledge or wall.
 5c. Short ends: the flat ledge runs across the full 10 width on BOTH ends, visible between the tubes and at the corners, and the tube ends rest on top of it.
 5a. Tube ends: cut square, resting on the end ledge, short light weld bead with faint golden/rainbow tint (no dark stains).
-6. Cross plates: count = 2, resting on the tubes, outward top flange with a soft bend, rounded plate corners.
+6. Cross plates: count = 2, plain straight top edge (no top lip), flat bottom foot lying on the tubes, rounded plate corners.
 7. Hinge: inverted-U strap, pole welded on top, threaded rod through both plates and both legs, nut + washer visible.
-7a. Hinge area must match the approved reference photo brand/pdp/approved/03-source.png: two parallel flanged cross plates, U bracket sitting between them, no sleeve or socket under the bracket, plates not merged or rotated. Compare side by side before sending.
+7a. Hinge area must match the approved reference photo brand/pdp/approved/03-source.png: two parallel cross plates with plain tops and flat bottom feet, U bracket sitting between them, no sleeve or socket under the bracket, plates not merged or rotated. Compare side by side before sending.
 8. Pole: thin stainless, 3 sections, black grip with red ring (when the top of the pole is in frame).
 9. Label: low on the pole, LAWNIX at the bottom, HEAVY DUTY reading upward, not mirrored, sharp.
 10. Edges and finish: no razor-sharp CG edges; satin stainless, believable reflections.
