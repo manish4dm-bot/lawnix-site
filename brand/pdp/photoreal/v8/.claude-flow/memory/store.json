@@ -1,0 +1,14 @@
+{
+  "entries": {
+    "cmd-1795871630048": {
+      "key": "cmd-1795871630048",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/pdp/photoreal/v8 && cd ~/lawnix-store/brand/pdp/photoreal/v8 && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o a.png $U/hf_20261128_131256_bdc82323-a1b4-4fac-a2a4-4fd9edb86498.png; curl -sf -o b.png $U/hf_20261128_131256_2b513986-9dc3-4165-a0fe-531a7eec695b.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB') for f in ['a.png','b.png']]; W,H=t[0].size\\nfull=[i.resize((800,800)) for i in t]\\nz=[i.crop((int(W*0.15),int(H*0.35),int(W*0.75),int(H*0.85))).resize((800,667)) for i in t]\\nc=Image.new('RGB',(1610,1477),'#ccc')\\nfor k in range(2): c.paste(full[k],(k*810,0)); c.paste(z[k],(k*810,810))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/v8.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T13:13:50.048Z",
+      "lastAccessed": "2026-11-28T13:13:50.048Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T13:13:50.048Z"
+    }
+  },
+  "version": "3.0.0"
+}
