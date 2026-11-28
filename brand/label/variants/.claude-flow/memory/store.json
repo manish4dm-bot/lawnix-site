@@ -1,0 +1,23 @@
+{
+  "entries": {
+    "cmd-1795865269848": {
+      "key": "cmd-1795865269848",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/label/variants && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f'{n}.png').convert('RGB') for n in ['1-pro-split','2-full-volt','3-stealth','4-site-grade','5-measure']]\\nw=1600; t=[i.resize((w,int(i.height*w/i.width))) for i in t]\\nc=Image.new('RGB',(w,sum(i.height+20 for i in t)),'#ddd'); y=0\\nfor i in t: c.paste(i,(0,y)); y+=i.height+20\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/v5.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:27:49.848Z",
+      "lastAccessed": "2026-11-28T11:27:49.848Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:27:49.848Z"
+    },
+    "cmd-1795865302113": {
+      "key": "cmd-1795865302113",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/label/variants && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nim=Image.open('board.png'); print(im.size)\\nim.convert('RGB').resize((1150,int(im.height*1150/im.width))).save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/board-small.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T11:28:22.113Z",
+      "lastAccessed": "2026-11-28T11:28:22.113Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T11:28:22.113Z"
+    }
+  },
+  "version": "3.0.0"
+}
