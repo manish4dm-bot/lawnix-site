@@ -1,0 +1,14 @@
+{
+  "entries": {
+    "cmd-1795867788841": {
+      "key": "cmd-1795867788841",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/pdp/photos && cd ~/lawnix-store/brand/pdp/photos && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o in-use.png $U/hf_20261128_120830_c04fcd29-170d-460e-9f57-5154e9dfd28c.png; curl -sf -o step1.png $U/hf_20261128_120831_d4c239a9-0751-4c16-8b38-963e443cc4b5.png; curl -sf -o step2.png $U/hf_20261128_120831_24fa1fbc-5f3e-402b-9e24-aa643c85c858.png; curl -sf -o step3.png $U/hf_20261128_120830_0a08513e-75db-452b-9173-1d90832ac7d8.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB').resize((700,700)) for f in ['in-use.png','step1.png','step2.png','step3.png']]\\nc=Image.new('RGB',(1410,1410),'white')\\nfor k,im in enumerate(t): c.paste(im,((k%2)*710,(k//2)*710))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/life.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:09:48.841Z",
+      "lastAccessed": "2026-11-28T12:09:48.841Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:09:48.841Z"
+    }
+  },
+  "version": "3.0.0"
+}
