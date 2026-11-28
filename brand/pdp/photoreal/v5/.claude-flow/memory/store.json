@@ -1,0 +1,41 @@
+{
+  "entries": {
+    "cmd-1795869839531": {
+      "key": "cmd-1795869839531",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/pdp/photoreal/v5 && cd ~/lawnix-store/brand/pdp/photoreal/v5 && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o main-a.png $U/hf_20261128_124306_2796b1f9-bb37-4f6a-aee3-3998d2135f22.png; curl -sf -o main-b.png $U/hf_20261128_124305_abf33613-0512-43b6-963f-f8dd4af0557b.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB').resize((800,800)) for f in ['main-a.png','main-b.png']]\\nc=Image.new('RGB',(1610,800),'#ccc')\\nfor k,im in enumerate(t): c.paste(im,(k*810,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/mab.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:43:59.531Z",
+      "lastAccessed": "2026-11-28T12:43:59.531Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:43:59.531Z"
+    },
+    "cmd-1795869850389": {
+      "key": "cmd-1795869850389",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/v5 && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\na=Image.open('main-a.png').convert('RGB'); b=Image.open('main-b.png').convert('RGB'); print(a.size)\\nW,H=a.size\\nca=a.crop((int(W*0.06),int(H*0.66),int(W*0.68),int(H*0.95))).resize((1240,580))\\ncb=b.crop((int(W*0.56),int(H*0.66),int(W*0.88),int(H*0.95))).resize((1240,1120*580//1240 if False else 580))\\nc=Image.new('RGB',(1240,1180),'white'); c.paste(ca,(0,0)); c.paste(cb,(0,600))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/zoomab.jpg',quality=90)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:44:10.389Z",
+      "lastAccessed": "2026-11-28T12:44:10.389Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:44:10.389Z"
+    },
+    "cmd-1795869860830": {
+      "key": "cmd-1795869860830",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/v5 && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nb=Image.open('main-b.png').convert('RGB'); W,H=b.size\\nb.crop((int(W*0.56),int(H*0.62),int(W*0.84),int(H*0.82))).resize((1120,800)).save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/zoomb.jpg',quality=90)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:44:20.830Z",
+      "lastAccessed": "2026-11-28T12:44:20.830Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:44:20.830Z"
+    },
+    "cmd-1795869871055": {
+      "key": "cmd-1795869871055",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/v5 && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nb=Image.open('main-b.png').convert('RGB'); W,H=b.size\\nb.crop((int(W*0.17),int(H*0.6),int(W*0.64),int(H*0.99))).resize((1200,1000)).save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/zoomb.jpg',quality=90)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:44:31.055Z",
+      "lastAccessed": "2026-11-28T12:44:31.055Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:44:31.055Z"
+    }
+  },
+  "version": "3.0.0"
+}

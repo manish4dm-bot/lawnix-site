@@ -1,0 +1,14 @@
+{
+  "entries": {
+    "cmd-1795869891668": {
+      "key": "cmd-1795869891668",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp && mkdir -p final-v5 && ~/.venvs/onetake/bin/python - <<'EOF'\\nfrom PIL import Image, ImageOps\\nim = Image.open('photoreal/v5/main-a.png').convert('RGB')\\nim = im.point(lambda v: 255 if v > 244 else v)\\ninv = ImageOps.invert(im.convert('L')).point(lambda v: 255 if v > 18 else 0)\\nx0, y0, x1, y1 = inv.getbbox()\\nside = int(max(x1 - x0, y1 - y0) / 0.88)\\ncx, cy = (x0 + x1) // 2, (y0 + y1) // 2\\nbox = (cx - side // 2, cy - side // 2, cx + side // 2, cy + side // 2)\\ncanvas = Image.new('RGB', (side, side), 'white')\\nsx0, sy0, sx1, sy1 = max(box[0], 0), max(box[1], 0), min(box[2], im.width), min(box[3], im.height)\\ncanvas.paste(im.crop((sx0, sy0, sx1, sy1)), (sx0 - box[0], sy0 - box[1]))\\nout = canvas.resize((2000, 2000), Image.LANCZOS)\\nout.save('final-v5/01-main.jpg', quality=93)\\n# checks: background corners pure white, product fill\\npx = [out.getpixel(p) for p in [(5,5),(1994,5),(5,1994),(1994,1994),(1000,5)]]\\ninv2 = ImageOps.invert(out.convert('L')).point(lambda v: 255 if v > 18 else 0)\\nbx = inv2.getbbox(); fill = max(bx[2]-bx[0], bx[3]-bx[1]) / 2000\\nprint('corner pixels', px); print('product fill of longest side: %.0f%%' % (fill*100))\\nEOF\\ncp final-v5/01-main.jpg /private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/main-final.jpg\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:44:51.668Z",
+      "lastAccessed": "2026-11-28T12:44:51.668Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:44:51.668Z"
+    }
+  },
+  "version": "3.0.0"
+}

@@ -170,6 +170,69 @@
       "lastAccessed": "2026-11-28T12:30:34.294Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T12:30:34.294Z"
+    },
+    "cmd-1795869646977": {
+      "key": "cmd-1795869646977",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && python3 - <<'EOF'\\np='scene.html'; s=open(p).read()\\nimport re\\ndef rep(a,b):\\n    global s\\n    assert a in s, a[:60]; s=s.replace(a,b)\\nrep('''  frameL: 30, frameW: 10, barH: 1.2, barT: 0.08,     // outer frame: thin flat bar on edge, welded corners\\n  barW: 1.0, barD: 0.5, bars: [-2.7, 0, 2.7],        // 3 inner RECTANGULAR tubes (1 in wide x 0.5 in), flat top, 4 equal gaps\\n  plateX: 1.9, plateH: 2.2, plateT: 0.1, lip: 0.55,  // 2 cross plates across the width with a rounded outward lip on top\\n  rodD: 0.32,                                        // threaded pivot bolt between the plates, nuts outside''',\\n'''  // See brand/pdp/PRODUCT_SPEC.md (measured from the owner's photos)\\n  frameL: 30, frameW: 10, barH: 1.3, barT: 0.07,     // outer frame: thin flat bar on edge, square welded corners\\n  barW: 1.5, barD: 0.08, bars: [-2.9, 0, 2.9],       // 3 inner FLAT STRIPS lying flat, low in the frame\\n  plateX: 2.0, plateH: 2.0, plateT: 0.08, lip: 0.5,  // 2 cross plates ~4 in apart with a rolled lip on top\\n  rodD: 0.28,                                        // long through-bolt along the frame length, head + nut on the plates''')\\na=s.index('// inner rectangular tubes'); b=s.index('// two cross plates across the width')\\ns=s[:a]+'''// inner flat strips lying flat, low in the frame, welded to the end rails with small tabs\\nconst barTop = 0.55;\\nfor (const z of DIM.bars) rake.add(box(L - 2 * BT, DIM.barD, DIM.barW, steel, 0, barTop - DIM.barD / 2, z));\\nconst weld = new THREE.MeshPhysicalMaterial({ color: 0xb8b2a6, metalness: 0.8, roughness: 0.55 });\\nfor (const x of [-L / 2 + BT, L / 2 - BT]) {\\n  for (const z of [-W / 2 + BT, W / 2 - BT]) rake.add(box(0.16, BH, 0.16, weld, x, BH / 2, z));\\n  for (const z of DIM.bars) rake.add(box(0.5, 0.5, 0.5, steel, x + (x < 0 ? 0.25 : -0.25), barTop - 0.25, z), box(0.12, 0.2, 0.6, weld, x + (x < 0 ? 0.5 : -0.5), barTop + 0.02, z));\\n}\\n'''+s[b:]\\n# cross plates sit on the strips\\nrep(\\\"  rake.add(box(DIM.plateT, DIM.pla …[truncated]\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:40:46.977Z",
+      "lastAccessed": "2026-11-28T12:40:46.977Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:40:46.977Z"
+    },
+    "cmd-1795869651152": {
+      "key": "cmd-1795869651152",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && grep -n \\\"U-bracket\\\\|bridge plate\\\\|sx \\\\* 0.85\\\" scene.html\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:40:51.152Z",
+      "lastAccessed": "2026-11-28T12:40:51.152Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:40:51.152Z"
+    },
+    "cmd-1795869654584": {
+      "key": "cmd-1795869654584",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && sed -n 84,92p scene.html\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:40:54.584Z",
+      "lastAccessed": "2026-11-28T12:40:54.584Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:40:54.584Z"
+    },
+    "cmd-1795869683558": {
+      "key": "cmd-1795869683558",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && python3 - <<'EOF'\\np='scene.html'; s=open(p).read()\\ndef rep(a,b):\\n    global s\\n    assert a in s, a[:60]; s=s.replace(a,b)\\nrep('''  frameL: 30, frameW: 10, barH: 1.2, barT: 0.08,     // outer frame: thin flat bar on edge, welded corners\\n  barW: 1.0, barD: 0.5, bars: [-2.7, 0, 2.7],        // 3 inner RECTANGULAR tubes (1 in wide x 0.5 in), flat top, 4 equal gaps\\n  plateX: 1.9, plateH: 2.2, plateT: 0.1, lip: 0.55,  // 2 cross plates across the width with a rounded outward lip on top\\n  rodD: 0.32,                                        // threaded pivot bolt between the plates, nuts outside''',\\n'''  // See brand/pdp/PRODUCT_SPEC.md (measured from the owner's photos)\\n  frameL: 30, frameW: 10, barH: 1.3, barT: 0.07,     // outer frame: thin flat bar on edge, square welded corners\\n  barW: 1.5, barD: 0.08, bars: [-2.9, 0, 2.9],       // 3 inner FLAT STRIPS lying flat, low in the frame\\n  plateX: 2.0, plateH: 2.0, plateT: 0.08, lip: 0.5,  // 2 cross plates ~4 in apart with a rolled lip on top\\n  rodD: 0.28,                                        // long through-bolt along the frame length, head + nut on the plates''')\\na=s.index('// inner rectangular tubes'); b=s.index('// two cross plates across the width')\\ns=s[:a]+'''// inner flat strips lying flat, low in the frame, welded to the end rails with small tabs\\nconst barTop = 0.55;\\nfor (const z of DIM.bars) rake.add(box(L - 2 * BT, DIM.barD, DIM.barW, steel, 0, barTop - DIM.barD / 2, z));\\nconst weld = new THREE.MeshPhysicalMaterial({ color: 0xb8b2a6, metalness: 0.8, roughness: 0.55 });\\nfor (const x of [-L / 2 + BT, L / 2 - BT]) {\\n  for (const z of [-W / 2 + BT, W / 2 - BT]) rake.add(box(0.16, BH, 0.16, weld, x, BH / 2, z));\\n  for (const z of DIM.bars) rake.add(box(0.5, 0.5, 0.5, steel, x + (x < 0 ? 0.25 : -0.25), barTop - 0.25, z), box(0.12, 0.2, 0.6, weld, x + (x < 0 ? 0.5 : -0.5), barTop + 0.02, z));\\n}\\n'''+s[b:]\\nrep(\\\"  rake.add(box(DIM.plateT, DIM.plateH, W - 2 * BT, steel, x, DIM.plateH / 2,  …[truncated]\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:41:23.558Z",
+      "lastAccessed": "2026-11-28T12:41:23.558Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:41:23.558Z"
+    },
+    "cmd-1795869705089": {
+      "key": "cmd-1795869705089",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && R() { ~/.venvs/onetake/bin/python render.py \\\"$1\\\" \\\"$2\\\" 2>&1 | grep -iv \\\"trust settings\\\\|rendered\\\"; }; L=label=label-1-pro-split.png\\nR pdp/main.png \\\"$L&view=hero&size=2048&cam=%7B%22pos%22%3A%5B-50%2C50%2C128%5D%2C%22at%22%3A%5B-2%2C33%2C-12%5D%2C%22fov%22%3A30%7D\\\"\\nR pdp/frame-detail.png \\\"$L&view=hero&size=2048&cam=%7B%22pos%22%3A%5B-14%2C14%2C20%5D%2C%22at%22%3A%5B1%2C1%2C0%5D%2C%22fov%22%3A42%7D\\\"\\n~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nImage.open('pdp/main.png').convert('RGB').resize((700,700)).save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/m.jpg')\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:41:45.089Z",
+      "lastAccessed": "2026-11-28T12:41:45.089Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:41:45.089Z"
+    },
+    "cmd-1795869730794": {
+      "key": "cmd-1795869730794",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && R() { ~/.venvs/onetake/bin/python render.py \\\"$1\\\" \\\"$2\\\" 2>&1 | grep -iv \\\"trust settings\\\\|rendered\\\"; }; L=label=label-1-pro-split.png; CAM=\\\"cam=%7B%22pos%22%3A%5B-30%2C55%2C150%5D%2C%22at%22%3A%5B12%2C32%2C-12%5D%2C%22fov%22%3A30%7D\\\"\\nfor sp in -1.5708 -0.8 -2.3; do R $TMPDIR/y$sp.png \\\"$L&view=hero&size=700&yaw=-0.75&spin=$sp&$CAM\\\"; done; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image; import os; T=os.environ['TMPDIR']\\nt=[Image.open(f'{T}/y{s}.png') for s in ['-1.5708','-0.8','-2.3']]\\nc=Image.new('RGB',(2120,700),'#ccc')\\nfor k,i in enumerate(t): c.paste(i,(k*710,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/yaw.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:42:10.794Z",
+      "lastAccessed": "2026-11-28T12:42:10.794Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:42:10.794Z"
+    },
+    "cmd-1795869741915": {
+      "key": "cmd-1795869741915",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && R() { ~/.venvs/onetake/bin/python render.py \\\"$1\\\" \\\"$2\\\" 2>&1 | grep -iv \\\"trust settings\\\\|rendered\\\"; }; L=label=label-1-pro-split.png\\nR pdp/main.png \\\"$L&view=hero&size=2048&yaw=-0.75&spin=-0.8&cam=%7B%22pos%22%3A%5B-30%2C55%2C150%5D%2C%22at%22%3A%5B12%2C32%2C-12%5D%2C%22fov%22%3A30%7D\\\"; ls -la pdp/main.png pdp/frame-detail.png\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:42:21.915Z",
+      "lastAccessed": "2026-11-28T12:42:21.915Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:42:21.915Z"
     }
   },
   "version": "3.0.0"
