@@ -1,0 +1,23 @@
+{
+  "entries": {
+    "cmd-1795879538508": {
+      "key": "cmd-1795879538508",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/pdp/photoreal/setup && cd ~/lawnix-store/brand/pdp/photoreal/setup && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm && curl -sf -o joint.png $U/hf_20261128_152432_abe54dee-cfa2-4564-b9fd-d4f2ed6ce753.png && curl -sf -o rod-out.png $U/hf_20261128_152430_5001659b-4df7-45c5-9850-0fd77af28566.png && curl -sf -o storage.png $U/hf_20261128_152429_4ab4deba-6169-4e46-a5c9-213504710c1f.png && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\no=Image.new('RGB',(1810,600),'white'); x=0\\nfor f in ['joint','rod-out','storage']:\\n  im=Image.open(f+'.png').convert('RGB'); im.thumbnail((600,600)); o.paste(im,(x,0)); x+=im.size[0]+5\\no.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/st.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T15:25:38.508Z",
+      "lastAccessed": "2026-11-28T15:25:38.508Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T15:25:38.508Z"
+    },
+    "cmd-1795879626763": {
+      "key": "cmd-1795879626763",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/setup && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm && curl -sf -o storage-a.png $U/hf_20261128_152551_ba4c3631-e5d7-4db9-844a-c0c4677ba8e3.png && curl -sf -o storage-b.png $U/hf_20261128_152551_98e2d34a-6573-4c25-af1f-abd16f2d3c9e.png && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\no=Image.new('RGB',(1610,620),'white'); x=0\\nfor f in ['storage-a','storage-b']:\\n  im=Image.open(f+'.png').convert('RGB'); im.thumbnail((800,620)); o.paste(im,(x,0)); x+=im.size[0]+10\\no.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/sto.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T15:27:06.763Z",
+      "lastAccessed": "2026-11-28T15:27:06.763Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T15:27:06.763Z"
+    }
+  },
+  "version": "3.0.0"
+}
