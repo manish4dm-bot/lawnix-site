@@ -152,6 +152,24 @@
       "lastAccessed": "2026-11-28T12:24:16.476Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T12:24:16.476Z"
+    },
+    "cmd-1795869002179": {
+      "key": "cmd-1795869002179",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && python3 - <<'EOF'\\np='scene.html'; s=open(p).read()\\ndef rep(a,b):\\n    global s\\n    assert a in s, a[:60]; s=s.replace(a,b)\\nrep('''  frameL: 30, frameW: 10, barH: 1.0, barT: 0.08,     // outer frame: thin flat bar on edge, 1 in tall\\n  bar: 0.55, bars: [-2.5, 0, 2.5],                   // 3 inner SQUARE bars, full length, 4 equal gaps\\n  plateX: 2.7, plateH: 1.7, plateT: 0.1,             // 2 upright cross plates across the full width, 5.4 in apart\\n  pivotD: 0.8,                                       // horizontal pivot tube between the plates''',\\n'''  // Measured from the supplier catalogue image and the owner's close-up photo:\\n  frameL: 30, frameW: 10, barH: 1.2, barT: 0.08,     // outer frame: thin flat bar on edge, welded corners\\n  barW: 1.0, barD: 0.5, bars: [-2.7, 0, 2.7],        // 3 inner RECTANGULAR tubes (1 in wide x 0.5 in), flat top, 4 equal gaps\\n  plateX: 1.9, plateH: 2.2, plateT: 0.1, lip: 0.55,  // 2 cross plates across the width with a rounded outward lip on top\\n  rodD: 0.32,                                        // threaded pivot bolt between the plates, nuts outside''')\\nrep('''// inner square bars, welded into the end bars, top flush with the frame top\\nfor (const z of DIM.bars) rake.add(box(L - 2 * BT, DIM.bar, DIM.bar, steel, 0, BH - DIM.bar / 2, z));\\n// two upright cross plates spanning the width, sitting on the bars (notched in), welded to the side bars\\nfor (const x of [-DIM.plateX, DIM.plateX]) rake.add(box(DIM.plateT, DIM.plateH, W - 2 * BT, steel, x, DIM.plateH / 2, 0));\\n// small weld beads where each plate meets each bar\\nfor (const x of [-DIM.plateX, DIM.plateX]) for (const z of DIM.bars) {\\n  for (const sx of [-1, 1]) rake.add(box(0.08, 0.12, DIM.bar + 0.1, steelDark, x + sx * (DIM.plateT / 2 + 0.04), BH + 0.02, z));\\n}\\n// horizontal pivot tube between the plates (axis along the frame length)\\nconst pivotY = DIM.plateH - 0.5;\\nconst pivot = cyl(DIM.pivotD / 2, 2 * DIM.plateX - DIM.plateT, steelDark, 48); pivot.r …[truncated]\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:30:02.179Z",
+      "lastAccessed": "2026-11-28T12:30:02.179Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:30:02.179Z"
+    },
+    "cmd-1795869034294": {
+      "key": "cmd-1795869034294",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/render3d && R() { ~/.venvs/onetake/bin/python render.py \\\"$1\\\" \\\"$2\\\" 2>&1 | grep -iv \\\"trust settings\\\\|rendered\\\"; }; L=label=label-1-pro-split.png\\nR pdp/main.png \\\"$L&view=hero&size=2048\\\"\\nR pdp/closeup.png \\\"$L&view=closeup&size=2048\\\"\\nR pdp/front.png \\\"$L&view=front&size=2048&spin=-1.5708\\\"\\nR pdp/top.png \\\"view=front&size=1400&yaw=0&nohandle=1&up=z&cam=%7B%22pos%22%3A%5B0%2C70%2C0%5D%2C%22at%22%3A%5B0%2C0%2C0%5D%2C%22fov%22%3A28%7D\\\"\\nR pdp/frame-detail.png \\\"$L&view=hero&size=2048&cam=%7B%22pos%22%3A%5B-16%2C16%2C22%5D%2C%22at%22%3A%5B2%2C1%2C0%5D%2C%22fov%22%3A40%7D\\\"\\nR pdp/pole-front.png \\\"$L&view=pole&w=2000&h=700&spin=-1.5708\\\"; R pdp/pole-back.png \\\"$L&view=pole&w=2000&h=700&spin=1.5708\\\"\\nls -la pdp/*.png | wc -l\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:30:34.294Z",
+      "lastAccessed": "2026-11-28T12:30:34.294Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:30:34.294Z"
     }
   },
   "version": "3.0.0"

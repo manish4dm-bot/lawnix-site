@@ -1,0 +1,32 @@
+{
+  "entries": {
+    "cmd-1795869216926": {
+      "key": "cmd-1795869216926",
+      "value": "{\"command\":\"mkdir -p ~/lawnix-store/brand/pdp/photoreal/v4 && cd ~/lawnix-store/brand/pdp/photoreal/v4 && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o main.png $U/hf_20261128_123150_54ff5ea0-3d58-445b-b31c-ace62354f12a.png; curl -sf -o label-soil.png $U/hf_20261128_123150_67fe29a4-5d34-444b-9cf1-b46aba1516e9.png; curl -sf -o front.png $U/hf_20261128_123150_9ee58c8e-4186-4dba-aac9-d4df3a5828ed.png; curl -sf -o frame-soil.png $U/hf_20261128_123150_d4c855ef-24b1-4fe8-b889-f98ef8c19169.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB').resize((700,700)) for f in ['main.png','label-soil.png','front.png','frame-soil.png']]\\nc=Image.new('RGB',(1410,1410),'#ccc')\\nfor k,im in enumerate(t): c.paste(im,((k%2)*710,(k//2)*710))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/v4a.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:33:36.926Z",
+      "lastAccessed": "2026-11-28T12:33:36.926Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:33:36.926Z"
+    },
+    "cmd-1795869243958": {
+      "key": "cmd-1795869243958",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/v4 && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o in-use.png $U/hf_20261128_123239_9581be54-fadb-4b51-adc9-aac13f955da6.png; curl -sf -o step1.png $U/hf_20261128_123239_779505a6-b621-4a76-9fd3-cd0ce99785c9.png; curl -sf -o step3.png $U/hf_20261128_123304_3a553542-ab54-4d04-8740-ea7c7c049849.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB').resize((640,640)) for f in ['in-use.png','step1.png','step3.png']]\\nc=Image.new('RGB',(1940,640),'#ccc')\\nfor k,im in enumerate(t): c.paste(im,(k*650,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/v4b.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:34:03.958Z",
+      "lastAccessed": "2026-11-28T12:34:03.958Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:34:03.958Z"
+    },
+    "cmd-1795869329762": {
+      "key": "cmd-1795869329762",
+      "value": "{\"command\":\"cd ~/lawnix-store/brand/pdp/photoreal/v4 && mkdir -p rejected && mv in-use.png rejected/in-use-mirrored.png && mv step3.png rejected/step3-mirrored.png && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm; curl -sf -o in-use.png $U/hf_20261128_123422_5ed26bd0-3f1c-456b-9656-ec89e3f37ef7.png; curl -sf -o step3.png $U/hf_20261128_123423_1b9d2b84-409d-4929-85d5-591287ef111c.png; ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nt=[Image.open(f).convert('RGB').resize((800,800)) for f in ['in-use.png','step3.png']]\\nc=Image.new('RGB',(1610,800),'#ccc')\\nfor k,im in enumerate(t): c.paste(im,(k*810,0))\\nc.save('/private/tmp/claude-501/-Users-manishkumar/57d51a6e-0e14-47f3-8cf2-99191a948ccc/scratchpad/v4c.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-28T12:35:29.762Z",
+      "lastAccessed": "2026-11-28T12:35:29.762Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-28T12:35:29.762Z"
+    }
+  },
+  "version": "3.0.0"
+}
