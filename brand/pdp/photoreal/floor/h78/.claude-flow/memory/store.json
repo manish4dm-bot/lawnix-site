@@ -1,0 +1,32 @@
+{
+  "entries": {
+    "cmd-1795944597182": {
+      "key": "cmd-1795944597182",
+      "value": "{\"command\":\"mkdir -p /Users/manishkumar/lawnix-store/brand/pdp/photoreal/floor/h78 && cd /Users/manishkumar/lawnix-store/brand/pdp/photoreal/floor/h78 && B=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm && curl -s -o h1.png $B/hf_20261129_092839_915530b6-1afc-4022-897f-128980a24cc3.png && curl -s -o h2.png $B/hf_20261129_092839_43fd8f76-0dee-418a-809b-2170874c0a3c.png && curl -s -o h3.png $B/hf_20261129_092840_c585473e-c046-4fda-aaf8-84f1be10180b.png && curl -s -o h4.png $B/hf_20261129_092839_f656e409-d94b-4fe3-9fa5-ebf7932ffd11.png && curl -s -o h5.png $B/hf_20261129_092840_b218f85e-d156-472e-896e-bd16ede996b2.png && curl -s -o h6.png $B/hf_20261129_092839_64a6cbc1-e50a-4296-bba1-a9e0aecbfd6e.png && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nS=Image.new('RGB',(3*900,2*900),'white')\\nfor i in range(6):\\n    im=Image.open(f'h{i+1}.png').convert('RGB'); print(i+1,im.size); im.thumbnail((890,890)); S.paste(im,((i%3)*900,(i//3)*900))\\nS.save('sheet.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-29T09:29:57.182Z",
+      "lastAccessed": "2026-11-29T09:29:57.182Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-29T09:29:57.182Z"
+    },
+    "cmd-1795944608409": {
+      "key": "cmd-1795944608409",
+      "value": "{\"command\":\"~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\n# crops in full-res fractions (x0,y0,x1,y1)\\nc={1:(0.03,0.42,0.62,1.0),2:(0.62,0.42,1.0,1.0),3:(0.0,0.6,1.0,0.88),4:(0.02,0.4,0.6,1.0),5:(0.03,0.42,0.6,1.0),6:(0.0,0.0,0.55,0.4)}\\nS=Image.new('RGB',(3*900,2*700),'white')\\nfor i in range(6):\\n    im=Image.open(f'h{i+1}.png').convert('RGB'); w,h=im.size; a=c[i+1]; im=im.crop((int(a[0]*w),int(a[1]*h),int(a[2]*w),int(a[3]*h))); im.thumbnail((890,690)); S.paste(im,((i%3)*900,(i//3)*700))\\nS.save('zoom.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-29T09:30:08.409Z",
+      "lastAccessed": "2026-11-29T09:30:08.409Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-29T09:30:08.409Z"
+    },
+    "cmd-1795944697156": {
+      "key": "cmd-1795944697156",
+      "value": "{\"command\":\"B=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm && curl -s -o r2.png $B/hf_20261129_093025_9c35f775-27c7-4e94-bfb8-b0d0c77013df.png && curl -s -o r5.png $B/hf_20261129_093026_73428c7d-4732-4fa7-bf3d-0e939c1a100c.png && curl -s -o r6.png $B/hf_20261129_093026_64965540-225b-4507-b8a0-08889d1482a9.png && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nS=Image.new('RGB',(3*900,600+700),'white')\\nc={'r2':(0.55,0.35,1.0,1.0),'r5':(0.03,0.42,0.6,1.0),'r6':(0.0,0.0,0.6,0.55)}\\nfor i,n in enumerate(['r2','r5','r6']):\\n    im=Image.open(n+'.png').convert('RGB'); w,h=im.size; t=im.copy(); t.thumbnail((890,590)); S.paste(t,(i*900,0))\\n    a=c[n]; z=im.crop((int(a[0]*w),int(a[1]*h),int(a[2]*w),int(a[3]*h))); z.thumbnail((890,690)); S.paste(z,(i*900,605))\\nS.save('sheet2.jpg',quality=86)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-29T09:31:37.156Z",
+      "lastAccessed": "2026-11-29T09:31:37.156Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-29T09:31:37.156Z"
+    }
+  },
+  "version": "3.0.0"
+}

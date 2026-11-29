@@ -1,0 +1,50 @@
+{
+  "entries": {
+    "cmd-1795939678872": {
+      "key": "cmd-1795939678872",
+      "value": "{\"command\":\"mkdir -p /Users/manishkumar/lawnix-store/brand/pdp/photoreal/floor/angles && cd /Users/manishkumar/lawnix-store/brand/pdp/photoreal/floor/angles && B=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm && curl -s -o a1.png $B/hf_20261129_080640_9f6b87f3-d32c-4744-8261-7a47d893e2ed.png && curl -s -o a2.png $B/hf_20261129_080641_07911725-6dc6-4a71-a920-2e7a7095650f.png && curl -s -o a3.png $B/hf_20261129_080641_b94c88e1-27d4-4794-b66c-890c0fcff6e4.png && curl -s -o a4.png $B/hf_20261129_080641_10046325-7de8-4673-af31-8bf32344a191.png && curl -s -o a5.png $B/hf_20261129_080641_b992da36-6e99-4969-a08f-b2ecd8e5495e.png && ls -la\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-29T08:07:58.872Z",
+      "lastAccessed": "2026-11-29T08:07:58.872Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-29T08:07:58.872Z"
+    },
+    "cmd-1795939689077": {
+      "key": "cmd-1795939689077",
+      "value": "{\"command\":\"curl -s -o a6.png https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm/hf_20261129_080640_a1139fa2-fa09-405f-96bd-644ff0e8c83d.png && for i in 1 2 3 4 5 6; do sips -Z 1300 -s format jpeg a$i.png --out p$i.jpg >/dev/null; done; ls\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-29T08:08:09.077Z",
+      "lastAccessed": "2026-11-29T08:08:09.077Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-29T08:08:09.077Z"
+    },
+    "cmd-1795939693703": {
+      "key": "cmd-1795939693703",
+      "value": "{\"command\":\"~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nfor i in range(1,7):\\n    im=Image.open(f'a{i}.png').convert('RGB'); print(i, im.size); im.thumbnail((1300,1300)); im.save(f'p{i}.jpg',quality=85)\\n\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-29T08:08:13.703Z",
+      "lastAccessed": "2026-11-29T08:08:13.703Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-29T08:08:13.703Z"
+    },
+    "cmd-1795939790745": {
+      "key": "cmd-1795939790745",
+      "value": "{\"command\":\"B=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm && curl -s -o b2.png $B/hf_20261129_080846_db0dfdb9-c868-4782-99cf-27e9104ea9b1.png && curl -s -o b3.png $B/hf_20261129_080846_70ca3226-0726-4733-93c3-e5d13420a3da.png && curl -s -o b5.png $B/hf_20261129_080845_15911323-c84a-47c4-9bbd-36e2234cfac3.png && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nfor n in ['b2','b3','b5']:\\n    im=Image.open(n+'.png').convert('RGB'); im.thumbnail((1300,1300)); im.save('p'+n+'.jpg',quality=85)\\n\\\"; ls\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-29T08:09:50.745Z",
+      "lastAccessed": "2026-11-29T08:09:50.745Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-29T08:09:50.745Z"
+    },
+    "cmd-1795939804429": {
+      "key": "cmd-1795939804429",
+      "value": "{\"command\":\"~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\ns=2400/1300\\ncrops={'b5':(600,220,900,480),'a6':(680,380,960,600),'b3':(700,230,920,400),'a1':(430,270,660,450),'b2':(600,250,720,450),'a4':(580,0,760,180)}\\nW=Image.new('RGB',(1800,1200),'white'); x=y=0\\nfor i,(n,c) in enumerate(crops.items()):\\n    im=Image.open(n+'.png').convert('RGB').crop(tuple(int(v*s) for v in c)); im.thumbnail((600,600)); W.paste(im,((i%3)*600,(i//3)*600))\\nW.save('zoom-labels.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-29T08:10:04.429Z",
+      "lastAccessed": "2026-11-29T08:10:04.429Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-29T08:10:04.429Z"
+    }
+  },
+  "version": "3.0.0"
+}

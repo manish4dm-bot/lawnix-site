@@ -14,7 +14,7 @@ Process: build ONE image (2 variants), zoom into frame + hinge + label, tick eve
 | Cross plates | **Exactly 2** flat plates across the full width, ~3.8 apart, ~2 tall. The TOP edge is plain and straight (NO curled or bent lip on top). The BOTTOM edge bends out into a **flat foot that lies on top of the tubes**. Plate ends have **rounded corners** (owner, 2026-11-28, matches the approved main) |
 | Hinge | **Inverted-U strap bracket** (bent flat bar, ~1.2 wide) sitting between the plates. The pole is welded straight onto its flat top (small weld ring, no socket tube). Its two legs hang on a **long threaded rod** that runs along the frame length through both cross plates and both legs, with a **nut + washer** on the outside of one plate and the rod end/nut on the other |
 | Handle tilt | Pivots on that rod, so the handle leans across the 10 width |
-| Pole | Thin brushed stainless, 3 sections with small joints, black foam grip with a red ring at the top |
+| Pole | Thin brushed stainless, **78 long (owner, 2026-11-29) = 2.6x the 30 frame length**, same diameter end to end (not telescoping), 3 sections of ~26 with small joints, black foam grip with a red ring at the top |
 | Label | Pro Split wrap on the lower pole, starting just above the bracket. LAWNIX block at the bottom (nearest the frame), lime HEAVY DUTY above it, reading bottom to top, not mirrored, text sharp |
 | Finish | Brushed/satin stainless with soft highlights; small real-world scuffs are fine. All edges slightly softened (no CG-sharp edges) |
 
@@ -31,7 +31,7 @@ Process: build ONE image (2 variants), zoom into frame + hinge + label, tick eve
 6a. Cross plates are welded from the INSIDE: the outside face of the long frame walls is clean under the plates, no weld marks, tabs or seams (owner, 2026-11-28). Plates stay low, about 5% shorter than the first image-2 draft; never tall.
 7. Hinge: inverted-U strap, pole welded on top, threaded rod through both plates and both legs, nut + washer visible.
 7a. Hinge area must match the approved reference photo brand/pdp/approved/03-source.png: two parallel cross plates with plain tops and flat bottom feet, U bracket sitting between them, no sleeve or socket under the bracket, plates not merged or rotated. Compare side by side before sending.
-8. Pole: thin stainless, 3 sections, black grip with red ring (when the top of the pole is in frame).
+8. Pole: thin stainless, 3 sections, black grip with red ring (when the top of the pole is in frame). When the whole handle is in frame it must read as 78 long, about 2.6x the frame length.
 9. Label: low on the pole, LAWNIX at the bottom, HEAVY DUTY reading upward, not mirrored, sharp.
 10. Edges and finish: no razor-sharp CG edges; satin stainless, believable reflections.
 11. Nothing extra: no additional bars, braces, wheels, logos, text or props on the product.

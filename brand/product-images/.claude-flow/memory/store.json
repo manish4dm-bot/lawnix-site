@@ -44,6 +44,15 @@
       "lastAccessed": "2026-11-28T11:18:37.514Z",
       "accessCount": 0,
       "expiresAt": "2026-12-28T11:18:37.514Z"
+    },
+    "cmd-1795939567468": {
+      "key": "cmd-1795939567468",
+      "value": "{\"command\":\"cd /Users/manishkumar/lawnix-store/brand/product-images && curl -s -o /dev/null -w \\\"%{http_code}\\\\n\\\" -X PUT -H \\\"Content-Type: image/jpeg\\\" -H \\\"If-None-Match: *\\\" --data-binary @lx30-assembled-on-floor.jpg 'https://upload.higgsfield.ai/user_3Eky4zgZ8akRWFxrqGqBguKbeZm/8073d358-ab19-4290-be26-5a150dde00b5.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAYPNTVMCGTY4DQRYJ%2F20261129%2Feu-north-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T080550Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=content-type%3Bhost%3Bif-none-match&X-Amz-Security-Token=[redacted]crGoBRhdL3ozFK34xbVq0bySVUtwzb4twB7P%2F0WJqCh3iAFqrg17bNeQ3O5a9TUIqJ1o6ImwYnmaLgHH70qOu0rQyDoO%2B6rRq5IcM6jp6kng2%2B1tp0WHnzikYSidY895lc69ncQ2cnyP0Lz2qZnfNi0wmva5hI5ZvPh1ZH6BK%2BEsY3CZ0%2FuAaBgziQVtmE0Qt1QhkW0kf4y%2Bo%2BZB%2F0qpmQbtnd1L0h7Ip7F5wcdXgfuWtf34fAw4uvq90GUhwkGJJwbY%2BxeFtR8ptoQeb%2B8bUNMviZM%2BNO7bUQYtIbhELenoHtOVHp6ATSnctRSTBXqMrDfr8Ob1%2BEL2PvXpRJnEJJ%2BXgF0RiyQbjOEp2Xw9uC0c%2B4AKp7p9tlntJ3cfPiAwIn3d7FGK5gQKenQ0jOOBDMkkVQurca9DhU7IdoRDW6Le6zjaVNOFuWCsO%2FOJAyTC7KuYcW8Ws1cC4G6bfPZD9CKglZbafJzO%2B6eWJzyjey2MYK0AQ9prAPWlExiQUfSy7bdSyQxSMBieWooQwxe%2BFcPGZ65iU5057IRVTIf%2BkXNnpk9fcQThmvmdS3c5Qr86xmrtdHMM6hrtgGOpEB5rTbs3BSd6hRlRWM6lhfRi%2F6PnwhkHbAXSq4mIKHf5dzBdAolBxS6s3wFBnlcGDBCgiYXcE%2FcoHT7OHrr0kT2HQMcLMphNfvSMGM91UntYfKr9fgEzajMdQgz3W%2Fy%2BrvfkBgSzjO8SibsFr1fYwhaVU4WKJWSMuJEdEBv3qmkG7fy44d0QgMe2wEYvC1imRisg%3D%3D&X-Amz-Signature=b3888b03b28de8633acfb9c7bc5aa5366a71cc23cfc624bc092c4bf30a892bf7'\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-29T08:06:07.468Z",
+      "lastAccessed": "2026-11-29T08:06:07.468Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-29T08:06:07.468Z"
     }
   },
   "version": "3.0.0"
