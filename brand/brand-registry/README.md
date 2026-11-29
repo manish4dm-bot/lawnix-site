@@ -14,7 +14,7 @@
 ## 2. Factory branding spec (send with the PO)
 
 ### A. Handle wrap (lower handle section)
-- File: `../label/out/handle-wrap-lx30.svg`. Printer guides are in `handle-wrap-lx30-dieline.svg`: magenta = trim, blue = 3 mm bleed, orange = start of the 3 mm overlap, green = split between the front and back faces.
+- File: `factory-pack/1-handle-label-PRINT.pdf` (final Pro Split label; source `../label/out/handle-wrap-lx30-FINAL-pro-split.svg`). Printer guides are in `handle-wrap-lx30-dieline.svg`: magenta = trim, blue = 3 mm bleed, orange = start of the 3 mm overlap, green = split between the front and back faces.
 - Size: **400 x 82.8 mm** unrolled, for a **25.4 mm (1 in) outer-diameter tube**. If the tube is a different size, tell us the exact OD and the file is rebuilt; it is one number in `build_label.py` (`TUBE_D`).
 - Method (any one): printed PET heat-shrink sleeve, in-mould or water-transfer print, or UV pad print. No self-adhesive paper stickers.
 - Colours: lime **#BED62C** (match Pantone 381 C or close; approve a physical swatch), black **#131312**, white.
@@ -41,3 +41,7 @@ Ask for the original files (JPG or HEIC straight from the phone), not screenshot
 ## 4. Claims kept off the label until confirmed
 - "Designed in the USA" (on the June label) was removed: only print it if it is true.
 - No warranty length on the label until the warranty is decided.
+
+
+## 4. Factory pack (2026-11-29)
+`factory-pack/` is ready to send: the one-page brief (`0-LAWNIX-branding-and-photo-brief.pdf`), the final Pro Split label for print (PDF + SVG), the engraving file, the logo and `MESSAGE-to-factory.txt`. The shot list now starts with the rake lying flat on the floor. Owner sends it; nothing has been sent yet.
