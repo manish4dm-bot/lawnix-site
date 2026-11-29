@@ -389,7 +389,7 @@ def landing_hero(p) -> str:
     </div>
     <div class="lp-hero-media reveal in" data-delay="1">
       <div class="lp-hero-frame">
-        <img src="/static/img/hero.jpg" alt="Lawnix LX-30 leveling rake spreading sand across a lawn at sunset" width="1024" height="1280" fetchpriority="high">
+        <img src="/static/img/hero.jpg" alt="Lawnix LX-30 stainless leveling rake spreading compost across a lawn" width="1200" height="1500" fetchpriority="high">
         <div class="hero-scan"></div>
         <svg class="hero-bp" viewBox="0 0 400 500" preserveAspectRatio="none" aria-hidden="true">
           <path class="bp-corner" d="M14 44 V14 H44 M356 14 H386 V44 M386 456 V486 H356 M44 486 H14 V456"/>
@@ -566,7 +566,7 @@ def product_page(p) -> None:
     more = "".join(f"<dt>{E(k)}</dt><dd>{E(v)}</dd>" for k, v in p["more_specs"])
     inbox = "".join(f'<li><i class="ph ph-check" aria-hidden="true"></i>{E(i)}</li>' for i in p["in_box"])
     others = [q for q in C.PRODUCTS if q["id"] != p["id"]]
-    gallery_imgs = [p["image"], f"{p['id']}-detail.jpg", "lifestyle-sand.jpg"]
+    gallery_imgs = p.get("gallery") or [p["image"], f"{p['id']}-detail.jpg", "lifestyle-sand.jpg"]
     thumbs = "".join(
         f'<button type="button" aria-pressed="{"true" if i == 0 else "false"}" aria-label="Image {i + 1}"><img src="/static/img/{g}" data-full="/static/img/{g}" alt="{E(p["image_alt"]) if i == 0 else E(p["short"]) + " detail"}" loading="lazy" width="300" height="300"></button>'
         for i, g in enumerate(gallery_imgs)

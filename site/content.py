@@ -53,7 +53,8 @@ PRODUCTS = [
         "compare": 69.99,
         "image": "lx30.jpg",
         "card_image_big": "hero.jpg",
-        "image_alt": "Lawnix LX-30 stainless steel lawn leveling rake with a green grip",
+        "image_alt": "Lawnix LX-30 stainless steel lawn leveling rake on freshly spread soil",
+        "gallery": ["lx30.jpg", "lx30-g2.jpg", "lx30-g3.jpg", "lx30-g4.jpg", "lx30-g5.jpg", "lx30-g6.jpg"],
         "summary": "A 30-inch stainless plate on a 78-inch handle. Wide enough to level a suburban lawn in an afternoon, light enough to work alone.",
         "best_for": "Typical home lawns, topdressing with sand or compost, fixing low spots.",
         "specs": [
@@ -65,7 +66,7 @@ PRODUCTS = [
         "more_specs": [
             ("Assembly", "Tool-free"),
             ("Mount", "Center-mounted, anti-flip"),
-            ("Grip", "Non-slip green grip"),
+            ("Grip", "Non-slip black foam grip"),
             ("Model", "LX-30"),
         ],
         "in_box": ["Stainless leveling plate", "Two-piece 78\" handle", "Non-slip grip", "Quick-start leveling card"],
@@ -206,11 +207,11 @@ LANDING = {
     ],
     "benefits": [
         ("Stays bright, season after season", "The plate and frame are 304 stainless steel, not painted mild steel. Rinse it off and hang it up; it will not rust in the shed or flake into your sand.",
-         "lifestyle-steel.jpg", "Close-up of the stainless steel plate and weld", [("304", "stainless steel"), ("0", "paint to chip")]),
+         "lifestyle-steel.jpg", "Close-up of the stainless steel frame, cross plates and hinge", [("304", "stainless steel"), ("0", "paint to chip")]),
         ("Fills the dips, skims the bumps", "A 30 by 10 inch plate floats over the grass instead of digging in. On every pass it drops sand into the low spots and carries it off the high ones.",
          "lifestyle-sand.jpg", "Leveling rake spreading sand over a lawn", [("30\"", "plate width"), ("10\"", "plate depth")]),
         ("Work standing up, alone", "A 78 inch handle keeps your back straight. The center mount tracks true and will not roll over on the pull, and the handle threads together by hand.",
-         "lx30-detail.jpg", "Center mount where the handle meets the plate", [("78\"", "handle reach"), ("5.2", "pounds")]),
+         "lx30-detail.jpg", "Center hinge where the handle meets the frame", [("78\"", "handle reach"), ("5.2", "pounds")]),
     ],
     "steps": [
         ("Spread", "Mow a notch lower than usual, then tip piles of dry sand onto the low areas."),
