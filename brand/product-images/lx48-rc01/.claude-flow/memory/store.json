@@ -1,0 +1,50 @@
+{
+  "entries": {
+    "cmd-1796057387276": {
+      "key": "cmd-1796057387276",
+      "value": "{\"command\":\"mkdir -p /Users/manishkumar/lawnix-store/brand/product-images/lx48-rc01 && cd /Users/manishkumar/lawnix-store/brand/product-images/lx48-rc01 && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm && curl -s -o lx48-a.png $U/hf_20261130_164802_cfe5e801-9896-49c0-aa9c-2f7739eb4ef1.png && curl -s -o lx48-b.png $U/hf_20261130_164802_a55e3406-3d0c-4b98-9f07-821d1839faec.png && curl -s -o rc01-garden.png $U/hf_20261130_164809_3b481932-8b09-4b31-9040-cd1c9fa5a2b4.png && curl -s -o rc01-detail.png $U/hf_20261130_164802_2987f8ff-fa89-446d-a9be-d6feb1265330.png && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nW=700; sh=Image.new('RGB',(2*W,2*W),'white')\\nfor i,n in enumerate(['lx48-a','lx48-b','rc01-garden','rc01-detail']):\\n    im=Image.open(n+'.png').convert('RGB'); im.thumbnail((W-6,W-6)); sh.paste(im,((i%2)*W,(i//2)*W))\\nsh.save('$TMPDIR/n4.jpg',quality=82)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-30T16:49:47.276Z",
+      "lastAccessed": "2026-11-30T16:49:47.276Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-30T16:49:47.276Z"
+    },
+    "cmd-1796057554197": {
+      "key": "cmd-1796057554197",
+      "value": "{\"command\":\"U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm && curl -s -o lx48-c.png $U/hf_20261130_165027_887415d2-9966-4943-8567-27a7e0b5c4d1.png && curl -s -o rc01-floor.png $U/hf_20261130_164803_6fb1b531-6401-4fc7-9029-a5cd09d04940.png && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nW=700; sh=Image.new('RGB',(2*W,W),'white')\\nfor i,n in enumerate(['lx48-c','rc01-floor']):\\n    im=Image.open(n+'.png').convert('RGB'); im.thumbnail((W-6,W-6)); sh.paste(im,(i*W,0))\\nsh.save('$TMPDIR/n2.jpg',quality=82)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-30T16:52:34.197Z",
+      "lastAccessed": "2026-11-30T16:52:34.197Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-30T16:52:34.197Z"
+    },
+    "cmd-1796057571633": {
+      "key": "cmd-1796057571633",
+      "value": "{\"command\":\"curl -s -o lx48-d.png https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm/hf_20261130_165032_6fc60e00-bb0d-4b98-8318-2b18e01b9db2.png && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nW=700; sh=Image.new('RGB',(3*W,W),'white')\\nfor i,n in enumerate(['lx48-c','lx48-d','rc01-floor']):\\n    im=Image.open(n+'.png').convert('RGB'); im.thumbnail((W-6,W-6)); sh.paste(im,(i*W,0))\\nsh.save('$TMPDIR/n3.jpg',quality=82)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-30T16:52:51.633Z",
+      "lastAccessed": "2026-11-30T16:52:51.633Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-30T16:52:51.633Z"
+    },
+    "cmd-1796057579638": {
+      "key": "cmd-1796057579638",
+      "value": "{\"command\":\"~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nim=Image.open('lx48-d.png').convert('RGB'); print(im.size)\\nim.crop((700,500,2048,1500)).save('$TMPDIR/zd.jpg',quality=88)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-30T16:52:59.638Z",
+      "lastAccessed": "2026-11-30T16:52:59.638Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-30T16:52:59.638Z"
+    },
+    "cmd-1796057658627": {
+      "key": "cmd-1796057658627",
+      "value": "{\"command\":\"cd /Users/manishkumar/lawnix-store/brand/product-images/lx48-rc01 && U=https://d8j0ntlcm91z4.cloudfront.net/user_3Eky4zgZ8akRWFxrqGqBguKbeZm && curl -s -o lx48-e.png $U/hf_20261130_165328_3571fcfa-6fa1-4265-90a0-02f918d0d30e.png && curl -s -o lx48-f.png $U/hf_20261130_165327_96a125a5-8cce-49fe-88ef-76e86b46b4fd.png && ~/.venvs/onetake/bin/python -c \\\"\\nfrom PIL import Image\\nW=950; sh=Image.new('RGB',(2*W,W),'white')\\nfor i,n in enumerate(['lx48-e','lx48-f']):\\n    im=Image.open(n+'.png').convert('RGB'); im.thumbnail((W-6,W-6)); sh.paste(im,(i*W,0))\\nsh.save('$TMPDIR/ef.jpg',quality=85)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-30T16:54:18.627Z",
+      "lastAccessed": "2026-11-30T16:54:18.627Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-30T16:54:18.627Z"
+    }
+  },
+  "version": "3.0.0"
+}

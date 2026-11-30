@@ -93,7 +93,7 @@ PRODUCTS = [
         "more_specs": [
             ("Assembly", "Tool-free"),
             ("Mount", "Center-mounted, anti-flip"),
-            ("Grip", "Non-slip green grip"),
+            ("Grip", "Non-slip black foam grip"),
             ("Model", "LX-48"),
         ],
         "in_box": ["Stainless leveling plate", "Two-piece 78\" handle", "Non-slip grip", "Quick-start leveling card"],
@@ -108,6 +108,7 @@ PRODUCTS = [
         "price": 39.99,
         "compare": 52.99,
         "image": "rc01.jpg",
+        "gallery": ["rc01.jpg", "rc01-detail.jpg", "rc01-g3.jpg"],
         "image_alt": "Lawnix RC-01 two-in-one rotary cultivator and hand tiller",
         "summary": "Two rotating tine wheels break crusted soil, pull weeds and prep patches for seed. Flip it for the tiller blade.",
         "best_for": "Garden beds, reseeding bare spots, weeding between rows.",
