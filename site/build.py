@@ -140,7 +140,16 @@ def footer() -> str:
 def page(path: str, title: str, desc: str, body: str, image: str = "/static/img/og-default.jpg", schema: str = "") -> None:
     dest = OUT / path.strip("/") / "index.html" if path != "/" else OUT / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(head(title, desc, path, image, schema) + body + footer(), encoding="utf-8")
+    html = head(title, desc, path, image, schema) + body + footer()
+    # Images are cached for 30 days, so every image link carries a content hash.
+    import re
+
+    def _v(m):
+        rel = m.group(1)
+        return f"/static/img/{rel}?v={asset_v('img/' + rel)}" if (STATIC / "img" / rel).is_file() else m.group(0)
+
+    html = re.sub(r"/static/img/([A-Za-z0-9._-]+\.(?:jpg|png|svg))(?![?\w])", _v, html)
+    dest.write_text(html, encoding="utf-8")
     PAGES.append(path)
 
 
